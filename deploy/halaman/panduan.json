@@ -464,8 +464,8 @@
              "settings": {
               "text": "Unduh PDF Reguler",
               "link": {
-               "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Kurikulum-TN-2021-V.2.0-Rangkuman-Final.pdf",
-               "is_external": "",
+               "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Panduan-Akademik-Program-Sarjana-Program-Teknik-Nuklir.docx-1.pdf",
+               "is_external": "on",
                "nofollow": "",
                "custom_attributes": ""
               },
@@ -513,8 +513,8 @@
              "settings": {
               "text": "Unduh PDF IUP",
               "link": {
-               "url": "",
-               "is_external": "",
+               "url": "https://drive.google.com/file/d/1uaAga5hvEiE8J7gEDB0fdcqn1uwAQb0Q/view?usp=sharing",
+               "is_external": "on",
                "nofollow": "",
                "custom_attributes": ""
               },

@@ -768,7 +768,7 @@
            },
            "elements": [
             {
-             "id": "d7f26aac",
+             "id": "d7f24bbd",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -803,7 +803,7 @@
              },
              "elements": [
               {
-               "id": "d7f24bbd",
+               "id": "d7f22cce",
                "elType": "widget",
                "widgetType": "heading",
                "settings": {
@@ -898,7 +898,7 @@
              "isInner": false
             },
             {
-             "id": "d7f22cce",
+             "id": "d7f26aac",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -924,7 +924,7 @@
              },
              "elements": [
               {
-               "id": "d7f1d001",
+               "id": "d7f1b112",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -959,7 +959,7 @@
                },
                "elements": [
                 {
-                 "id": "d7f1b112",
+                 "id": "d7f19223",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -1127,7 +1127,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f19223",
+                 "id": "d7f1d001",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -8147,7 +8147,7 @@
          "elType": "widget",
          "widgetType": "html",
          "settings": {
-          "html": "<div class=\"dtntf-kt kt-data\" data-mode=\"luaran\" data-base=\"https://chilmion.github.io/dtntf-publikasi/data\" data-slug=\"rachmawan-budiarto\" data-tampil=\"statistik,grafik,metrik\">\n  <div class=\"kt-memuat\">Memuat daftar publikasi…</div>\n</div>",
+          "html": "<div class=\"dtntf-kt kt-data\" data-mode=\"luaran\" data-start=\"6\" data-base=\"https://chilmion.github.io/dtntf-publikasi/data\" data-slug=\"rachmawan-budiarto\" data-tampil=\"statistik,grafik,metrik\">\n  <div class=\"kt-memuat\">Memuat daftar publikasi…</div>\n</div>",
           "_title": "Daftar Publikasi Otomatis (SINTA)"
          },
          "elements": []

@@ -1818,8 +1818,8 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
-            "text_color": "#7a5d00",
+            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1888,8 +1888,8 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
-            "text_color": "#7a5d00",
+            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1958,8 +1958,8 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
-            "text_color": "#7a5d00",
+            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
