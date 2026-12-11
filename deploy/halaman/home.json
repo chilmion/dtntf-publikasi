@@ -5099,13 +5099,13 @@
       },
       "background_background": "classic",
       "background_image": {
-       "id": 16473,
-       "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Gemini_Generated_Image_xw42ctxw42ctxw42-clean-2.webp",
-       "alt": "",
+       "id": "",
+       "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2023/10/Untitled-1.jpg",
+       "alt": "ASTECHNOVA International Energy Conference DTNTF UGM",
        "source": "library",
        "size": ""
       },
-      "background_position": "initial",
+      "background_position": "center center",
       "background_size": "cover",
       "border_radius": {
        "unit": "px",
@@ -5132,11 +5132,6 @@
        "isLinked": false
       },
       "__globals__": [],
-      "background_ypos": {
-       "unit": "px",
-       "size": -51,
-       "sizes": []
-      },
       "padding_tablet": {
        "unit": "px",
        "top": "32",
@@ -5212,7 +5207,7 @@
          "id": "42548ac7",
          "elType": "widget",
          "settings": {
-          "title": "Rekayasa Masa Depanmu di Sini",
+          "title": "Coming Soon: ASTECHNOVA",
           "align": "left",
           "_element_width": "initial",
           "_element_custom_width": {
@@ -5272,14 +5267,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Rekayasa Masa Depanmu di Sini</h2>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
          "id": "34ab5bdd",
          "elType": "widget",
          "settings": {
-          "editor": "<p><span data-path-to-node=\"18,1,0,0\">Waktunya mengambil peran dalam transisi energi, otomasi sistem cerdas, dan teknologi medis. Jadilah solusi global bersama DTNTF UGM.</span></p>",
+          "editor": "<p>Konferensi internasional energi oleh DTNTF FT UGM yang mempertemukan akademisi, peneliti, dan praktisi industri dunia untuk inovasi energi berkelanjutan.</p>",
           "eael_vto_writing_gradient_color_repeater": [
            {
             "eael_vto_writing_gradient_color": "#7C62FF",
@@ -5330,14 +5324,13 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><span data-path-to-node=\"18,1,0,0\">Waktunya mengambil peran dalam transisi energi, otomasi sistem cerdas, dan teknologi medis. Jadilah solusi global bersama DTNTF UGM.</span></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
          "id": "24d1256c",
          "elType": "widget",
          "settings": {
-          "text": "Lebih Lengkap",
+          "text": "Baca Artikel ASTECHNOVA",
           "align": "left",
           "border_radius": {
            "unit": "px",
@@ -5391,15 +5384,14 @@
            "sizes": []
           },
           "link": {
-           "url": "https://tf.ugm.ac.id/visi-dan-misi-v2/",
-           "is_external": "",
+           "url": "https://tf.ugm.ac.id/2025/02/21/astechnova-2025/",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           }
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/visi-dan-misi-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lebih Lengkap</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
         }
        ],
        "isInner": true
