@@ -1,9 +1,10 @@
 {
  "elements": [
   {
-   "id": "d7f75ef3",
+   "id": "d7f7bbc0",
    "elType": "container",
    "settings": {
+    "content_width": "boxed",
     "boxed_width": {
      "unit": "px",
      "size": 1180,
@@ -11,11 +12,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "24",
-     "row": "24",
+     "column": "32",
+     "row": "32",
      "isLinked": true,
      "unit": "px",
-     "size": 24
+     "size": 32
     },
     "padding": {
      "unit": "px",
@@ -109,6 +110,7 @@
         {
          "id": "d7f01eef",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Program Magister (S2) · Departemen Teknik Nuklir dan Teknik Fisika",
           "header_size": "span",
@@ -126,18 +128,17 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Program Magister (S2) · Departemen Teknik Nuklir dan Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f03dde",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Mengenal Program Magister Teknik Fisika UGM",
+          "header_size": "h2",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Plus Jakarta Sans",
@@ -171,16 +172,14 @@
            "unit": "px",
            "size": 0,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Mengenal Program Magister Teknik Fisika UGM</h2>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f05ccd",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Program Magister (S2) Teknik Fisika diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada.</p>",
           "text_color": "rgba(255,255,255,.88)",
@@ -206,12 +205,9 @@
            "unit": "px",
            "size": 16,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Magister (S2) Teknik Fisika diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -236,6 +232,7 @@
         {
          "id": "d7f09aab",
          "elType": "widget",
+         "widgetType": "image",
          "settings": {
           "image": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-hero.png",
@@ -257,9 +254,7 @@
            "isLinked": true
           }
          },
-         "elements": [],
-         "widgetType": "image",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-hero.png\" title=\"\" alt=\"Mengenal Program Magister Teknik Fisika UGM\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -268,12 +263,14 @@
      "isInner": false
     },
     {
-     "id": "d7f2e668",
+     "id": "d7f34335",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "row",
       "flex_wrap": "wrap",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "stretch",
       "flex_gap": {
        "column": "16",
        "row": "16",
@@ -282,11 +279,19 @@
        "size": 16
       },
       "flex_direction_mobile": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
       "_title": "Kartu ringkas"
      },
      "elements": [
       {
-       "id": "d7f15445",
+       "id": "d7f1b112",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -310,15 +315,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -330,41 +335,135 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Akreditasi"
        },
        "elements": [
         {
-         "id": "d7f0f778",
-         "elType": "widget",
+         "id": "d7f15445",
+         "elType": "container",
          "settings": {
-          "title": "Akreditasi",
-          "header_size": "span",
-          "title_color": "#1A2C43",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_wrap": "nowrap",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "center",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
            "unit": "px",
-           "size": 12,
-           "sizes": []
+           "size": 8
           },
-          "typography_text_transform": "uppercase",
-          "typography_letter_spacing": {
+          "padding": {
            "unit": "px",
-           "size": 0.8,
-           "sizes": []
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
           },
-          "eael_vto_writing_gradient_color_repeater": []
+          "_title": "Header Kartu Akreditasi"
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Akreditasi</span>\t\t\t\t</div>\n\t\t"
+         "elements": [
+          {
+           "id": "d7f13556",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Akreditasi",
+            "header_size": "span",
+            "title_color": "#1A2C43",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f11667",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "width": {
+             "unit": "px",
+             "size": 48,
+             "sizes": []
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "center",
+            "_flex_size": "none",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "8",
+             "right": "8",
+             "bottom": "8",
+             "left": "8",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "6",
+             "right": "6",
+             "bottom": "6",
+             "left": "6",
+             "isLinked": true
+            },
+            "_title": "Badge LAM Teknik"
+           },
+           "elements": [
+            {
+             "id": "d7f0f778",
+             "elType": "widget",
+             "widgetType": "image",
+             "settings": {
+              "image": {
+               "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/lam-teknik-s.png",
+               "id": "",
+               "alt": "LAM Teknik"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "height": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "_title": "Logo LAM Teknik",
+              "object-fit": "contain"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
         },
         {
-         "id": "d7f11667",
+         "id": "d7f17334",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "Unggul",
           "header_size": "div",
           "title_color": "#1A2C43",
           "typography_typography": "custom",
@@ -372,7 +471,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -382,60 +481,45 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">–</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f13556",
+         "id": "d7f19223",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>LAM Teknik, berlaku 21 Agustus 2023–20 Desember 2027</p>",
           "text_color": "#1A2C43",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Data menyusul dari jurusan</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f1d001",
+       "id": "d7f22cce",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -459,11 +543,11 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "border_border": "solid",
         "border_width": {
@@ -477,7 +561,7 @@
         "border_color": "#E3E3E3",
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -489,12 +573,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Beban studi"
        },
        "elements": [
         {
-         "id": "d7f17334",
+         "id": "d7f1d001",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Beban studi",
           "header_size": "span",
@@ -512,16 +599,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Beban studi</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f19223",
+         "id": "d7f1eef0",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "–",
           "header_size": "div",
@@ -548,16 +633,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">–</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f1b112",
+         "id": "d7f20ddf",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>SKS, data menyusul</p>",
           "text_color": "#636363",
@@ -566,35 +649,22 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>SKS, data menyusul</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f24bbd",
+       "id": "d7f2a88a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -618,15 +688,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -638,12 +708,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Peminatan"
        },
        "elements": [
         {
-         "id": "d7f1eef0",
+         "id": "d7f24bbd",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Peminatan",
           "header_size": "span",
@@ -661,16 +734,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Peminatan</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f20ddf",
+         "id": "d7f26aac",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "–",
           "header_size": "div",
@@ -697,53 +768,38 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">–</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f22cce",
+         "id": "d7f2899b",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Data menyusul dari jurusan</p>",
-          "text_color": "rgba(255,255,255,.86)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Data menyusul dari jurusan</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f2c779",
+       "id": "d7f32446",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -767,15 +823,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -787,12 +843,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Lulusan"
        },
        "elements": [
         {
-         "id": "d7f26aac",
+         "id": "d7f2c779",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Lulusan",
           "header_size": "span",
@@ -810,16 +869,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lulusan</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2899b",
+         "id": "d7f2e668",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "–",
           "header_size": "div",
@@ -846,16 +903,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">–</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2a88a",
+         "id": "d7f30557",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Data menyusul dari jurusan</p>",
           "text_color": "#636363",
@@ -864,29 +919,16 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Data menyusul dari jurusan</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -895,8 +937,9 @@
      "isInner": false
     },
     {
-     "id": "d7f30557",
+     "id": "d7f36224",
      "elType": "widget",
+     "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
       "text_color": "#636363",
@@ -932,15 +975,12 @@
        "unit": "px",
        "size": 16,
        "sizes": []
-      },
-      "eael_vto_writing_gradient_color_repeater": []
+      }
      },
-     "elements": [],
-     "widgetType": "text-editor",
-     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+     "elements": []
     },
     {
-     "id": "d7f36224",
+     "id": "d7f3bef1",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -973,8 +1013,9 @@
      },
      "elements": [
       {
-       "id": "d7f32446",
+       "id": "d7f38113",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Visi dan Misi Keilmuan",
         "header_size": "span",
@@ -992,16 +1033,14 @@
          "unit": "px",
          "size": 0.8,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Visi dan Misi Keilmuan</span>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f34335",
+       "id": "d7f3a002",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
         "header_size": "h3",
@@ -1038,111 +1077,188 @@
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</h3>\t\t\t\t</div>\n\t\t"
+       "elements": []
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f74004",
+     "id": "d7f79cd1",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_border": "solid",
-      "border_width": {
-       "unit": "px",
-       "top": "1",
-       "right": "1",
-       "bottom": "1",
-       "left": "1",
-       "isLinked": true
-      },
-      "border_color": "#E3E3E3",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
+      "flex_direction": "column",
       "padding": {
        "unit": "px",
-       "top": "8",
-       "right": "8",
-       "bottom": "8",
-       "left": "8",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
        "isLinked": true
       },
       "_title": "Bagian akordeon"
      },
      "elements": [
       {
-       "id": "d7f72115",
+       "id": "d7f77de2",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
           "item_title": "Kurikulum",
-          "_id": "d7f3811"
+          "_id": "d7f3dde",
+          "element_css_id": ""
          },
          {
           "item_title": "Statistik Mahasiswa dan Alumni",
-          "_id": "d7f4f44"
+          "_id": "d7f5511",
+          "element_css_id": ""
          },
          {
           "item_title": "Tesis dan Penelitian Mahasiswa",
-          "_id": "d7f5511"
+          "_id": "d7f5ade",
+          "element_css_id": ""
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7f5ade"
+          "_id": "d7f60aa",
+          "element_css_id": ""
          }
         ],
         "title_tag": "h3",
         "default_state": "all_collapsed",
+        "max_items_expended": "one",
+        "accordion_item_title_position_horizontal": "stretch",
         "accordion_item_title_icon_position": "end",
-        "title_typography_typography": "custom",
-        "title_typography_font_family": "Plus Jakarta Sans",
-        "title_typography_font_weight": "400",
-        "title_typography_font_size": {
+        "accordion_item_title_icon": {
+         "value": "fas fa-chevron-down",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_icon_active": {
+         "value": "fas fa-chevron-up",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_space_between": {
          "unit": "px",
-         "size": 26,
+         "size": 12,
          "sizes": []
         },
-        "title_typography_letter_spacing": {
+        "accordion_padding": {
          "unit": "px",
-         "size": -1.3,
+         "top": "18",
+         "right": "22",
+         "bottom": "18",
+         "left": "22",
+         "isLinked": false
+        },
+        "accordion_border_normal_border": "solid",
+        "accordion_border_normal_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_normal_color": "#E3E3E3",
+        "accordion_border_hover_border": "solid",
+        "accordion_border_hover_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_hover_color": "#073C64",
+        "accordion_border_active_border": "solid",
+        "accordion_border_active_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_active_color": "#073C64",
+        "accordion_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "accordion_background_normal_background": "classic",
+        "accordion_background_normal_color": "#FFFFFF",
+        "accordion_background_hover_background": "classic",
+        "accordion_background_hover_color": "#073C64",
+        "accordion_background_active_background": "classic",
+        "accordion_background_active_color": "#073C64",
+        "content_background_background": "classic",
+        "content_background_color": "#FFFFFF",
+        "content_border_border": "solid",
+        "content_border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "content_border_color": "#E3E3E3",
+        "title_typography_typography": "custom",
+        "title_typography_font_family": "Plus Jakarta Sans",
+        "title_typography_font_weight": "600",
+        "title_typography_font_size": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "title_typography_line_height": {
+         "unit": "em",
+         "size": 1.35,
          "sizes": []
         },
         "normal_title_color": "#161616",
-        "hover_title_color": "#073C64",
-        "active_title_color": "#073C64",
-        "_title": "Akordeon"
+        "hover_title_color": "#FFFFFF",
+        "active_title_color": "#FFFFFF",
+        "normal_icon_color": "#073C64",
+        "hover_icon_color": "#C8E86D",
+        "active_icon_color": "#C8E86D",
+        "_title": "Akordeon Program Studi"
        },
        "elements": [
         {
-         "id": "d7f4d558",
+         "id": "d7f53225",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1150,12 +1266,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Kurikulum"
          },
          "elements": [
           {
-           "id": "d7f3a002",
+           "id": "d7f3fccf",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
             "text_color": "#7a5d00",
@@ -1181,44 +1300,47 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4b669",
+           "id": "d7f51336",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f4977a",
+             "id": "d7f4f447",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -1240,25 +1362,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Dokumen Kurikulum Magister Teknik Fisika"
              },
              "elements": [
               {
-               "id": "d7f3fccf",
+               "id": "d7f4599c",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1274,6 +1396,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -1303,8 +1426,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f3bef1",
+                 "id": "d7f41bbe",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -1324,18 +1448,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f3dde0",
+                 "id": "d7f43aad",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Kurikulum Magister",
                   "header_size": "span",
@@ -1355,20 +1477,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kurikulum Magister</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f4788b",
+               "id": "d7f4d558",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1380,13 +1499,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f43aad",
+                 "id": "d7f4977a",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Dokumen Kurikulum Magister Teknik Fisika",
                   "header_size": "h4",
@@ -1423,16 +1543,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Dokumen Kurikulum Magister Teknik Fisika</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f4599c",
+                 "id": "d7f4b669",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program Magister Teknik Fisika.</p>",
                   "text_color": "#5B6670",
@@ -1448,16 +1566,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Struktur mata kuliah dan capaian pembelajaran Program Magister Teknik Fisika.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f41bbe",
+                 "id": "d7f4788b",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -1499,9 +1615,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -1516,81 +1630,27 @@
          "isInner": false
         },
         {
-         "id": "d7f53225",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "14",
-           "row": "14",
-           "isLinked": true,
-           "unit": "px",
-           "size": 14
-          },
-          "padding": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "_title": "Statistik Mahasiswa dan Alumni"
-         },
-         "elements": [
-          {
-           "id": "d7f51336",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
-            "text_color": "#7a5d00",
-            "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.6,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
-           },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-          }
-         ],
-         "isInner": false
-        },
-        {
          "id": "d7f58ef2",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1598,12 +1658,15 @@
            "left": "16",
            "isLinked": true
           },
-          "_title": "Tesis dan Penelitian Mahasiswa"
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Statistik Mahasiswa dan Alumni"
          },
          "elements": [
           {
            "id": "d7f57003",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
             "text_color": "#7a5d00",
@@ -1629,30 +1692,35 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d7f70226",
+         "id": "d7f5ebbf",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1660,12 +1728,15 @@
            "left": "16",
            "isLinked": true
           },
-          "_title": "Laporan Kinerja Akademik"
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Tesis dan Penelitian Mahasiswa"
          },
          "elements": [
           {
            "id": "d7f5ccd0",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
             "text_color": "#7a5d00",
@@ -1691,44 +1762,117 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f75ef3",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Laporan Kinerja Akademik"
+         },
+         "elements": [
+          {
+           "id": "d7f6299d",
+           "elType": "widget",
            "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "settings": {
+            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+            "text_color": "#7a5d00",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
           },
           {
-           "id": "d7f6e337",
+           "id": "d7f74004",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f6c448",
+             "id": "d7f72115",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -1750,25 +1894,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik"
              },
              "elements": [
               {
-               "id": "d7f6299d",
+               "id": "d7f6866a",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1784,6 +1928,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -1813,8 +1958,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f5ebbf",
+                 "id": "d7f6488c",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -1834,18 +1980,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f60aae",
+                 "id": "d7f6677b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja",
                   "header_size": "span",
@@ -1865,20 +2009,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f6a559",
+               "id": "d7f70226",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1890,13 +2031,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f6677b",
+                 "id": "d7f6c448",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik",
                   "header_size": "h4",
@@ -1933,16 +2075,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f6866a",
+                 "id": "d7f6e337",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Magister Teknik Fisika.</p>",
                   "text_color": "#5B6670",
@@ -1958,16 +2098,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Magister Teknik Fisika.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f6488c",
+                 "id": "d7f6a559",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -2009,9 +2147,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false

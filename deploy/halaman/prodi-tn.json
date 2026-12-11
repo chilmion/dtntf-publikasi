@@ -1,9 +1,10 @@
 {
  "elements": [
   {
-   "id": "d8012892",
+   "id": "d801855f",
    "elType": "container",
    "settings": {
+    "content_width": "boxed",
     "boxed_width": {
      "unit": "px",
      "size": 1180,
@@ -11,11 +12,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "24",
-     "row": "24",
+     "column": "32",
+     "row": "32",
      "isLinked": true,
      "unit": "px",
-     "size": 24
+     "size": 32
     },
     "padding": {
      "unit": "px",
@@ -109,6 +110,7 @@
         {
          "id": "d7f01eef",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Program Sarjana · Departemen Teknik Nuklir dan Teknik Fisika",
           "header_size": "span",
@@ -126,18 +128,17 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Program Sarjana · Departemen Teknik Nuklir dan Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f03dde",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Mengenal Program Sarjana Teknik Nuklir UGM",
+          "header_size": "h2",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Plus Jakarta Sans",
@@ -171,16 +172,14 @@
            "unit": "px",
            "size": 0,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Mengenal Program Sarjana Teknik Nuklir UGM</h2>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f05ccd",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Program Sarjana Teknik Nuklir merupakan salah satu program pendidikan tinggi yang diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada. Program studi ini berfokus pada pengembangan ilmu pengetahuan, teknologi, dan rekayasa nuklir untuk mendukung pemanfaatan teknologi nuklir secara aman, bertanggung jawab, dan berkelanjutan.</p>",
           "text_color": "rgba(255,255,255,.88)",
@@ -206,12 +205,9 @@
            "unit": "px",
            "size": 16,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Teknik Nuklir merupakan salah satu program pendidikan tinggi yang diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada. Program studi ini berfokus pada pengembangan ilmu pengetahuan, teknologi, dan rekayasa nuklir untuk mendukung pemanfaatan teknologi nuklir secara aman, bertanggung jawab, dan berkelanjutan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -236,6 +232,7 @@
         {
          "id": "d7f09aab",
          "elType": "widget",
+         "widgetType": "image",
          "settings": {
           "image": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-hero.png",
@@ -257,9 +254,7 @@
            "isLinked": true
           }
          },
-         "elements": [],
-         "widgetType": "image",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-hero.png\" title=\"\" alt=\"Mengenal Program Sarjana Teknik Nuklir UGM\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -268,12 +263,14 @@
      "isInner": false
     },
     {
-     "id": "d7f2e668",
+     "id": "d7f34335",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "row",
       "flex_wrap": "wrap",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "stretch",
       "flex_gap": {
        "column": "16",
        "row": "16",
@@ -282,11 +279,19 @@
        "size": 16
       },
       "flex_direction_mobile": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
       "_title": "Kartu ringkas"
      },
      "elements": [
       {
-       "id": "d7f15445",
+       "id": "d7f1b112",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -310,15 +315,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -330,39 +335,133 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Akreditasi"
        },
        "elements": [
         {
-         "id": "d7f0f778",
-         "elType": "widget",
+         "id": "d7f15445",
+         "elType": "container",
          "settings": {
-          "title": "Akreditasi",
-          "header_size": "span",
-          "title_color": "#1A2C43",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_wrap": "nowrap",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "center",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
            "unit": "px",
-           "size": 12,
-           "sizes": []
+           "size": 8
           },
-          "typography_text_transform": "uppercase",
-          "typography_letter_spacing": {
+          "padding": {
            "unit": "px",
-           "size": 0.8,
-           "sizes": []
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
           },
-          "eael_vto_writing_gradient_color_repeater": []
+          "_title": "Header Kartu Akreditasi"
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Akreditasi</span>\t\t\t\t</div>\n\t\t"
+         "elements": [
+          {
+           "id": "d7f13556",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Akreditasi",
+            "header_size": "span",
+            "title_color": "#1A2C43",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f11667",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "width": {
+             "unit": "px",
+             "size": 48,
+             "sizes": []
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "center",
+            "_flex_size": "none",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "8",
+             "right": "8",
+             "bottom": "8",
+             "left": "8",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "6",
+             "right": "6",
+             "bottom": "6",
+             "left": "6",
+             "isLinked": true
+            },
+            "_title": "Badge LAM Teknik"
+           },
+           "elements": [
+            {
+             "id": "d7f0f778",
+             "elType": "widget",
+             "widgetType": "image",
+             "settings": {
+              "image": {
+               "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/lam-teknik-s.png",
+               "id": "",
+               "alt": "LAM Teknik"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "height": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "_title": "Logo LAM Teknik",
+              "object-fit": "contain"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
         },
         {
-         "id": "d7f11667",
+         "id": "d7f17334",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Unggul",
           "header_size": "div",
@@ -389,16 +488,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Unggul</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f13556",
+         "id": "d7f19223",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>LAM Teknik, berlaku 21 April 2025–20 April 2030</p>",
           "text_color": "#1A2C43",
@@ -407,35 +504,22 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>LAM Teknik, berlaku 21 April 2025–20 April 2030</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f1d001",
+       "id": "d7f22cce",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -459,11 +543,11 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "border_border": "solid",
         "border_width": {
@@ -477,7 +561,7 @@
         "border_color": "#E3E3E3",
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -489,12 +573,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Kurikulum 2026"
        },
        "elements": [
         {
-         "id": "d7f17334",
+         "id": "d7f1d001",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Kurikulum 2026",
           "header_size": "span",
@@ -512,16 +599,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kurikulum 2026</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f19223",
+         "id": "d7f1eef0",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "144",
           "header_size": "div",
@@ -548,16 +633,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">144</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f1b112",
+         "id": "d7f20ddf",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>SKS dengan pendekatan Outcome-Based Education</p>",
           "text_color": "#636363",
@@ -566,35 +649,22 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>SKS dengan pendekatan Outcome-Based Education</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f24bbd",
+       "id": "d7f2a88a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -618,15 +688,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -638,12 +708,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Peminatan"
        },
        "elements": [
         {
-         "id": "d7f1eef0",
+         "id": "d7f24bbd",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Peminatan",
           "header_size": "span",
@@ -661,16 +734,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Peminatan</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f20ddf",
+         "id": "d7f26aac",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "2",
           "header_size": "div",
@@ -697,53 +768,38 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">2</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f22cce",
+         "id": "d7f2899b",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Teknologi Energi Nuklir dan Fisika Medis</p>",
-          "text_color": "rgba(255,255,255,.86)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Teknologi Energi Nuklir dan Fisika Medis</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f2c779",
+       "id": "d7f32446",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -767,15 +823,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -787,12 +843,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Lulusan"
        },
        "elements": [
         {
-         "id": "d7f26aac",
+         "id": "d7f2c779",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Lulusan",
           "header_size": "span",
@@ -810,16 +869,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lulusan</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2899b",
+         "id": "d7f2e668",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "1.619",
           "header_size": "div",
@@ -846,16 +903,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">1.619</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2a88a",
+         "id": "d7f30557",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>sejak 1977 (data Desember 2025)</p>",
           "text_color": "#636363",
@@ -864,29 +919,16 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>sejak 1977 (data Desember 2025)</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -895,8 +937,9 @@
      "isInner": false
     },
     {
-     "id": "d7f30557",
+     "id": "d7f36224",
      "elType": "widget",
+     "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Teknik nuklir merupakan bidang keilmuan multidisipliner yang mengintegrasikan prinsip-prinsip matematika, fisika, kimia, ilmu material, rekayasa sistem, instrumentasi, komputasi, dan teknologi radiasi. Penerapannya tidak hanya terbatas pada pembangkitan energi, tetapi juga mencakup berbagai sektor strategis, seperti kesehatan, industri, pangan, pengelolaan air, dan lingkungan.</p><p>Melalui penyelenggaraan pendidikan berbasis kompetensi dan pendekatan Outcome-Based Education (OBE), Program Sarjana Teknik Nuklir UGM mempersiapkan lulusan yang memiliki penguasaan fundamental keteknikan yang kuat, kemampuan analisis dan perancangan sistem, keterampilan eksperimen dan komputasi, serta pemahaman terhadap aspek keselamatan, keamanan, dan safeguards nuklir (Safety, Security, and Safeguards atau 3S).</p><p>Proses pembelajaran dikembangkan dengan mengintegrasikan perkuliahan, praktikum laboratorium, kerja praktik, penelitian, dan perancangan sistem nuklir (capstone design). Pendekatan ini bertujuan untuk membekali mahasiswa dengan kompetensi akademik dan profesional yang relevan dengan perkembangan teknologi serta kebutuhan dunia kerja.</p><p>Program Sarjana Teknik Nuklir UGM berkomitmen menghasilkan lulusan yang inovatif, adaptif, berintegritas, dan mampu memberikan kontribusi nyata bagi masyarakat melalui pengembangan serta pemanfaatan teknologi nuklir untuk tujuan damai.</p>",
       "text_color": "#636363",
@@ -932,15 +975,12 @@
        "unit": "px",
        "size": 16,
        "sizes": []
-      },
-      "eael_vto_writing_gradient_color_repeater": []
+      }
      },
-     "elements": [],
-     "widgetType": "text-editor",
-     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Teknik nuklir merupakan bidang keilmuan multidisipliner yang mengintegrasikan prinsip-prinsip matematika, fisika, kimia, ilmu material, rekayasa sistem, instrumentasi, komputasi, dan teknologi radiasi. Penerapannya tidak hanya terbatas pada pembangkitan energi, tetapi juga mencakup berbagai sektor strategis, seperti kesehatan, industri, pangan, pengelolaan air, dan lingkungan.</p><p>Melalui penyelenggaraan pendidikan berbasis kompetensi dan pendekatan Outcome-Based Education (OBE), Program Sarjana Teknik Nuklir UGM mempersiapkan lulusan yang memiliki penguasaan fundamental keteknikan yang kuat, kemampuan analisis dan perancangan sistem, keterampilan eksperimen dan komputasi, serta pemahaman terhadap aspek keselamatan, keamanan, dan safeguards nuklir (Safety, Security, and Safeguards atau 3S).</p><p>Proses pembelajaran dikembangkan dengan mengintegrasikan perkuliahan, praktikum laboratorium, kerja praktik, penelitian, dan perancangan sistem nuklir (capstone design). Pendekatan ini bertujuan untuk membekali mahasiswa dengan kompetensi akademik dan profesional yang relevan dengan perkembangan teknologi serta kebutuhan dunia kerja.</p><p>Program Sarjana Teknik Nuklir UGM berkomitmen menghasilkan lulusan yang inovatif, adaptif, berintegritas, dan mampu memberikan kontribusi nyata bagi masyarakat melalui pengembangan serta pemanfaatan teknologi nuklir untuk tujuan damai.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+     "elements": []
     },
     {
-     "id": "d7f3a002",
+     "id": "d7f3fccf",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -973,8 +1013,9 @@
      },
      "elements": [
       {
-       "id": "d7f32446",
+       "id": "d7f38113",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Visi Keilmuan",
         "header_size": "span",
@@ -992,16 +1033,14 @@
          "unit": "px",
          "size": 0.8,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Visi Keilmuan</span>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f34335",
+       "id": "d7f3a002",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "“Nuklir untuk emisi neto nol, kesehatan, industri, pangan, air dan lingkungan.”",
         "header_size": "h3",
@@ -1038,16 +1077,14 @@
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">“Nuklir untuk emisi neto nol, kesehatan, industri, pangan, air dan lingkungan.”</h3>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f36224",
+       "id": "d7f3bef1",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Nuclear for net zero emission, health, industry, food, water and environment.",
         "header_size": "h3",
@@ -1084,18 +1121,16 @@
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Nuclear for net zero emission, health, industry, food, water and environment.</h3>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f38113",
+       "id": "d7f3dde0",
        "elType": "widget",
+       "widgetType": "text-editor",
        "settings": {
-        "editor": "<p style=\"margin:0 0 12px\">Visi keilmuan tersebut mencerminkan komitmen Program Sarjana Teknik Nuklir UGM untuk mengembangkan pemanfaatan teknologi nuklir sebagai bagian dari solusi terhadap tantangan pembangunan berkelanjutan.</p>",
+        "editor": "<p style='margin:0 0 12px'>Visi keilmuan tersebut mencerminkan komitmen Program Sarjana Teknik Nuklir UGM untuk mengembangkan pemanfaatan teknologi nuklir sebagai bagian dari solusi terhadap tantangan pembangunan berkelanjutan.</p>",
         "text_color": "#1A2C43",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -1119,119 +1154,198 @@
          "unit": "px",
          "size": 16,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "text-editor",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"margin:0 0 12px\">Visi keilmuan tersebut mencerminkan komitmen Program Sarjana Teknik Nuklir UGM untuk mengembangkan pemanfaatan teknologi nuklir sebagai bagian dari solusi terhadap tantangan pembangunan berkelanjutan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+       "elements": []
       }
      ],
      "isInner": false
     },
     {
-     "id": "d80109a3",
+     "id": "d8016670",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_border": "solid",
-      "border_width": {
-       "unit": "px",
-       "top": "1",
-       "right": "1",
-       "bottom": "1",
-       "left": "1",
-       "isLinked": true
-      },
-      "border_color": "#E3E3E3",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
+      "flex_direction": "column",
       "padding": {
        "unit": "px",
-       "top": "8",
-       "right": "8",
-       "bottom": "8",
-       "left": "8",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
        "isLinked": true
       },
       "_title": "Bagian akordeon"
      },
      "elements": [
       {
-       "id": "d800eab4",
+       "id": "d8014781",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
           "item_title": "Akreditasi dan Gelar",
-          "_id": "d7f3bef"
+          "_id": "d7f41bb",
+          "element_css_id": ""
          },
          {
           "item_title": "Kurikulum",
-          "_id": "d7f43aa"
+          "_id": "d7f4977",
+          "element_css_id": ""
          },
          {
           "item_title": "Bidang Peminatan",
-          "_id": "d7f6c44"
+          "_id": "d7f7211",
+          "element_css_id": ""
          },
          {
           "item_title": "Statistik Mahasiswa dan Alumni",
-          "_id": "d7f8377"
+          "_id": "d7f8944",
+          "element_css_id": ""
          },
          {
           "item_title": "Student Final Project",
-          "_id": "d7f9c99"
+          "_id": "d7fa266",
+          "element_css_id": ""
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7fbd77"
+          "_id": "d7fc344",
+          "element_css_id": ""
          }
         ],
         "title_tag": "h3",
         "default_state": "all_collapsed",
+        "max_items_expended": "one",
+        "accordion_item_title_position_horizontal": "stretch",
         "accordion_item_title_icon_position": "end",
-        "title_typography_typography": "custom",
-        "title_typography_font_family": "Plus Jakarta Sans",
-        "title_typography_font_weight": "400",
-        "title_typography_font_size": {
+        "accordion_item_title_icon": {
+         "value": "fas fa-chevron-down",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_icon_active": {
+         "value": "fas fa-chevron-up",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_space_between": {
          "unit": "px",
-         "size": 26,
+         "size": 12,
          "sizes": []
         },
-        "title_typography_letter_spacing": {
+        "accordion_padding": {
          "unit": "px",
-         "size": -1.3,
+         "top": "18",
+         "right": "22",
+         "bottom": "18",
+         "left": "22",
+         "isLinked": false
+        },
+        "accordion_border_normal_border": "solid",
+        "accordion_border_normal_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_normal_color": "#E3E3E3",
+        "accordion_border_hover_border": "solid",
+        "accordion_border_hover_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_hover_color": "#073C64",
+        "accordion_border_active_border": "solid",
+        "accordion_border_active_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_active_color": "#073C64",
+        "accordion_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "accordion_background_normal_background": "classic",
+        "accordion_background_normal_color": "#FFFFFF",
+        "accordion_background_hover_background": "classic",
+        "accordion_background_hover_color": "#073C64",
+        "accordion_background_active_background": "classic",
+        "accordion_background_active_color": "#073C64",
+        "content_background_background": "classic",
+        "content_background_color": "#FFFFFF",
+        "content_border_border": "solid",
+        "content_border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "content_border_color": "#E3E3E3",
+        "title_typography_typography": "custom",
+        "title_typography_font_family": "Plus Jakarta Sans",
+        "title_typography_font_weight": "600",
+        "title_typography_font_size": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "title_typography_line_height": {
+         "unit": "em",
+         "size": 1.35,
          "sizes": []
         },
         "normal_title_color": "#161616",
-        "hover_title_color": "#073C64",
-        "active_title_color": "#073C64",
-        "_title": "Akordeon"
+        "hover_title_color": "#FFFFFF",
+        "active_title_color": "#FFFFFF",
+        "normal_icon_color": "#073C64",
+        "hover_icon_color": "#C8E86D",
+        "active_icon_color": "#C8E86D",
+        "_title": "Akordeon Program Studi"
        },
        "elements": [
         {
-         "id": "d7f41bbe",
+         "id": "d7f4788b",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1239,12 +1353,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Akreditasi dan Gelar"
          },
          "elements": [
           {
-           "id": "d7f3dde0",
+           "id": "d7f43aad",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Nuklir UGM telah memperoleh akreditasi nasional dengan peringkat Unggul dari LAM Teknik, berlaku pada 21 April 2025–20 April 2030. Program studi juga memperoleh akreditasi internasional IABEE (Indonesian Accreditation Board for Engineering Education) yang berlaku pada 1 April 2023–31 Maret 2028.</p>",
             "text_color": "#636363",
@@ -1270,16 +1387,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Teknik Nuklir UGM telah memperoleh akreditasi nasional dengan peringkat Unggul dari LAM Teknik, berlaku pada 21 April 2025–20 April 2030. Program studi juga memperoleh akreditasi internasional IABEE (Indonesian Accreditation Board for Engineering Education) yang berlaku pada 1 April 2023–31 Maret 2028.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f3fccf",
+           "id": "d7f4599c",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Lulusan Program Sarjana Teknik Nuklir memperoleh gelar Sarjana Teknik (S.T.).</p>",
             "text_color": "#636363",
@@ -1305,30 +1420,35 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Lulusan Program Sarjana Teknik Nuklir memperoleh gelar Sarjana Teknik (S.T.).</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d7f6a559",
+         "id": "d7f70226",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1336,12 +1456,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Kurikulum"
          },
          "elements": [
           {
-           "id": "d7f4599c",
+           "id": "d7f4b669",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Nuklir UGM menerapkan Kurikulum 2026 yang dirancang untuk menghasilkan lulusan dengan kompetensi ketekniknukliran, kemampuan rekayasa, dan keterampilan profesional yang relevan dengan kebutuhan industri serta perkembangan ilmu pengetahuan dan teknologi.</p>",
             "text_color": "#636363",
@@ -1367,16 +1490,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Teknik Nuklir UGM menerapkan Kurikulum 2026 yang dirancang untuk menghasilkan lulusan dengan kompetensi ketekniknukliran, kemampuan rekayasa, dan keterampilan profesional yang relevan dengan kebutuhan industri serta perkembangan ilmu pengetahuan dan teknologi.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4788b",
+           "id": "d7f4d558",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Kurikulum disusun berdasarkan pendekatan Outcome-Based Education (OBE), dengan menekankan keterkaitan antara capaian pembelajaran lulusan, struktur mata kuliah, metode pembelajaran, serta sistem evaluasi yang berkelanjutan.</p>",
             "text_color": "#636363",
@@ -1402,16 +1523,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kurikulum disusun berdasarkan pendekatan Outcome-Based Education (OBE), dengan menekankan keterkaitan antara capaian pembelajaran lulusan, struktur mata kuliah, metode pembelajaran, serta sistem evaluasi yang berkelanjutan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4977a",
+           "id": "d7f4f447",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Jumlah satuan kredit semester (SKS) mata kuliah yang harus ditempuh untuk menyelesaikan pendidikan pada Program Sarjana Program Studi Teknik Nuklir adalah 144 sesuai dengan persyaratan jumlah minimum yang ditetapkan dalam Peraturan Menteri Pendidikan dan Kebudayaan Nomor 3 tahun 2020, dengan komposisi:</p>",
             "text_color": "#636363",
@@ -1437,16 +1556,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Jumlah satuan kredit semester (SKS) mata kuliah yang harus ditempuh untuk menyelesaikan pendidikan pada Program Sarjana Program Studi Teknik Nuklir adalah 144 sesuai dengan persyaratan jumlah minimum yang ditetapkan dalam Peraturan Menteri Pendidikan dan Kebudayaan Nomor 3 tahun 2020, dengan komposisi:</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4b669",
+           "id": "d7f51336",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mata kuliah wajib sebanyak 110 SKS, mata kuliah peminatan 18 SKS.</p>",
             "text_color": "#636363",
@@ -1472,16 +1589,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Mata kuliah wajib sebanyak 110 SKS, mata kuliah peminatan 18 SKS.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4d558",
+           "id": "d7f53225",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mata kuliah pilihan bebas sebanyak 16 SKS.</p>",
             "text_color": "#636363",
@@ -1507,16 +1622,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Mata kuliah pilihan bebas sebanyak 16 SKS.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f4f447",
+           "id": "d7f55114",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Kelompok mata kuliah wajib tersusun dari lima (5) kelompok mata kuliah yaitu pendidikan umum (Kurikulum Universitas atau common UGM curriculum), matematika, sains dasar, keteknikan dasar, dan ketekniknukliran dasar, peminatan, dan pilihan bebas sesuai yang ditunjukkan pada Tabel 2.10. Kurikulum Universitas terdiri atas skema SKS yang bersifat wajib dan terintegrasi (23 SKS), dan skema non-SKS yang bersifat wajib. Kurikulum Universitas dengan skema non-SKS yang bersifat wajib yaitu mata kuliah Literasi Bahasa yang menghasilkan sertifikat terstandar yang dapat diakui dunia usaha industri dan/atau dapat diakui pada surat keterangan pendamping ijazah.</p>",
             "text_color": "#636363",
@@ -1542,16 +1655,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kelompok mata kuliah wajib tersusun dari lima (5) kelompok mata kuliah yaitu pendidikan umum (Kurikulum Universitas atau common UGM curriculum), matematika, sains dasar, keteknikan dasar, dan ketekniknukliran dasar, peminatan, dan pilihan bebas sesuai yang ditunjukkan pada Tabel 2.10. Kurikulum Universitas terdiri atas skema SKS yang bersifat wajib dan terintegrasi (23 SKS), dan skema non-SKS yang bersifat wajib. Kurikulum Universitas dengan skema non-SKS yang bersifat wajib yaitu mata kuliah Literasi Bahasa yang menghasilkan sertifikat terstandar yang dapat diakui dunia usaha industri dan/atau dapat diakui pada surat keterangan pendamping ijazah.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f51336",
+           "id": "d7f57003",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">No</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kelompok mata kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Total SKS</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">1</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pendidikan umum</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">23 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">2</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Matematika</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">3</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sains Dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Keteknikan dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">33 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">5</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Ketekniknukliran dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">24 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Peminatan Teknologi Energi Nuklir/Fisika Medis</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">7</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan bebas/transdisiplin</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">16 sks</td></tr></tbody></table>",
             "text_color": "#161616",
@@ -1560,33 +1671,21 @@
             "typography_font_weight": "400",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
+             "size": 15,
              "sizes": []
             },
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.5,
              "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">No</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kelompok mata kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Total SKS</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">1</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pendidikan umum</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">23 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">2</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Matematika</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">3</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sains Dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Keteknikan dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">33 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">5</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Ketekniknukliran dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">24 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Peminatan Teknologi Energi Nuklir/Fisika Medis</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18 sks</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">7</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan bebas/transdisiplin</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">16 sks</td></tr></tbody></table>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f53225",
+           "id": "d7f58ef2",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peta-kurikulum.png",
@@ -1609,13 +1708,12 @@
             },
             "_title": "Gambar: Peta kurikulum Prodi Sarjana Teknik Nukl"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peta-kurikulum.png\" title=\"\" alt=\"Peta kurikulum Prodi Sarjana Teknik Nuklir\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f55114",
+           "id": "d7f5ade1",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Program Studi Teknik Nuklir menyediakan dua peminatan yaitu Peminatan Teknologi Energi Nuklir (TEN) yang mencakup pengembangan keahlian di bidang reaktor nuklir dan proses nuklir, serta Peminatan Fisika Medis. Mahasiswa wajib memilih satu dari dua kelompok peminatan tersebut yaitu dengan mengambil seluruh mata kuliah pilihan wajib peminatan (TEN/Fisika Medis) yang disediakan sebanyak masing-masing 18 SKS.</p>",
             "text_color": "#636363",
@@ -1641,16 +1739,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Program Studi Teknik Nuklir menyediakan dua peminatan yaitu Peminatan Teknologi Energi Nuklir (TEN) yang mencakup pengembangan keahlian di bidang reaktor nuklir dan proses nuklir, serta Peminatan Fisika Medis. Mahasiswa wajib memilih satu dari dua kelompok peminatan tersebut yaitu dengan mengambil seluruh mata kuliah pilihan wajib peminatan (TEN/Fisika Medis) yang disediakan sebanyak masing-masing 18 SKS.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f57003",
+           "id": "d7f5ccd0",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Program Studi Teknik Nuklir juga menyediakan mata kuliah pilihan bebas atau pemilihan minor yang dapat diambil di program studi lain. Tabel 2.18  adalah mata kuliah pilihan bebas yang disediakan 30 sks untuk memenuhi persyaratan jumlah mata kuliah pilihan bebas 16 sks.</p>",
             "text_color": "#636363",
@@ -1676,44 +1772,47 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Program Studi Teknik Nuklir juga menyediakan mata kuliah pilihan bebas atau pemilihan minor yang dapat diambil di program studi lain. Tabel 2.18  adalah mata kuliah pilihan bebas yang disediakan 30 sks untuk memenuhi persyaratan jumlah mata kuliah pilihan bebas 16 sks.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f6866a",
+           "id": "d7f6e337",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f6677b",
+             "id": "d7f6c448",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -1735,25 +1834,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Dokumen Kurikulum 2026"
              },
              "elements": [
               {
-               "id": "d7f5ccd0",
+               "id": "d7f6299d",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1769,6 +1868,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -1798,8 +1898,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f58ef2",
+                 "id": "d7f5ebbf",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -1819,18 +1920,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f5ade1",
+                 "id": "d7f60aae",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Kurikulum 2026",
                   "header_size": "span",
@@ -1850,20 +1949,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kurikulum 2026</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f6488c",
+               "id": "d7f6a559",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1875,13 +1971,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f60aae",
+                 "id": "d7f6677b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Dokumen Kurikulum 2026",
                   "header_size": "h4",
@@ -1918,16 +2015,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Dokumen Kurikulum 2026</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f6299d",
+                 "id": "d7f6866a",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah, capaian pembelajaran, dan peta kurikulum Program Sarjana Teknik Nuklir.</p>",
                   "text_color": "#5B6670",
@@ -1943,21 +2038,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Struktur mata kuliah, capaian pembelajaran, dan peta kurikulum Program Sarjana Teknik Nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f5ebbf",
+                 "id": "d7f6488c",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Panduan-Akademik-Program-Sarjana-Program-Teknik-Nuklir.docx-1.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -1994,9 +2087,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -2011,19 +2102,27 @@
          "isInner": false
         },
         {
-         "id": "d7f8188d",
+         "id": "d7f8755a",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -2031,12 +2130,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Bidang Peminatan"
          },
          "elements": [
           {
-           "id": "d7f6e337",
+           "id": "d7f74004",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Teknologi Energi Nuklir",
             "header_size": "h4",
@@ -2073,16 +2175,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Teknologi Energi Nuklir</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f70226",
+           "id": "d7f75ef3",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Peminatan Teknologi Energi Nuklir berfokus pada penguasaan teknologi reaktor, sistem pembangkitan energi nuklir, termal hidraulika, siklus bahan bakar nuklir, serta analisis keselamatan dan pengelolaan risiko nuklir.</p>",
             "text_color": "#636363",
@@ -2108,16 +2208,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Peminatan Teknologi Energi Nuklir berfokus pada penguasaan teknologi reaktor, sistem pembangkitan energi nuklir, termal hidraulika, siklus bahan bakar nuklir, serta analisis keselamatan dan pengelolaan risiko nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f72115",
+           "id": "d7f77de2",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mahasiswa mempelajari prinsip pengoperasian dan analisis reaktor nuklir, perancangan sistem pembangkit daya nuklir, karakteristik bahan bakar nuklir, serta penerapan teknologi nuklir untuk kebutuhan energi dan industri.</p>",
             "text_color": "#636363",
@@ -2143,16 +2241,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Mahasiswa mempelajari prinsip pengoperasian dan analisis reaktor nuklir, perancangan sistem pembangkit daya nuklir, karakteristik bahan bakar nuklir, serta penerapan teknologi nuklir untuk kebutuhan energi dan industri.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f74004",
+           "id": "d7f79cd1",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Peminatan ini juga memberikan landasan bagi pengembangan kompetensi dalam teknologi proses nuklir, aplikasi radiasi industri, dan prinsip keselamatan, keamanan, serta safeguards nuklir.</p>",
             "text_color": "#636363",
@@ -2178,16 +2274,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Peminatan ini juga memberikan landasan bagi pengembangan kompetensi dalam teknologi proses nuklir, aplikasi radiasi industri, dan prinsip keselamatan, keamanan, serta safeguards nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f75ef3",
+           "id": "d7f7bbc0",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peminatan-ten.png",
@@ -2210,13 +2304,12 @@
             },
             "_title": "Gambar: Peminatan Teknologi Energi Nuklir"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peminatan-ten.png\" title=\"\" alt=\"Peminatan Teknologi Energi Nuklir\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f77de2",
+           "id": "d7f7daaf",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Fisika Medis",
             "header_size": "h4",
@@ -2253,16 +2346,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Fisika Medis</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f79cd1",
+           "id": "d7f7f99e",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Peminatan Fisika Medis berfokus pada penerapan prinsip fisika dan teknologi radiasi dalam bidang kesehatan, khususnya radiologi diagnostik dan intervensional, radioterapi, serta kedokteran nuklir.</p>",
             "text_color": "#636363",
@@ -2288,16 +2379,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Peminatan Fisika Medis berfokus pada penerapan prinsip fisika dan teknologi radiasi dalam bidang kesehatan, khususnya radiologi diagnostik dan intervensional, radioterapi, serta kedokteran nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f7bbc0",
+           "id": "d7f8188d",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mahasiswa dibekali pengetahuan mengenai interaksi radiasi dengan materi biologis, dosimetri radiasi, radiobiologi, instrumentasi medis, serta prinsip proteksi radiasi pada fasilitas kesehatan.</p>",
             "text_color": "#636363",
@@ -2323,16 +2412,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Mahasiswa dibekali pengetahuan mengenai interaksi radiasi dengan materi biologis, dosimetri radiasi, radiobiologi, instrumentasi medis, serta prinsip proteksi radiasi pada fasilitas kesehatan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f7daaf",
+           "id": "d7f8377c",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Kelompok mata kuliah peminatan Fisika Medis disusun mengacu pada surat edaran dari Asosiasi Institusi Pendidikan Fisika Medis Indonesia (AIPFMI) meliputi: Anatomi dan Fisiologi (prasyarat Biologi Dasar), Radiobiologi (prasyarat Biologi Dasar), Fisika kedokteran nuklir (prasyarat Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika Radiodiagnostik dan Intervensional (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika radioterapi (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika radiologi dan dosimetri (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), dan Praktikum Fisika Medis (prasyarat: Praktikum Deteksi dan Pengukuran Radiasi).</p>",
             "text_color": "#636363",
@@ -2358,16 +2445,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kelompok mata kuliah peminatan Fisika Medis disusun mengacu pada surat edaran dari Asosiasi Institusi Pendidikan Fisika Medis Indonesia (AIPFMI) meliputi: Anatomi dan Fisiologi (prasyarat Biologi Dasar), Radiobiologi (prasyarat Biologi Dasar), Fisika kedokteran nuklir (prasyarat Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika Radiodiagnostik dan Intervensional (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika radioterapi (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), Fisika radiologi dan dosimetri (prasyarat: Biologi Dasar, Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi), dan Praktikum Fisika Medis (prasyarat: Praktikum Deteksi dan Pengukuran Radiasi).</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f7f99e",
+           "id": "d7f8566b",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peminatan-fisika-medis.png",
@@ -2390,27 +2475,33 @@
             },
             "_title": "Gambar: Peminatan Fisika Medis"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-peminatan-fisika-medis.png\" title=\"\" alt=\"Peminatan Fisika Medis\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d7f9aab0",
+         "id": "d7fa077d",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -2418,12 +2509,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Statistik Mahasiswa dan Alumni"
          },
          "elements": [
           {
-           "id": "d7f8566b",
+           "id": "d7f8b338",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Nuklir UGM telah menghasilkan lulusan yang berkontribusi dalam pengembangan teknologi, penelitian, industri, kesehatan, dan berbagai sektor profesional lainnya.</p>",
             "text_color": "#636363",
@@ -2449,16 +2543,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Teknik Nuklir UGM telah menghasilkan lulusan yang berkontribusi dalam pengembangan teknologi, penelitian, industri, kesehatan, dan berbagai sektor profesional lainnya.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f8755a",
+           "id": "d7f8d227",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Berdasarkan data akademik hingga Desember 2025, Program Sarjana Teknik Nuklir UGM telah menghasilkan 1.619 lulusan sejak tahun 1977, dengan jumlah mahasiswa aktif sebanyak 307 orang.</p>",
             "text_color": "#636363",
@@ -2484,16 +2576,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Berdasarkan data akademik hingga Desember 2025, Program Sarjana Teknik Nuklir UGM telah menghasilkan 1.619 lulusan sejak tahun 1977, dengan jumlah mahasiswa aktif sebanyak 307 orang.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f89449",
+           "id": "d7f8f116",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-lulusan-per-angkatan-scaled.png",
@@ -2516,13 +2606,12 @@
             },
             "_title": "Gambar: Lulusan dan mahasiswa Teknik Nuklir per "
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-lulusan-per-angkatan-scaled.png\" title=\"\" alt=\"Lulusan dan mahasiswa Teknik Nuklir per angkatan, Desember 2025\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f8b338",
+           "id": "d7f91005",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Lulusan Program Sarjana Teknik Nuklir memiliki peluang karier yang luas, baik pada sektor kenukliran maupun sektor nonkenukliran. Kompetensi fundamental dalam bidang keteknikan, analisis data, pemodelan, sistem, dan pemecahan masalah memungkinkan lulusan untuk beradaptasi dengan berbagai kebutuhan profesional.</p>",
             "text_color": "#636363",
@@ -2548,16 +2637,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Lulusan Program Sarjana Teknik Nuklir memiliki peluang karier yang luas, baik pada sektor kenukliran maupun sektor nonkenukliran. Kompetensi fundamental dalam bidang keteknikan, analisis data, pemodelan, sistem, dan pemecahan masalah memungkinkan lulusan untuk beradaptasi dengan berbagai kebutuhan profesional.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f8d227",
+           "id": "d7f92ef4",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Sebaran Karier Alumni",
             "header_size": "h4",
@@ -2594,16 +2681,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Sebaran Karier Alumni</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f8f116",
+           "id": "d7f94de3",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Hasil tracer study alumni periode 2020–2025 menunjukkan bahwa lulusan Teknik Nuklir UGM berkarier di berbagai bidang, antara lain industri manufaktur, jasa dan konsultansi, teknologi informasi, sektor kesehatan, pemerintahan, pendidikan, serta industri dan penelitian nuklir.</p>",
             "text_color": "#636363",
@@ -2629,16 +2714,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Hasil tracer study alumni periode 2020–2025 menunjukkan bahwa lulusan Teknik Nuklir UGM berkarier di berbagai bidang, antara lain industri manufaktur, jasa dan konsultansi, teknologi informasi, sektor kesehatan, pemerintahan, pendidikan, serta industri dan penelitian nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f91005",
+           "id": "d7f96cd2",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Keberagaman sektor pekerjaan tersebut menunjukkan bahwa pendidikan Teknik Nuklir UGM tidak hanya menghasilkan kompetensi spesifik di bidang teknologi nuklir, tetapi juga kemampuan keteknikan dan profesional yang dapat diterapkan secara luas.</p>",
             "text_color": "#636363",
@@ -2664,16 +2747,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Keberagaman sektor pekerjaan tersebut menunjukkan bahwa pendidikan Teknik Nuklir UGM tidak hanya menghasilkan kompetensi spesifik di bidang teknologi nuklir, tetapi juga kemampuan keteknikan dan profesional yang dapat diterapkan secara luas.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f92ef4",
+           "id": "d7f98bc1",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-karier-alumni.png",
@@ -2696,13 +2777,12 @@
             },
             "_title": "Gambar: Hasil tracer study lulusan 2020–2025"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-karier-alumni.png\" title=\"\" alt=\"Hasil tracer study lulusan 2020–2025\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f94de3",
+           "id": "d7f9aab0",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Pengembangan Kompetensi Alumni",
             "header_size": "h4",
@@ -2739,16 +2819,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Pengembangan Kompetensi Alumni</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f96cd2",
+           "id": "d7f9c99f",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program studi secara berkala melaksanakan evaluasi dan penelusuran alumni untuk memperoleh informasi mengenai perkembangan karier, kebutuhan kompetensi, serta relevansi pendidikan terhadap dunia kerja.</p>",
             "text_color": "#636363",
@@ -2774,16 +2852,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program studi secara berkala melaksanakan evaluasi dan penelusuran alumni untuk memperoleh informasi mengenai perkembangan karier, kebutuhan kompetensi, serta relevansi pendidikan terhadap dunia kerja.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f98bc1",
+           "id": "d7f9e88e",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Hasil evaluasi tersebut digunakan sebagai salah satu dasar pengembangan kurikulum, peningkatan kualitas pembelajaran, dan penguatan jejaring antara program studi, alumni, serta pengguna lulusan.</p>",
             "text_color": "#636363",
@@ -2809,30 +2885,35 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Hasil evaluasi tersebut digunakan sebagai salah satu dasar pengembangan kurikulum, peningkatan kualitas pembelajaran, dan penguatan jejaring antara program studi, alumni, serta pengguna lulusan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d7fbb88f",
+         "id": "d7fc155c",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -2840,12 +2921,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Student Final Project"
          },
          "elements": [
           {
-           "id": "d7f9e88e",
+           "id": "d7fa455b",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Inovasi dan Perancangan Teknologi Nuklir oleh Mahasiswa",
             "header_size": "h4",
@@ -2882,16 +2966,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Inovasi dan Perancangan Teknologi Nuklir oleh Mahasiswa</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fa077d",
+           "id": "d7fa644a",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Sebagai bagian dari proses pembelajaran, mahasiswa Program Sarjana Teknik Nuklir UGM mengembangkan kompetensi penelitian dan rekayasa melalui kegiatan skripsi dan capstone design. Kegiatan ini menjadi sarana bagi mahasiswa untuk menerapkan teori dan keterampilan yang telah dipelajari selama perkuliahan dalam menyelesaikan permasalahan keteknikan secara sistematis, inovatif, dan bertanggung jawab.</p>",
             "text_color": "#636363",
@@ -2917,16 +2999,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Sebagai bagian dari proses pembelajaran, mahasiswa Program Sarjana Teknik Nuklir UGM mengembangkan kompetensi penelitian dan rekayasa melalui kegiatan skripsi dan capstone design. Kegiatan ini menjadi sarana bagi mahasiswa untuk menerapkan teori dan keterampilan yang telah dipelajari selama perkuliahan dalam menyelesaikan permasalahan keteknikan secara sistematis, inovatif, dan bertanggung jawab.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fa266c",
+           "id": "d7fa8339",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Melalui mata kuliah Perancangan Sistem Nuklir I dan II, mahasiswa diarahkan untuk mengembangkan rancangan sistem, komponen, atau proses nuklir berdasarkan kebutuhan dan batasan yang ditetapkan. Proses perancangan mempertimbangkan aspek keselamatan, keamanan, keberlanjutan, serta kelayakan teknis. Sementara itu, melalui kegiatan skripsi, mahasiswa mengembangkan kemampuan penelitian ilmiah, mulai dari identifikasi permasalahan, perumusan metode, pengumpulan dan pengolahan data, hingga analisis hasil dan penyusunan laporan ilmiah.</p>",
             "text_color": "#636363",
@@ -2952,16 +3032,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Melalui mata kuliah Perancangan Sistem Nuklir I dan II, mahasiswa diarahkan untuk mengembangkan rancangan sistem, komponen, atau proses nuklir berdasarkan kebutuhan dan batasan yang ditetapkan. Proses perancangan mempertimbangkan aspek keselamatan, keamanan, keberlanjutan, serta kelayakan teknis. Sementara itu, melalui kegiatan skripsi, mahasiswa mengembangkan kemampuan penelitian ilmiah, mulai dari identifikasi permasalahan, perumusan metode, pengumpulan dan pengolahan data, hingga analisis hasil dan penyusunan laporan ilmiah.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fa455b",
+           "id": "d7faa228",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Topik tugas akhir mahasiswa dapat mencakup bidang teknologi energi nuklir, sistem reaktor, fisika medis, proteksi radiasi, instrumentasi, teknologi radiasi, komputasi, serta pengembangan aplikasi teknologi nuklir lainnya. Halaman ini menampilkan karya dan inovasi mahasiswa sebagai bentuk diseminasi hasil pembelajaran, penguatan budaya akademik, serta dokumentasi kontribusi mahasiswa terhadap perkembangan teknologi nuklir.</p>",
             "text_color": "#636363",
@@ -2987,16 +3065,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Topik tugas akhir mahasiswa dapat mencakup bidang teknologi energi nuklir, sistem reaktor, fisika medis, proteksi radiasi, instrumentasi, teknologi radiasi, komputasi, serta pengembangan aplikasi teknologi nuklir lainnya. Halaman ini menampilkan karya dan inovasi mahasiswa sebagai bentuk diseminasi hasil pembelajaran, penguatan budaya akademik, serta dokumentasi kontribusi mahasiswa terhadap perkembangan teknologi nuklir.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fa644a",
+           "id": "d7fac117",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Topik tugas akhir: Teknologi Energi Nuklir",
             "header_size": "h4",
@@ -3033,16 +3109,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Topik tugas akhir: Teknologi Energi Nuklir</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fa8339",
+           "id": "d7fae006",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p><strong>Nuclear Reaktor</strong></p>",
             "text_color": "#636363",
@@ -3068,16 +3142,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><strong>Nuclear Reaktor</strong></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7faa228",
+           "id": "d7fafef5",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Micro Reactor (MIR)</li><li>High Temperature Reactor (HTR)</li><li>Fast Breeder Reactor (FBR)</li><li>Floating Reactor (FLR)</li><li>Accelerator Driven System (ADS)</li><li>Molten Salt Reactor (MSR)</li><li>Light Water cooled Reactor (LWR)</li><li>Fusion Reactor (FUR)</li></ul>",
             "text_color": "#636363",
@@ -3103,16 +3175,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<ul><li>Micro Reactor (MIR)</li><li>High Temperature Reactor (HTR)</li><li>Fast Breeder Reactor (FBR)</li><li>Floating Reactor (FLR)</li><li>Accelerator Driven System (ADS)</li><li>Molten Salt Reactor (MSR)</li><li>Light Water cooled Reactor (LWR)</li><li>Fusion Reactor (FUR)</li></ul>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fac117",
+           "id": "d7fb1de4",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p><strong>Proses Nuklir</strong></p>",
             "text_color": "#636363",
@@ -3138,16 +3208,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><strong>Proses Nuklir</strong></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fae006",
+           "id": "d7fb3cd3",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Front End (FEND)</li><li>Backend (BEND)</li><li>Pengolahan limbah radioaktif (RadW)</li></ul>",
             "text_color": "#636363",
@@ -3173,16 +3241,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<ul><li>Front End (FEND)</li><li>Backend (BEND)</li><li>Pengolahan limbah radioaktif (RadW)</li></ul>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fafef5",
+           "id": "d7fb5bc2",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p><strong>Aplikasi Nuklir</strong></p>",
             "text_color": "#636363",
@@ -3208,16 +3274,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><strong>Aplikasi Nuklir</strong></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fb1de4",
+           "id": "d7fb7ab1",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Aplikasi radioisotop (ARI)</li><li>Aplikasi radiasi (ARA)</li><li>Keamanan nuklir (NS)</li><li>Radiasi. lingkungan (ERad)</li><li>Detektor (DET)</li><li>Keselamatan radiasi (RadSafe)</li></ul>",
             "text_color": "#636363",
@@ -3243,16 +3307,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<ul><li>Aplikasi radioisotop (ARI)</li><li>Aplikasi radiasi (ARA)</li><li>Keamanan nuklir (NS)</li><li>Radiasi. lingkungan (ERad)</li><li>Detektor (DET)</li><li>Keselamatan radiasi (RadSafe)</li></ul>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fb3cd3",
+           "id": "d7fb99a0",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-topik-ta-ten.png",
@@ -3275,13 +3337,12 @@
             },
             "_title": "Gambar: Jumlah mahasiswa per topik Teknologi Ene"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-topik-ta-ten.png\" title=\"\" alt=\"Jumlah mahasiswa per topik Teknologi Energi Nuklir, 2021–2024\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fb5bc2",
+           "id": "d7fbb88f",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Topik tugas akhir: Fisika Medis",
             "header_size": "h4",
@@ -3318,16 +3379,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Topik tugas akhir: Fisika Medis</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fb7ab1",
+           "id": "d7fbd77e",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Boron Neutron Capture Therapy (BNCT).</li><li>Carbon Ion Radiation Therapy (CIRT).</li><li>Proton Therapy (PT).</li><li>Negative Pi Meson therapy (NPMT).</li><li>Fast Neutron Therapy (FNT).</li><li>Design and Evaluation of Shielding for LINAC, Proton, carbon ion therapi.</li><li>Therapy Planning System (TPS).</li></ul>",
             "text_color": "#636363",
@@ -3353,16 +3412,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<ul><li>Boron Neutron Capture Therapy (BNCT).</li><li>Carbon Ion Radiation Therapy (CIRT).</li><li>Proton Therapy (PT).</li><li>Negative Pi Meson therapy (NPMT).</li><li>Fast Neutron Therapy (FNT).</li><li>Design and Evaluation of Shielding for LINAC, Proton, carbon ion therapi.</li><li>Therapy Planning System (TPS).</li></ul>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fb99a0",
+           "id": "d7fbf66d",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-topik-ta-fisika-medis.png",
@@ -3385,27 +3442,33 @@
             },
             "_title": "Gambar: Jumlah mahasiswa per topik Fisika Medis,"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tn-topik-ta-fisika-medis.png\" title=\"\" alt=\"Jumlah mahasiswa per topik Fisika Medis, 2021–2023\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d800cbc5",
+         "id": "d8012892",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -3413,12 +3476,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Laporan Kinerja Akademik"
          },
          "elements": [
           {
-           "id": "d7fbf66d",
+           "id": "d7fc533a",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
             "title": "Komitmen terhadap Mutu Pendidikan dan Perbaikan Berkelanjutan",
             "header_size": "h4",
@@ -3455,16 +3521,14 @@
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Komitmen terhadap Mutu Pendidikan dan Perbaikan Berkelanjutan</h4>\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fc155c",
+           "id": "d7fc7229",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Nuklir UGM berkomitmen untuk menyelenggarakan pendidikan tinggi yang berkualitas melalui penerapan sistem penjaminan mutu akademik dan evaluasi pembelajaran secara berkelanjutan.</p>",
             "text_color": "#636363",
@@ -3490,16 +3554,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program Sarjana Teknik Nuklir UGM berkomitmen untuk menyelenggarakan pendidikan tinggi yang berkualitas melalui penerapan sistem penjaminan mutu akademik dan evaluasi pembelajaran secara berkelanjutan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fc344b",
+           "id": "d7fc9118",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Pelaksanaan pendidikan menggunakan pendekatan Outcome-Based Education (OBE), dengan menempatkan Capaian Pembelajaran Lulusan (CPL) sebagai dasar dalam perancangan, pelaksanaan, dan evaluasi proses pembelajaran.</p>",
             "text_color": "#636363",
@@ -3525,16 +3587,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Pelaksanaan pendidikan menggunakan pendekatan Outcome-Based Education (OBE), dengan menempatkan Capaian Pembelajaran Lulusan (CPL) sebagai dasar dalam perancangan, pelaksanaan, dan evaluasi proses pembelajaran.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fc533a",
+           "id": "d7fcb007",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Evaluasi akademik dilaksanakan melalui penilaian capaian pembelajaran mata kuliah, pemantauan ketercapaian CPL, evaluasi pelaksanaan kurikulum, serta pengumpulan masukan dari mahasiswa, alumni, dan pengguna lulusan.</p>",
             "text_color": "#636363",
@@ -3560,16 +3620,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Evaluasi akademik dilaksanakan melalui penilaian capaian pembelajaran mata kuliah, pemantauan ketercapaian CPL, evaluasi pelaksanaan kurikulum, serta pengumpulan masukan dari mahasiswa, alumni, dan pengguna lulusan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fc7229",
+           "id": "d7fccef6",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program studi juga melaksanakan peninjauan kurikulum secara berkala dengan mempertimbangkan perkembangan ilmu pengetahuan dan teknologi, kebutuhan industri, serta standar mutu pendidikan keteknikan nasional dan internasional.</p>",
             "text_color": "#636363",
@@ -3595,16 +3653,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Program studi juga melaksanakan peninjauan kurikulum secara berkala dengan mempertimbangkan perkembangan ilmu pengetahuan dan teknologi, kebutuhan industri, serta standar mutu pendidikan keteknikan nasional dan internasional.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fc9118",
+           "id": "d7fcede5",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Sebagai bagian dari transparansi dan akuntabilitas akademik, halaman ini menyajikan ringkasan capaian kinerja program studi, perkembangan kualitas pendidikan, hasil evaluasi kurikulum, serta dokumentasi kegiatan peningkatan mutu akademik.</p>",
             "text_color": "#636363",
@@ -3630,16 +3686,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Sebagai bagian dari transparansi dan akuntabilitas akademik, halaman ini menyajikan ringkasan capaian kinerja program studi, perkembangan kualitas pendidikan, hasil evaluasi kurikulum, serta dokumentasi kegiatan peningkatan mutu akademik.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7fcb007",
+           "id": "d7fd0cd4",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Melalui mekanisme evaluasi dan perbaikan berkelanjutan, Program Sarjana Teknik Nuklir UGM berupaya mempertahankan relevansi, kualitas, dan daya saing lulusannya di tingkat nasional maupun internasional.</p>",
             "text_color": "#636363",
@@ -3665,44 +3719,47 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Melalui mekanisme evaluasi dan perbaikan berkelanjutan, Program Sarjana Teknik Nuklir UGM berupaya mempertahankan relevansi, kualitas, dan daya saing lulusannya di tingkat nasional maupun internasional.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d800acd6",
+           "id": "d80109a3",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7fda77f",
+             "id": "d7fe044c",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -3724,25 +3781,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025"
              },
              "elements": [
               {
-               "id": "d7fd0cd4",
+               "id": "d7fd69a1",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3758,6 +3815,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -3787,8 +3845,9 @@
                },
                "elements": [
                 {
-                 "id": "d7fccef6",
+                 "id": "d7fd2bc3",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -3808,18 +3867,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fcede5",
+                 "id": "d7fd4ab2",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2024/2025",
                   "header_size": "span",
@@ -3839,20 +3896,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2024/2025</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7fd8890",
+               "id": "d7fde55d",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3864,13 +3918,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7fd4ab2",
+                 "id": "d7fda77f",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2024/2025",
                   "header_size": "h4",
@@ -3907,16 +3962,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2024/2025</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fd69a1",
+                 "id": "d7fdc66e",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>",
                   "text_color": "#5B6670",
@@ -3932,21 +3985,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fd2bc3",
+                 "id": "d7fd8890",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-TA2024-2025-Final.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -3983,9 +4034,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -3994,18 +4043,18 @@
              "isInner": false
             },
             {
-             "id": "d7fe9ef7",
+             "id": "d7fefbc4",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -4027,25 +4076,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024"
              },
              "elements": [
               {
-               "id": "d7fe044c",
+               "id": "d7fe6119",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4061,6 +4110,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -4090,8 +4140,9 @@
                },
                "elements": [
                 {
-                 "id": "d7fdc66e",
+                 "id": "d7fe233b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -4111,18 +4162,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fde55d",
+                 "id": "d7fe422a",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2023/2024",
                   "header_size": "span",
@@ -4142,20 +4191,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2023/2024</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7fe8008",
+               "id": "d7fedcd5",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4167,13 +4213,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7fe422a",
+                 "id": "d7fe9ef7",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2023/2024",
                   "header_size": "h4",
@@ -4210,16 +4257,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2023/2024</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fe6119",
+                 "id": "d7febde6",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>",
                   "text_color": "#5B6670",
@@ -4235,21 +4280,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fe233b",
+                 "id": "d7fe8008",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Akademik-Prodi-STN-TA2023-2024-Final.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -4286,9 +4329,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -4297,18 +4338,18 @@
              "isInner": false
             },
             {
-             "id": "d7ff966f",
+             "id": "d7fff33c",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -4330,25 +4371,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023"
              },
              "elements": [
               {
-               "id": "d7fefbc4",
+               "id": "d7ff5891",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4364,6 +4405,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -4393,8 +4435,9 @@
                },
                "elements": [
                 {
-                 "id": "d7febde6",
+                 "id": "d7ff1ab3",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -4414,18 +4457,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fedcd5",
+                 "id": "d7ff39a2",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2022/2023",
                   "header_size": "span",
@@ -4445,20 +4486,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2022/2023</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7ff7780",
+               "id": "d7ffd44d",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4470,13 +4508,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7ff39a2",
+                 "id": "d7ff966f",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2022/2023",
                   "header_size": "h4",
@@ -4513,16 +4552,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2022/2023</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7ff5891",
+                 "id": "d7ffb55e",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>",
                   "text_color": "#5B6670",
@@ -4538,21 +4575,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7ff1ab3",
+                 "id": "d7ff7780",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2022-2023-10-04-Final.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -4589,9 +4624,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -4600,18 +4633,18 @@
              "isInner": false
             },
             {
-             "id": "d8008de7",
+             "id": "d800eab4",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -4633,25 +4666,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022"
              },
              "elements": [
               {
-               "id": "d7fff33c",
+               "id": "d8005009",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4667,6 +4700,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -4696,8 +4730,9 @@
                },
                "elements": [
                 {
-                 "id": "d7ffb55e",
+                 "id": "d800122b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -4717,18 +4752,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7ffd44d",
+                 "id": "d800311a",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2021/2022",
                   "header_size": "span",
@@ -4748,20 +4781,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2021/2022</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d8006ef8",
+               "id": "d800cbc5",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -4773,13 +4803,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d800311a",
+                 "id": "d8008de7",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2021/2022",
                   "header_size": "h4",
@@ -4816,16 +4847,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2021/2022</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d8005009",
+                 "id": "d800acd6",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>",
                   "text_color": "#5B6670",
@@ -4841,21 +4870,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d800122b",
+                 "id": "d8006ef8",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2021-2022-09-19-Final.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -4892,9 +4919,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
