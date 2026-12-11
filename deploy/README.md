@@ -19,4 +19,4 @@ v1 = tempat mengerjakan dan melihat. tf = produksi, dipasang saat laptop kampus 
 
 ## Belum tercakup
 
-Home, header, footer, 38 profil dosen, KBK induk, Publikasi dan Riset.
+Header, footer, Publikasi dan Riset (`16898`). Home, Publikasi (`16916`), KBK induk (`16768`), dan 38 profil dosen sudah tercakup di `deploy/halaman/`.
