@@ -50,17 +50,41 @@
     return '<div class="kt-kartu"><div class="kt-kartu-foto"></div><div class="kt-kartu-isi"><h3>' + lorem(true) + '</h3><p>' + lorem(true) + '</p></div></div>';
   }
   function tema(t) {
-    var riset = (t.riset || []).slice(0, 5), pub = (t.publikasi || []).slice(0, 5);
     var li = function (x) { return '<li>' + esc(x) + '</li>'; };
     var lp = function (p) {
       var doi = p.doi && /^10\./.test(p.doi) ? ' <a href="https://doi.org/' + esc(p.doi) + '" target="_blank" rel="noopener">DOI ↗</a>' : '';
       return '<li>' + esc(p.sitasi) + doi + '</li>';
     };
+    var dana = (t.pendanaan || []).map(function (d) { return '<li class="kt-dana"><b>' + esc(d.judul) + '</b>' + esc(d.periode) + ' · ' + esc(d.sumber) + '</li>'; });
+    if (!dana.length) dana = (t.riset || []).map(li);                         // data lama: daftar "riset terkait" = pendanaan
+    var pub = (t.publikasi || []).map(lp);
+    var paten = (t.paten || []).map(function (x) { return '<li class="kt-paten"><b>' + esc(x.judul) + '</b>' + esc(x.jenis) + ' ' + esc(x.nomor) + (x.tahun ? ' · ' + esc(x.tahun) : '') + '</li>'; });
+    var tim = (t.tim || []).map(function (d) { return d.url ? '<a href="' + esc(d.url) + '">' + esc(d.nama) + '</a>' : esc(d.nama); });
+    var paras = (t.deskripsi_lengkap && t.deskripsi_lengkap.length) ? t.deskripsi_lengkap : (t.deskripsi ? [t.deskripsi] : []);
+    var foto = t.gambar ? '<div class="kt-tema-foto"><img src="' + esc(BASE + '/' + t.gambar) + '" alt="' + esc(t.judul || 'Dokumentasi penelitian') + '" loading="lazy"></div>' : '';
+    var kolom = function (judul, daftar) { return '<div><span class="kt-kicker" style="margin:0">' + judul + '</span><ul>' + (daftar.length ? daftar.join('') : '<li>' + lorem() + '</li>') + '</ul></div>'; };
+    var lengkap = '<div class="kt-tema-isi satu">' + kolom('Pendanaan', dana) + (paten.length ? kolom('Paten', paten) : '') + kolom('Publikasi terpilih', pub) + '</div>';
     return '<div class="kt-tile putih kt-tema" style="min-height:0;display:block"><div class="kt-tema-kepala"><h3 class="kt-h3">' + (t.no ? '<span class="kt-no" style="margin-right:10px;vertical-align:middle">' + t.no + '</span>' : '') +
-      (t.judul ? esc(t.judul) : lorem(true)) + '</h3>' + (t.jumlah_publikasi ? '<span class="kt-tag">' + num(t.jumlah_publikasi) + ' publikasi</span>' : '') + '</div>' +
-      (t.deskripsi ? '<p style="margin:0">' + esc(t.deskripsi) + '</p>' : loremP()) +
-      '<div class="kt-tema-isi"><div><span class="kt-kicker" style="margin:0">Riset terkait</span><ul>' + (riset.length ? riset.map(li).join('') : '<li>' + lorem() + '</li>') + '</ul></div>' +
-      '<div><span class="kt-kicker" style="margin:0">Publikasi terpilih</span><ul>' + (pub.length ? pub.map(lp).join('') : '<li>' + lorem() + '</li>') + '</ul></div></div></div>';
+      (t.judul ? esc(t.judul) : lorem(true)) + '</h3>' + (t.jumlah_publikasi || pub.length ? '<span class="kt-tag">' + num(t.jumlah_publikasi || pub.length) + ' publikasi</span>' : '') + '</div>' +
+      '<div class="kt-tema-atas' + (foto ? ' berfoto' : '') + '"><div>' + (tim.length ? '<p class="kt-tim"><span class="kt-kicker" style="margin:0 8px 0 0">Tim</span>' + tim.join(', ') + '</p>' : '') +
+      (paras.length ? '<p style="margin:0">' + esc(paras[0]) + '</p>' : loremP()) +
+      '</div>' + foto + '</div>' +
+      '<details class="kt-lipat"><summary>Baca selengkapnya</summary>' + paras.slice(1).map(function (x) { return '<p style="margin:10px 0 0;max-width:900px">' + esc(x) + '</p>'; }).join('') + lengkap + '</details></div>';
+  }
+
+  var POLA = { 3: [[8, 2], [4, 1], [4, 1]], 4: [[6, 2], [6, 1], [3, 1], [3, 1]], 5: [[6, 2], [3, 1], [3, 1], [3, 1], [3, 1]],
+               6: [[6, 2], [3, 1], [3, 1], [3, 1], [3, 1], [12, 1]], 7: [[6, 2], [3, 1], [3, 1], [3, 1], [3, 1], [4, 1], [4, 1], [4, 1]] };
+  function galeri(g) {
+    var n = Math.min(g.length, 8), pola = POLA[n >= 8 ? 7 : n];
+    if (!pola) return '';
+    var pakai = g.slice(0, n >= 8 ? 8 : n);
+    if (n >= 8) pola = [[6, 2], [3, 1], [3, 1], [3, 1], [3, 1], [4, 1], [4, 1], [4, 1]];
+    return '<div class="kt-galeri">' + pakai.slice(0, pola.length).map(function (x, i) {
+      return '<figure class="kt-gal' + (i === 0 ? ' besar' : '') + '" style="grid-column:span ' + pola[i][0] + ';grid-row:span ' + pola[i][1] + '">' +
+        '<img src="' + esc(BASE + '/' + x.gambar) + '" alt="' + esc(x.judul || 'Dokumentasi riset') + '" loading="lazy">' +
+        (x.contoh ? '<span class="kt-contoh" data-lorem="1">Gambar contoh</span>' : '') +
+        (x.judul ? '<figcaption>' + esc(x.judul) + '</figcaption>' : '') + '</figure>';
+    }).join('') + '</div>';
   }
 
   function render(k) {
@@ -75,14 +99,31 @@
     // b. statistik bento
     h.push('<div class="kt-grid" style="margin-top:16px">' + stat('lime pola', st.dosen, 'Dosen anggota') + stat('putih', st.kompetensi, 'Bidang kompetensi') +
       stat('abu', st.tema, 'Tema penelitian') + stat('navy pola', st.publikasi, 'Publikasi terpilih') + '</div>');
+    if (k.galeri && k.galeri.length >= 3) h.push(sec('Galeri riset', galeri(k.galeri)));
     // c. kompetensi
+    var bdg = k.bidang || [];
+    var dosenLink = function (d) { return d.url ? '<a href="' + esc(d.url) + '">' + esc(d.nama) + '</a>' : esc(d.nama); };
     var kp = (k.kompetensi || []).map(function (c) {
+      var daftar = bdg.filter(function (b) { return b.subkbk === c.judul; });
+      if (daftar.length) {
+        return '<div class="kt-tile putih"><div class="kt-angka">' + c.no + '</div><h3>' + esc(c.judul) + '</h3><p>' + (c.deskripsi ? esc(c.deskripsi) : '') + '</p>' +
+          '<ul class="kt-bidang">' + daftar.map(function (b) {
+            return '<li><b>' + esc(b.bidang) + '</b>' + (b.en ? '<em>' + esc(b.en) + '</em>' : '') + '<span class="kt-dosen">' + (b.dosen || []).map(dosenLink).join(', ') + '</span></li>';
+          }).join('') + '</ul></div>';
+      }
       return '<div class="kt-tile putih"><div class="kt-angka">' + c.no + '</div><h3>' + esc(c.judul) + '</h3><p>' + (c.deskripsi ? esc(c.deskripsi) : lorem()) + '</p></div>';
     }).join('') || [1, 2, 3].map(function (n) { return '<div class="kt-tile putih"><div class="kt-angka">' + n + '</div><h3>' + lorem(true) + '</h3><p>' + lorem() + '</p></div>'; }).join('');
-    h.push(sec('Kompetensi &amp; keahlian', '<div class="kt-komp">' + kp + '</div>'));
+    h.push(sec('Kompetensi &amp; keahlian', '<div class="kt-komp' + (bdg.length ? ' kt-komp-bidang' : '') + '">' + kp + '</div>'));
     // d. anggota
     var ag = (k.anggota || []).map(function (a) { return kartu(a, k.ketua); }).join('') || kartuLorem() + kartuLorem() + kartuLorem();
     h.push(sec('Anggota', '<div class="kt-anggota">' + ag + '</div>'));
+    if (k.peta_jalan && k.peta_jalan.gambar) {
+      var pj = k.peta_jalan, lain = pj.lainnya || [];
+      h.push(sec('Peta jalan penelitian', '<figure class="kt-peta"><img src="' + esc(BASE + '/' + pj.gambar) + '" alt="' + esc(pj.alt || pj.judul || 'Peta jalan penelitian') + '" loading="lazy"></figure>' +
+        (lain.length ? '<div class="kt-peta-lain">' + lain.map(function (x) {
+          return '<a class="kt-peta-kartu" href="' + esc(BASE + '/' + x.gambar) + '" target="_blank" rel="noopener"><img src="' + esc(BASE + '/' + x.gambar) + '" alt="' + esc(x.judul) + '" loading="lazy"><span>' + esc(x.judul) + '</span></a>';
+        }).join('') + '</div>' : '')));
+    }
     // e. tema penelitian
     var tm = (k.tema || []).length ? k.tema.map(tema).join('') : tema({ no: 1 }) + tema({ no: 2 });
     h.push(sec('Tema penelitian', tm));

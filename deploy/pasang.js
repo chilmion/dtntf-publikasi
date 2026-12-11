@@ -47,6 +47,10 @@ window.DTNTF = (() => {
         if (Array.isArray(h.settings)) h.settings = {};
         if (!h.settings.padding) h.settings.padding = { unit: 'px', top: '10', right: '10', bottom: '10', left: '10', isLinked: true };
       }
+      // Widget publikasi otomatis profil dosen: muat CSS+JS dari SHA paket aktif di v1.
+      if (h.widgetType === 'html' && typeof h.settings?.html === 'string' && h.settings.html.includes('data-mode="luaran"') && !h.settings.html.includes('profil-luaran.js')) {
+        h.settings.html += '\n<link rel="stylesheet" href="' + dasarUrl + 'profil-luaran.css">\n<script src="' + dasarUrl + 'profil-luaran.js"></script>';
+      }
       if (typeof h.url === 'string' && h.url.includes('tf.ugm.ac.id/wp-content') && 'id' in h) h.id = '';
       return h;
     }
@@ -178,7 +182,11 @@ window.DTNTF = (() => {
         // Cadangan di browser; kalau gagal disimpan, halaman tidak disentuh.
         localStorage.setItem('__dtntf_cad_' + id, JSON.stringify(lama.meta));
         const meta = { _elementor_data: data, _elementor_edit_mode: 'builder' };
-        if (isi.custom_css) meta._elementor_page_settings = Object.assign({}, Array.isArray(lama.meta._elementor_page_settings) ? {} : lama.meta._elementor_page_settings, { custom_css: isi.custom_css });
+        const ps = Object.assign({}, Array.isArray(lama.meta._elementor_page_settings) ? {} : lama.meta._elementor_page_settings);
+        let psChanged = false;
+        if (isi.custom_css !== undefined && isi.custom_css !== '') { ps.custom_css = isi.custom_css; psChanged = true; }
+        if (isi.eael_custom_js) { ps.eael_custom_js = isi.eael_custom_js.split('@paket-deploy').join('@' + sha); psChanged = true; }
+        if (psChanged) meta._elementor_page_settings = ps;
         await api('pages/' + id, { meta, template: 'elementor_header_footer' });
         const baru = await api('pages/' + id + '?context=edit&_fields=meta');
         hasil.push([k, baru.meta._elementor_data === data ? 'ok' : 'BEDA setelah disimpan, cek halaman', id]);

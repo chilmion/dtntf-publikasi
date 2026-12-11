@@ -147,35 +147,37 @@
     var cv = d.cv || {}, id = cv.identitas || {}, pub = d.publikasi || [], t = d.tautan || {}, m = d.metrik || {};
     var h = [];
 
-    // 1. Data diri
-    var kv = function (lb, isi, lebar) { return '<div' + (lebar ? ' class="s-penuh"' : '') + '><span class="kt-kicker">' + lb + '</span><b>' + isi + '</b></div>'; };
-    h.push(bagian(1, 'Data diri', '<div class="kt-pasang">' +
-      kv('Nama lengkap', esc(id.nama_lengkap || ((d.nama || '') + (d.gelar ? ', ' + d.gelar : ''))), true) +
-      kv('Bidang kepakaran', id.bidang_kepakaran ? esc(id.bidang_kepakaran) : lorem(true)) +
-      kv('Email', d.email ? '<a href="mailto:' + esc(d.email) + '">' + esc(d.email) + '</a>' : lorem(true)) +
-      '</div>'));
+    if (akar.getAttribute('data-mode') !== 'luaran') {
+      // 1. Data diri
+      var kv = function (lb, isi, lebar) { return '<div' + (lebar ? ' class="s-penuh"' : '') + '><span class="kt-kicker">' + lb + '</span><b>' + isi + '</b></div>'; };
+      h.push(bagian(1, 'Data diri', '<div class="kt-pasang">' +
+        kv('Nama lengkap', esc(id.nama_lengkap || ((d.nama || '') + (d.gelar ? ', ' + d.gelar : ''))), true) +
+        kv('Bidang kepakaran', id.bidang_kepakaran ? esc(id.bidang_kepakaran) : lorem(true)) +
+        kv('Email', d.email ? '<a href="mailto:' + esc(d.email) + '">' + esc(d.email) + '</a>' : lorem(true)) +
+        '</div>'));
 
-    // 2-6. riwayat
-    h.push(bagian(2, 'Riwayat pendidikan', riwayat(cv.pendidikan)));
-    h.push(bagian(3, 'Sertifikat kompetensi', riwayat(cv.sertifikat)));
-    h.push(bagian(4, 'Organisasi profesi', riwayat(cv.organisasi)));
+      // 2-4. riwayat
+      h.push(bagian(2, 'Riwayat pendidikan', riwayat(cv.pendidikan)));
+      h.push(bagian(3, 'Sertifikat kompetensi', riwayat(cv.sertifikat)));
+      h.push(bagian(4, 'Organisasi profesi', riwayat(cv.organisasi)));
 
-    // 7. Pengalaman kerjasama dan penelitian: baris dari manual/profil-cv.xlsx (Penelitian & Pengabdian SINTA ada di bagian terpisah di bawah)
-    var baris = (cv.kerjasama || []).map(function (x) { return { riset: x.riset, tahun: x.tahun, ket: x.keterangan }; });
-    var no = 0;
-    var barisKj = function (x) {
-      no++;
-      return '<tr><td>' + no + '</td><td>' + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.riset) + '</a>' : esc(x.riset)) +
-        '</td><td>' + esc(x.tahun) + '</td><td>' + esc(x.ket) + '</td></tr>';
-    };
-    var tabel = function (isi, pertama) {
-      return '<div class="kt-lintas"><table class="kt-tabel kt-kj">' + (pertama ? '<thead><tr><th>No</th><th>Riset / Proyek</th><th>Tahun</th><th>Keterangan</th></tr></thead>' : '') +
-        '<tbody>' + isi + '</tbody></table></div>';
-    };
-    h.push(bagian(5, 'Pengalaman kerjasama', baris.length
-      ? lipat(baris, barisKj, tabel)
-      : '<div class="kt-lintas"><table class="kt-tabel kt-kj"><thead><tr><th>No</th><th>Riset / Proyek</th><th>Tahun</th><th>Keterangan</th></tr></thead><tbody>' +
-        '<tr class="kt-lorem" data-lorem="1"><td>1</td><td>' + LOREM_PENDEK + '</td><td>0000</td><td>' + LOREM_PENDEK + '</td></tr></tbody></table></div>'));
+      // 5. Pengalaman kerjasama dan penelitian
+      var baris = (cv.kerjasama || []).map(function (x) { return { riset: x.riset, tahun: x.tahun, ket: x.keterangan }; });
+      var no = 0;
+      var barisKj = function (x) {
+        no++;
+        return '<tr><td>' + no + '</td><td>' + (x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.riset) + '</a>' : esc(x.riset)) +
+          '</td><td>' + esc(x.tahun) + '</td><td>' + esc(x.ket) + '</td></tr>';
+      };
+      var tabel = function (isi, pertama) {
+        return '<div class="kt-lintas"><table class="kt-tabel kt-kj">' + (pertama ? '<thead><tr><th>No</th><th>Riset / Proyek</th><th>Tahun</th><th>Keterangan</th></tr></thead>' : '') +
+          '<tbody>' + isi + '</tbody></table></div>';
+      };
+      h.push(bagian(5, 'Pengalaman kerjasama', baris.length
+        ? lipat(baris, barisKj, tabel)
+        : '<div class="kt-lintas"><table class="kt-tabel kt-kj"><thead><tr><th>No</th><th>Riset / Proyek</th><th>Tahun</th><th>Keterangan</th></tr></thead><tbody>' +
+          '<tr class="kt-lorem" data-lorem="1"><td>1</td><td>' + LOREM_PENDEK + '</td><td>0000</td><td>' + LOREM_PENDEK + '</td></tr></tbody></table></div>'));
+    }
 
     // 8-11. luaran dari SINTA / luaran.xlsx
     var kat = function (re) { return pub.filter(function (p) { return re.test(p.kategori || '') || re.test(p.sumber || ''); }); };

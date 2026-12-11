@@ -110,6 +110,7 @@ def tombol(teks, url, bg, fg, align="center"):
         text=teks,
         link={"url": url, "is_external": "", "nofollow": "", "custom_attributes": ""},
         align=align,
+        background_background="classic",
         background_color=bg,
         button_text_color=fg,
         border_radius=sudut(999),
