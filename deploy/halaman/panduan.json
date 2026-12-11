@@ -1546,19 +1546,101 @@
        },
        "elements": [
         {
-         "id": "d7f6488c",
-         "elType": "container",
+         "id": "d7f6a001",
+         "elType": "widget",
+         "widgetType": "nested-tabs",
          "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "16",
-           "row": "16",
-           "isLinked": true,
+          "tabs": [
+           {
+            "tab_title": "Teknik Nuklir",
+            "_id": "t7f0001"
+           },
+           {
+            "tab_title": "Teknik Fisika",
+            "_id": "t7f0002"
+           },
+           {
+            "tab_title": "Magister Teknik Fisika",
+            "_id": "t7f0003"
+           }
+          ],
+          "tabs_direction": "block-start",
+          "tabs_justify_horizontal": "center",
+          "tabs_title_space_between": {
            "unit": "px",
-           "size": 16
+           "size": 12,
+           "sizes": []
           },
-          "padding": {
+          "tabs_title_spacing": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "tabs_title_background_color_background": "classic",
+          "tabs_title_background_color_color": "#FFFFFF",
+          "tabs_title_background_color_hover_background": "classic",
+          "tabs_title_background_color_hover_color": "#073C64",
+          "tabs_title_background_color_active_background": "classic",
+          "tabs_title_background_color_active_color": "#073C64",
+          "tabs_title_border_border": "solid",
+          "tabs_title_border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "tabs_title_border_color": "#E3E3E3",
+          "tabs_title_border_hover_border": "solid",
+          "tabs_title_border_hover_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "tabs_title_border_hover_color": "#073C64",
+          "tabs_title_border_active_border": "solid",
+          "tabs_title_border_active_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "tabs_title_border_active_color": "#073C64",
+          "tabs_title_border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "tabs_title_padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "24",
+           "bottom": "12",
+           "left": "24",
+           "isLinked": false
+          },
+          "title_typography_typography": "custom",
+          "title_typography_font_family": "Barlow",
+          "title_typography_font_weight": "600",
+          "title_typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "title_text_color": "#161616",
+          "title_text_color_hover": "#FFFFFF",
+          "title_text_color_active": "#FFFFFF",
+          "box_border_border": "none",
+          "box_padding": {
            "unit": "px",
            "top": "0",
            "right": "0",
@@ -1566,16 +1648,15 @@
            "left": "0",
            "isLinked": true
           },
-          "_title": "Daftar laporan"
+          "_title": "Tab Laporan Kinerja Akademik"
          },
          "elements": [
           {
-           "id": "d7f34335",
+           "id": "d7f6a101",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_direction_mobile": "column",
+            "flex_direction": "column",
             "flex_gap": {
              "column": "16",
              "row": "16",
@@ -1583,78 +1664,50 @@
              "unit": "px",
              "size": 16
             },
-            "flex_align_items": "center",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
             "padding": {
              "unit": "px",
-             "top": "14",
-             "right": "14",
-             "bottom": "14",
-             "left": "14",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
              "isLinked": true
             },
-            "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025"
+            "_title": "Teknik Nuklir"
            },
            "elements": [
             {
-             "id": "d7f2a88a",
+             "id": "d7f34335",
              "elType": "container",
              "settings": {
               "content_width": "full",
-              "flex_direction": "column",
-              "justify_content": "space-between",
-              "width": {
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "flex_gap": {
+               "column": "16",
+               "row": "16",
+               "isLinked": true,
                "unit": "px",
-               "size": 240,
-               "sizes": []
+               "size": 16
               },
-              "width_mobile": {
+              "flex_align_items": "center",
+              "width": {
                "unit": "%",
                "size": 100,
                "sizes": []
               },
-              "flex_gap": {
-               "column": "18",
-               "row": "18",
-               "isLinked": true,
-               "unit": "px",
-               "size": 18
-              },
               "background_background": "classic",
-              "background_color": "#073C64",
-              "border_radius": {
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
                "unit": "px",
-               "top": "8",
-               "right": "8",
-               "bottom": "8",
-               "left": "8",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
                "isLinked": true
               },
-              "padding": {
+              "border_color": "#E3E3E3",
+              "border_radius": {
                "unit": "px",
                "top": "16",
                "right": "16",
@@ -1662,219 +1715,1166 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Sampul dokumen"
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025"
              },
              "elements": [
               {
-               "id": "d7f26aac",
-               "elType": "widget",
+               "id": "d7f2a88a",
+               "elType": "container",
                "settings": {
-                "title": "DTNTF · UGM",
-                "header_size": "span",
-                "title_color": "#C8E86D",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
                  "unit": "px",
-                 "size": 11,
+                 "size": 240,
                  "sizes": []
                 },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
                  "sizes": []
                 },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
                },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+               "elements": [
+                {
+                 "id": "d7f26aac",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f2899b",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja 2024/2025",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2024/2025</span>\t\t\t\t</div>\n\t\t"
+                }
+               ],
+               "isInner": false
               },
               {
-               "id": "d7f2899b",
-               "elType": "widget",
+               "id": "d7f32446",
+               "elType": "container",
                "settings": {
-                "title": "Laporan Kinerja 2024/2025",
-                "header_size": "span",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "800",
-                "typography_font_size": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
                  "unit": "px",
-                 "size": 22,
-                 "sizes": []
+                 "size": 8
                 },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
+                "flex_size": "grow",
+                "_title": "Isi kartu dokumen"
                },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2024/2025</span>\t\t\t\t</div>\n\t\t"
+               "elements": [
+                {
+                 "id": "d7f2e668",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2024/2025",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2024/2025</h4>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f30557",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f2c779",
+                 "elType": "widget",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-TA2024-2025-Final.pdf",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "button"
+                }
+               ],
+               "isInner": false
               }
              ],
              "isInner": false
             },
             {
-             "id": "d7f32446",
+             "id": "d7f43aad",
              "elType": "container",
              "settings": {
               "content_width": "full",
-              "flex_direction": "column",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "8",
-               "row": "8",
+               "column": "16",
+               "row": "16",
                "isLinked": true,
                "unit": "px",
-               "size": 8
+               "size": 16
               },
-              "flex_size": "grow",
-              "_title": "Isi kartu dokumen"
+              "flex_align_items": "center",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024"
              },
              "elements": [
               {
-               "id": "d7f2e668",
-               "elType": "widget",
+               "id": "d7f3a002",
+               "elType": "container",
                "settings": {
-                "title": "Laporan Kinerja Akademik TA 2024/2025",
-                "header_size": "h4",
-                "title_color": "#073C64",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "500",
-                "typography_font_size": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
                  "unit": "px",
-                 "size": 20,
+                 "size": 240,
                  "sizes": []
                 },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
                  "sizes": []
                 },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.3,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
                  "unit": "px",
-                 "size": 20,
-                 "sizes": []
+                 "size": 18
                 },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2024/2025</h4>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f30557",
-               "elType": "widget",
-               "settings": {
-                "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>",
-                "text_color": "#5B6670",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.5,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f2c779",
-               "elType": "widget",
-               "settings": {
-                "text": "Unduh dokumen",
-                "link": {
-                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-TA2024-2025-Final.pdf",
-                 "is_external": "",
-                 "nofollow": "",
-                 "custom_attributes": ""
-                },
-                "align": "left",
+                "background_background": "classic",
                 "background_color": "#073C64",
-                "button_text_color": "#FFFFFF",
                 "border_radius": {
                  "unit": "px",
-                 "top": "999",
-                 "right": "999",
-                 "bottom": "999",
-                 "left": "999",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
                  "isLinked": true
                 },
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "600",
-                "typography_font_size": {
+                "padding": {
                  "unit": "px",
-                 "size": 14,
-                 "sizes": []
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
                 },
-                "text_padding": {
-                 "unit": "px",
-                 "top": "10",
-                 "right": "18",
-                 "bottom": "10",
-                 "left": "18",
-                 "isLinked": false
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0.02,
-                 "sizes": []
-                }
+                "_title": "Sampul dokumen"
                },
-               "elements": [],
-               "widgetType": "button",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-TA2024-2025-Final.pdf\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+               "elements": [
+                {
+                 "id": "d7f36224",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f38113",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja 2023/2024",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2023/2024</span>\t\t\t\t</div>\n\t\t"
+                }
+               ],
+               "isInner": false
+              },
+              {
+               "id": "d7f41bbe",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 8
+                },
+                "flex_size": "grow",
+                "_title": "Isi kartu dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f3dde0",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2023/2024",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2023/2024</h4>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f3fccf",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f3bef1",
+                 "elType": "widget",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Akademik-Prodi-STN-TA2023-2024-Final.pdf",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "button"
+                }
+               ],
+               "isInner": false
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f53225",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "flex_gap": {
+               "column": "16",
+               "row": "16",
+               "isLinked": true,
+               "unit": "px",
+               "size": 16
+              },
+              "flex_align_items": "center",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023"
+             },
+             "elements": [
+              {
+               "id": "d7f4977a",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
+                 "unit": "px",
+                 "size": 240,
+                 "sizes": []
+                },
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f4599c",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f4788b",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja 2022/2023",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2022/2023</span>\t\t\t\t</div>\n\t\t"
+                }
+               ],
+               "isInner": false
+              },
+              {
+               "id": "d7f51336",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 8
+                },
+                "flex_size": "grow",
+                "_title": "Isi kartu dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f4d558",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2022/2023",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2022/2023</h4>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f4f447",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f4b669",
+                 "elType": "widget",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2022-2023-10-04-Final.pdf",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "button"
+                }
+               ],
+               "isInner": false
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f6299d",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "flex_gap": {
+               "column": "16",
+               "row": "16",
+               "isLinked": true,
+               "unit": "px",
+               "size": 16
+              },
+              "flex_align_items": "center",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022"
+             },
+             "elements": [
+              {
+               "id": "d7f58ef2",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
+                 "unit": "px",
+                 "size": 240,
+                 "sizes": []
+                },
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f55114",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f57003",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja 2021/2022",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2021/2022</span>\t\t\t\t</div>\n\t\t"
+                }
+               ],
+               "isInner": false
+              },
+              {
+               "id": "d7f60aae",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 8
+                },
+                "flex_size": "grow",
+                "_title": "Isi kartu dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f5ccd0",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2021/2022",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2021/2022</h4>\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f5ebbf",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor",
+                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                },
+                {
+                 "id": "d7f5ade1",
+                 "elType": "widget",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2021-2022-09-19-Final.pdf",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "button"
+                }
+               ],
+               "isInner": false
               }
              ],
              "isInner": false
             }
-           ],
-           "isInner": false
+           ]
           },
           {
-           "id": "d7f43aad",
+           "id": "d7f6a201",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_direction_mobile": "column",
+            "flex_direction": "column",
             "flex_gap": {
              "column": "16",
              "row": "16",
@@ -1882,153 +2882,19 @@
              "unit": "px",
              "size": 16
             },
-            "flex_align_items": "center",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
             "padding": {
              "unit": "px",
-             "top": "14",
-             "right": "14",
-             "bottom": "14",
-             "left": "14",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
              "isLinked": true
             },
-            "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024"
+            "_title": "Teknik Fisika"
            },
            "elements": [
             {
-             "id": "d7f3a002",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "justify_content": "space-between",
-              "width": {
-               "unit": "px",
-               "size": 240,
-               "sizes": []
-              },
-              "width_mobile": {
-               "unit": "%",
-               "size": 100,
-               "sizes": []
-              },
-              "flex_gap": {
-               "column": "18",
-               "row": "18",
-               "isLinked": true,
-               "unit": "px",
-               "size": 18
-              },
-              "background_background": "classic",
-              "background_color": "#073C64",
-              "border_radius": {
-               "unit": "px",
-               "top": "8",
-               "right": "8",
-               "bottom": "8",
-               "left": "8",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "_title": "Sampul dokumen"
-             },
-             "elements": [
-              {
-               "id": "d7f36224",
-               "elType": "widget",
-               "settings": {
-                "title": "DTNTF · UGM",
-                "header_size": "span",
-                "title_color": "#C8E86D",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 11,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f38113",
-               "elType": "widget",
-               "settings": {
-                "title": "Laporan Kinerja 2023/2024",
-                "header_size": "span",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "800",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2023/2024</span>\t\t\t\t</div>\n\t\t"
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f41bbe",
+             "id": "d7f6a202",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2040,28 +2906,56 @@
                "unit": "px",
                "size": 8
               },
-              "flex_size": "grow",
-              "_title": "Isi kartu dokumen"
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "24",
+               "right": "24",
+               "bottom": "24",
+               "left": "24",
+               "isLinked": true
+              },
+              "_title": "Info Laporan Kinerja Akademik S1 Teknik Fisika"
              },
              "elements": [
               {
-               "id": "d7f3dde0",
+               "id": "d7f6a203",
                "elType": "widget",
+               "widgetType": "heading",
                "settings": {
-                "title": "Laporan Kinerja Akademik TA 2023/2024",
+                "title": "Laporan Kinerja Akademik S1 Teknik Fisika",
                 "header_size": "h4",
                 "title_color": "#073C64",
                 "typography_typography": "custom",
                 "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "500",
+                "typography_font_weight": "600",
                 "typography_font_size": {
                  "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
+                 "size": 18,
                  "sizes": []
                 },
                 "typography_line_height": {
@@ -2069,38 +2963,23 @@
                  "size": 1.3,
                  "sizes": []
                 },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
+                "_title": "Judul info"
                },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2023/2024</h4>\t\t\t\t</div>\n\t\t"
+               "elements": []
               },
               {
-               "id": "d7f3fccf",
+               "id": "d7f6a204",
                "elType": "widget",
+               "widgetType": "text-editor",
                "settings": {
-                "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>",
-                "text_color": "#5B6670",
+                "editor": "<p>Dokumen Laporan Kinerja Akademik Program Studi S1 Teknik Fisika sedang dalam proses pemutakhiran dan akan segera tersedia di sini.</p>",
+                "text_color": "#636363",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
                 "typography_font_size": {
                  "unit": "px",
-                 "size": 14,
+                 "size": 15,
                  "sizes": []
                 },
                 "typography_line_height": {
@@ -2109,71 +2988,18 @@
                  "sizes": []
                 }
                },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f3bef1",
-               "elType": "widget",
-               "settings": {
-                "text": "Unduh dokumen",
-                "link": {
-                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Akademik-Prodi-STN-TA2023-2024-Final.pdf",
-                 "is_external": "",
-                 "nofollow": "",
-                 "custom_attributes": ""
-                },
-                "align": "left",
-                "background_color": "#073C64",
-                "button_text_color": "#FFFFFF",
-                "border_radius": {
-                 "unit": "px",
-                 "top": "999",
-                 "right": "999",
-                 "bottom": "999",
-                 "left": "999",
-                 "isLinked": true
-                },
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "600",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "text_padding": {
-                 "unit": "px",
-                 "top": "10",
-                 "right": "18",
-                 "bottom": "10",
-                 "left": "18",
-                 "isLinked": false
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0.02,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "button",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Akademik-Prodi-STN-TA2023-2024-Final.pdf\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+               "elements": []
               }
-             ],
-             "isInner": false
+             ]
             }
-           ],
-           "isInner": false
+           ]
           },
           {
-           "id": "d7f53225",
+           "id": "d7f6a301",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_direction_mobile": "column",
+            "flex_direction": "column",
             "flex_gap": {
              "column": "16",
              "row": "16",
@@ -2181,153 +3007,19 @@
              "unit": "px",
              "size": 16
             },
-            "flex_align_items": "center",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
             "padding": {
              "unit": "px",
-             "top": "14",
-             "right": "14",
-             "bottom": "14",
-             "left": "14",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
              "isLinked": true
             },
-            "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023"
+            "_title": "Magister Teknik Fisika"
            },
            "elements": [
             {
-             "id": "d7f4977a",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "justify_content": "space-between",
-              "width": {
-               "unit": "px",
-               "size": 240,
-               "sizes": []
-              },
-              "width_mobile": {
-               "unit": "%",
-               "size": 100,
-               "sizes": []
-              },
-              "flex_gap": {
-               "column": "18",
-               "row": "18",
-               "isLinked": true,
-               "unit": "px",
-               "size": 18
-              },
-              "background_background": "classic",
-              "background_color": "#073C64",
-              "border_radius": {
-               "unit": "px",
-               "top": "8",
-               "right": "8",
-               "bottom": "8",
-               "left": "8",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "_title": "Sampul dokumen"
-             },
-             "elements": [
-              {
-               "id": "d7f4599c",
-               "elType": "widget",
-               "settings": {
-                "title": "DTNTF · UGM",
-                "header_size": "span",
-                "title_color": "#C8E86D",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 11,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f4788b",
-               "elType": "widget",
-               "settings": {
-                "title": "Laporan Kinerja 2022/2023",
-                "header_size": "span",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "800",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2022/2023</span>\t\t\t\t</div>\n\t\t"
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f51336",
+             "id": "d7f6a302",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2339,327 +3031,56 @@
                "unit": "px",
                "size": 8
               },
-              "flex_size": "grow",
-              "_title": "Isi kartu dokumen"
-             },
-             "elements": [
-              {
-               "id": "d7f4d558",
-               "elType": "widget",
-               "settings": {
-                "title": "Laporan Kinerja Akademik TA 2022/2023",
-                "header_size": "h4",
-                "title_color": "#073C64",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "500",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.3,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2022/2023</h4>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f4f447",
-               "elType": "widget",
-               "settings": {
-                "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>",
-                "text_color": "#5B6670",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.5,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f4b669",
-               "elType": "widget",
-               "settings": {
-                "text": "Unduh dokumen",
-                "link": {
-                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2022-2023-10-04-Final.pdf",
-                 "is_external": "",
-                 "nofollow": "",
-                 "custom_attributes": ""
-                },
-                "align": "left",
-                "background_color": "#073C64",
-                "button_text_color": "#FFFFFF",
-                "border_radius": {
-                 "unit": "px",
-                 "top": "999",
-                 "right": "999",
-                 "bottom": "999",
-                 "left": "999",
-                 "isLinked": true
-                },
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "600",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "text_padding": {
-                 "unit": "px",
-                 "top": "10",
-                 "right": "18",
-                 "bottom": "10",
-                 "left": "18",
-                 "isLinked": false
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0.02,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "button",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2022-2023-10-04-Final.pdf\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              }
-             ],
-             "isInner": false
-            }
-           ],
-           "isInner": false
-          },
-          {
-           "id": "d7f6299d",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "row",
-            "flex_direction_mobile": "column",
-            "flex_gap": {
-             "column": "16",
-             "row": "16",
-             "isLinked": true,
-             "unit": "px",
-             "size": 16
-            },
-            "flex_align_items": "center",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
-            "padding": {
-             "unit": "px",
-             "top": "14",
-             "right": "14",
-             "bottom": "14",
-             "left": "14",
-             "isLinked": true
-            },
-            "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022"
-           },
-           "elements": [
-            {
-             "id": "d7f58ef2",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "justify_content": "space-between",
               "width": {
-               "unit": "px",
-               "size": 240,
-               "sizes": []
-              },
-              "width_mobile": {
                "unit": "%",
                "size": 100,
                "sizes": []
               },
-              "flex_gap": {
-               "column": "18",
-               "row": "18",
-               "isLinked": true,
-               "unit": "px",
-               "size": 18
-              },
               "background_background": "classic",
-              "background_color": "#073C64",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "8",
-               "right": "8",
-               "bottom": "8",
-               "left": "8",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
                "isLinked": true
               },
               "padding": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
+               "top": "24",
+               "right": "24",
+               "bottom": "24",
+               "left": "24",
                "isLinked": true
               },
-              "_title": "Sampul dokumen"
+              "_title": "Info Laporan Kinerja Akademik Magister Teknik Fisika"
              },
              "elements": [
               {
-               "id": "d7f55114",
+               "id": "d7f6a303",
                "elType": "widget",
-               "settings": {
-                "title": "DTNTF · UGM",
-                "header_size": "span",
-                "title_color": "#C8E86D",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 11,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
                "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f57003",
-               "elType": "widget",
                "settings": {
-                "title": "Laporan Kinerja 2021/2022",
-                "header_size": "span",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "800",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.15,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2021/2022</span>\t\t\t\t</div>\n\t\t"
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f60aae",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "flex_gap": {
-               "column": "8",
-               "row": "8",
-               "isLinked": true,
-               "unit": "px",
-               "size": 8
-              },
-              "flex_size": "grow",
-              "_title": "Isi kartu dokumen"
-             },
-             "elements": [
-              {
-               "id": "d7f5ccd0",
-               "elType": "widget",
-               "settings": {
-                "title": "Laporan Kinerja Akademik TA 2021/2022",
+                "title": "Laporan Kinerja Akademik Magister Teknik Fisika",
                 "header_size": "h4",
                 "title_color": "#073C64",
                 "typography_typography": "custom",
                 "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "500",
+                "typography_font_weight": "600",
                 "typography_font_size": {
                  "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
+                 "size": 18,
                  "sizes": []
                 },
                 "typography_line_height": {
@@ -2667,38 +3088,23 @@
                  "size": 1.3,
                  "sizes": []
                 },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
+                "_title": "Judul info"
                },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2021/2022</h4>\t\t\t\t</div>\n\t\t"
+               "elements": []
               },
               {
-               "id": "d7f5ebbf",
+               "id": "d7f6a304",
                "elType": "widget",
+               "widgetType": "text-editor",
                "settings": {
-                "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>",
-                "text_color": "#5B6670",
+                "editor": "<p>Dokumen Laporan Kinerja Akademik Program Studi Magister Teknik Fisika sedang dalam proses pemutakhiran dan akan segera tersedia di sini.</p>",
+                "text_color": "#636363",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
                 "typography_font_size": {
                  "unit": "px",
-                 "size": 14,
+                 "size": 15,
                  "sizes": []
                 },
                 "typography_line_height": {
@@ -2707,66 +3113,13 @@
                  "sizes": []
                 }
                },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f5ade1",
-               "elType": "widget",
-               "settings": {
-                "text": "Unduh dokumen",
-                "link": {
-                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2021-2022-09-19-Final.pdf",
-                 "is_external": "",
-                 "nofollow": "",
-                 "custom_attributes": ""
-                },
-                "align": "left",
-                "background_color": "#073C64",
-                "button_text_color": "#FFFFFF",
-                "border_radius": {
-                 "unit": "px",
-                 "top": "999",
-                 "right": "999",
-                 "bottom": "999",
-                 "left": "999",
-                 "isLinked": true
-                },
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "600",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "text_padding": {
-                 "unit": "px",
-                 "top": "10",
-                 "right": "18",
-                 "bottom": "10",
-                 "left": "18",
-                 "isLinked": false
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0.02,
-                 "sizes": []
-                }
-               },
-               "elements": [],
-               "widgetType": "button",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2021-2022-09-19-Final.pdf\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+               "elements": []
               }
-             ],
-             "isInner": false
+             ]
             }
-           ],
-           "isInner": false
+           ]
           }
-         ],
-         "isInner": false
+         ]
         }
        ],
        "isInner": false
