@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7ff1ab3",
+   "id": "d8005009",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1035,7 +1035,7 @@
      "isInner": false
     },
     {
-     "id": "d7f6299d",
+     "id": "d7f6a559",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1077,7 +1077,7 @@
      },
      "elements": [
       {
-       "id": "d7f5ebbf",
+       "id": "d7f6677b",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1122,7 +1122,7 @@
        "elements": []
       },
       {
-       "id": "d7f60aae",
+       "id": "d7f6866a",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1155,7 +1155,7 @@
        "elements": []
       },
       {
-       "id": "d7f5ccd0",
+       "id": "d7f6488c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1183,7 +1183,7 @@
        },
        "elements": [
         {
-         "id": "d7f3dde0",
+         "id": "d7f3fccf",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1243,7 +1243,7 @@
          },
          "elements": [
           {
-           "id": "d7f36224",
+           "id": "d7f38113",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1252,21 +1252,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 220,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 190,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
              "id": "",
-             "alt": "Sumber Radiasi Standar"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -1289,11 +1280,30 @@
             },
             "_title": "Foto Sumber Radiasi Standar"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7f36224",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7f38113",
+           "id": "d7f3a002",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1318,7 +1328,7 @@
            "elements": []
           },
           {
-           "id": "d7f3a002",
+           "id": "d7f3bef1",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1363,7 +1373,7 @@
            "elements": []
           },
           {
-           "id": "d7f3bef1",
+           "id": "d7f3dde0",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1389,7 +1399,7 @@
          "isInner": false
         },
         {
-         "id": "d7f4788b",
+         "id": "d7f4b669",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1449,7 +1459,7 @@
          },
          "elements": [
           {
-           "id": "d7f3fccf",
+           "id": "d7f43aad",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1458,21 +1468,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 220,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 190,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-suco-pelatihan.jpg",
              "id": "",
-             "alt": "Detektor Radiasi Nuklir & Elektronika Pendukung"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -1495,11 +1496,30 @@
             },
             "_title": "Foto Detektor Radiasi Nuklir & Elektronika Pendukung"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7f41bbe",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7f41bbe",
+           "id": "d7f4599c",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1524,7 +1544,7 @@
            "elements": []
           },
           {
-           "id": "d7f43aad",
+           "id": "d7f4788b",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1569,7 +1589,7 @@
            "elements": []
           },
           {
-           "id": "d7f4599c",
+           "id": "d7f4977a",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1595,7 +1615,7 @@
          "isInner": false
         },
         {
-         "id": "d7f51336",
+         "id": "d7f57003",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1655,7 +1675,7 @@
          },
          "elements": [
           {
-           "id": "d7f4977a",
+           "id": "d7f4f447",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1664,21 +1684,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 220,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 190,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
              "id": "",
-             "alt": "Peralatan Proteksi & Pemantauan Radiasi"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -1701,11 +1712,30 @@
             },
             "_title": "Foto Peralatan Proteksi & Pemantauan Radiasi"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7f4d558",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7f4b669",
+           "id": "d7f51336",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1730,7 +1760,7 @@
            "elements": []
           },
           {
-           "id": "d7f4d558",
+           "id": "d7f53225",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1775,7 +1805,7 @@
            "elements": []
           },
           {
-           "id": "d7f4f447",
+           "id": "d7f55114",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1801,7 +1831,7 @@
          "isInner": false
         },
         {
-         "id": "d7f5ade1",
+         "id": "d7f6299d",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1861,7 +1891,7 @@
          },
          "elements": [
           {
-           "id": "d7f53225",
+           "id": "d7f5ade1",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1870,21 +1900,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 220,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 190,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1.jpeg",
              "id": "",
-             "alt": "Komputasi Reaktor & Fluida Dinamik"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -1907,11 +1928,30 @@
             },
             "_title": "Foto Komputasi Reaktor & Fluida Dinamik"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7f58ef2",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7f55114",
+           "id": "d7f5ccd0",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1936,7 +1976,7 @@
            "elements": []
           },
           {
-           "id": "d7f57003",
+           "id": "d7f5ebbf",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1981,7 +2021,7 @@
            "elements": []
           },
           {
-           "id": "d7f58ef2",
+           "id": "d7f60aae",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2013,7 +2053,7 @@
      "isInner": false
     },
     {
-     "id": "d7f8377c",
+     "id": "d7f8b338",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2055,7 +2095,7 @@
      },
      "elements": [
       {
-       "id": "d7f8188d",
+       "id": "d7f89449",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -2101,7 +2141,7 @@
        "elements": []
       },
       {
-       "id": "d7f7f99e",
+       "id": "d7f8755a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2128,7 +2168,7 @@
        },
        "elements": [
         {
-         "id": "d7f72115",
+         "id": "d7f79cd1",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2190,7 +2230,7 @@
          },
          "elements": [
           {
-           "id": "d7f6488c",
+           "id": "d7f6c448",
            "elType": "widget",
            "widgetType": "image",
            "settings": {
@@ -2243,7 +2283,7 @@
            "elements": []
           },
           {
-           "id": "d7f70226",
+           "id": "d7f77de2",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -2284,7 +2324,7 @@
            },
            "elements": [
             {
-             "id": "d7f6c448",
+             "id": "d7f74004",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2308,7 +2348,7 @@
              },
              "elements": [
               {
-               "id": "d7f6677b",
+               "id": "d7f6e337",
                "elType": "widget",
                "widgetType": "text-editor",
                "settings": {
@@ -2333,7 +2373,7 @@
                "elements": []
               },
               {
-               "id": "d7f6866a",
+               "id": "d7f70226",
                "elType": "widget",
                "widgetType": "heading",
                "settings": {
@@ -2380,7 +2420,7 @@
                "elements": []
               },
               {
-               "id": "d7f6a559",
+               "id": "d7f72115",
                "elType": "widget",
                "widgetType": "text-editor",
                "settings": {
@@ -2407,7 +2447,7 @@
              "isInner": false
             },
             {
-             "id": "d7f6e337",
+             "id": "d7f75ef3",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -2437,7 +2477,7 @@
          "isInner": false
         },
         {
-         "id": "d7f7daaf",
+         "id": "d7f8566b",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2499,7 +2539,7 @@
          },
          "elements": [
           {
-           "id": "d7f74004",
+           "id": "d7f7bbc0",
            "elType": "widget",
            "widgetType": "image",
            "settings": {
@@ -2552,7 +2592,7 @@
            "elements": []
           },
           {
-           "id": "d7f7bbc0",
+           "id": "d7f8377c",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -2593,7 +2633,7 @@
            },
            "elements": [
             {
-             "id": "d7f75ef3",
+             "id": "d7f7daaf",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -2618,7 +2658,7 @@
              "elements": []
             },
             {
-             "id": "d7f77de2",
+             "id": "d7f7f99e",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -2665,7 +2705,7 @@
              "elements": []
             },
             {
-             "id": "d7f79cd1",
+             "id": "d7f8188d",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -2701,7 +2741,7 @@
      "isInner": false
     },
     {
-     "id": "d7fc533a",
+     "id": "d7fccef6",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2743,7 +2783,7 @@
      },
      "elements": [
       {
-       "id": "d7fc155c",
+       "id": "d7fc9118",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -2788,7 +2828,7 @@
        "elements": []
       },
       {
-       "id": "d7fc344b",
+       "id": "d7fcb007",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -2821,7 +2861,7 @@
        "elements": []
       },
       {
-       "id": "d7fbf66d",
+       "id": "d7fc7229",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2849,7 +2889,7 @@
        },
        "elements": [
         {
-         "id": "d7f8f116",
+         "id": "d7f96cd2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2910,7 +2950,7 @@
          },
          "elements": [
           {
-           "id": "d7f8b338",
+           "id": "d7f92ef4",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -2935,7 +2975,7 @@
            },
            "elements": [
             {
-             "id": "d7f8566b",
+             "id": "d7f8d227",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -2960,7 +3000,7 @@
              "elements": []
             },
             {
-             "id": "d7f8755a",
+             "id": "d7f8f116",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3005,7 +3045,7 @@
              "elements": []
             },
             {
-             "id": "d7f89449",
+             "id": "d7f91005",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -3031,7 +3071,7 @@
            "isInner": false
           },
           {
-           "id": "d7f8d227",
+           "id": "d7f94de3",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3082,7 +3122,7 @@
          "isInner": false
         },
         {
-         "id": "d7f9aab0",
+         "id": "d7fa266c",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3143,7 +3183,7 @@
          },
          "elements": [
           {
-           "id": "d7f96cd2",
+           "id": "d7f9e88e",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -3168,7 +3208,7 @@
            },
            "elements": [
             {
-             "id": "d7f91005",
+             "id": "d7f98bc1",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3193,7 +3233,7 @@
              "elements": []
             },
             {
-             "id": "d7f92ef4",
+             "id": "d7f9aab0",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3238,7 +3278,7 @@
              "elements": []
             },
             {
-             "id": "d7f94de3",
+             "id": "d7f9c99f",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -3264,7 +3304,7 @@
            "isInner": false
           },
           {
-           "id": "d7f98bc1",
+           "id": "d7fa077d",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3315,7 +3355,7 @@
          "isInner": false
         },
         {
-         "id": "d7fa644a",
+         "id": "d7fae006",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3376,7 +3416,7 @@
          },
          "elements": [
           {
-           "id": "d7fa266c",
+           "id": "d7faa228",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -3401,7 +3441,7 @@
            },
            "elements": [
             {
-             "id": "d7f9c99f",
+             "id": "d7fa455b",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3426,7 +3466,7 @@
              "elements": []
             },
             {
-             "id": "d7f9e88e",
+             "id": "d7fa644a",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3471,7 +3511,7 @@
              "elements": []
             },
             {
-             "id": "d7fa077d",
+             "id": "d7fa8339",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -3497,7 +3537,7 @@
            "isInner": false
           },
           {
-           "id": "d7fa455b",
+           "id": "d7fac117",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3548,7 +3588,7 @@
          "isInner": false
         },
         {
-         "id": "d7fb1de4",
+         "id": "d7fb99a0",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3609,7 +3649,7 @@
          },
          "elements": [
           {
-           "id": "d7fae006",
+           "id": "d7fb5bc2",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -3634,7 +3674,7 @@
            },
            "elements": [
             {
-             "id": "d7fa8339",
+             "id": "d7fafef5",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3659,7 +3699,7 @@
              "elements": []
             },
             {
-             "id": "d7faa228",
+             "id": "d7fb1de4",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3704,7 +3744,7 @@
              "elements": []
             },
             {
-             "id": "d7fac117",
+             "id": "d7fb3cd3",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -3730,7 +3770,7 @@
            "isInner": false
           },
           {
-           "id": "d7fafef5",
+           "id": "d7fb7ab1",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3781,7 +3821,7 @@
          "isInner": false
         },
         {
-         "id": "d7fbd77e",
+         "id": "d7fc533a",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3842,7 +3882,7 @@
          },
          "elements": [
           {
-           "id": "d7fb99a0",
+           "id": "d7fc155c",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -3867,7 +3907,7 @@
            },
            "elements": [
             {
-             "id": "d7fb3cd3",
+             "id": "d7fbb88f",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3892,7 +3932,7 @@
              "elements": []
             },
             {
-             "id": "d7fb5bc2",
+             "id": "d7fbd77e",
              "elType": "widget",
              "widgetType": "heading",
              "settings": {
@@ -3937,7 +3977,7 @@
              "elements": []
             },
             {
-             "id": "d7fb7ab1",
+             "id": "d7fbf66d",
              "elType": "widget",
              "widgetType": "text-editor",
              "settings": {
@@ -3963,7 +4003,7 @@
            "isInner": false
           },
           {
-           "id": "d7fbb88f",
+           "id": "d7fc344b",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -4020,7 +4060,7 @@
      "isInner": false
     },
     {
-     "id": "d7fefbc4",
+     "id": "d800311a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -4062,7 +4102,7 @@
      },
      "elements": [
       {
-       "id": "d7febde6",
+       "id": "d7fff33c",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -4107,7 +4147,7 @@
        "elements": []
       },
       {
-       "id": "d7fedcd5",
+       "id": "d800122b",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -4140,7 +4180,7 @@
        "elements": []
       },
       {
-       "id": "d7fe9ef7",
+       "id": "d7ffd44d",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -4168,7 +4208,7 @@
        },
        "elements": [
         {
-         "id": "d7fcb007",
+         "id": "d7fd4ab2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -4228,7 +4268,7 @@
          },
          "elements": [
           {
-           "id": "d7fc7229",
+           "id": "d7fd0cd4",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -4237,21 +4277,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 230,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 200,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
              "id": "",
-             "alt": "Ruang Laboratorium Teknologi Energi Nuklir"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -4274,287 +4305,34 @@
             },
             "_title": "Foto: Ruang Laboratorium Teknologi Energi"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7fcede5",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7fc9118",
+           "id": "d7fd2bc3",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Ruang Laboratorium Teknologi Energi Nuklir</p>",
-            "text_color": "#636363",
-            "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            }
-           },
-           "elements": []
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7fd0cd4",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "8",
-           "row": "8",
-           "isLinked": true,
-           "unit": "px",
-           "size": 8
-          },
-          "width": {
-           "unit": "%",
-           "size": 31.8,
-           "sizes": []
-          },
-          "width_tablet": {
-           "unit": "%",
-           "size": 48.5,
-           "sizes": []
-          },
-          "width_mobile": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "_flex_size": "none",
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#E3E3E3",
-          "border_radius": {
-           "unit": "px",
-           "top": "12",
-           "right": "12",
-           "bottom": "12",
-           "left": "12",
-           "isLinked": true
-          },
-          "padding": {
-           "unit": "px",
-           "top": "12",
-           "right": "12",
-           "bottom": "12",
-           "left": "12",
-           "isLinked": true
-          },
-          "_title": "Galeri: Evaluasi Keselamatan Radiasi R"
-         },
-         "elements": [
-          {
-           "id": "d7fccef6",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "min_height": {
-             "unit": "px",
-             "size": 230,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 200,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-rontgen-klaten.jpg",
-             "id": "",
-             "alt": "Evaluasi Keselamatan Radiasi RSU Islam Klaten"
-            },
-            "background_position": "center center",
-            "background_size": "cover",
-            "background_repeat": "no-repeat",
-            "border_radius": {
-             "unit": "px",
-             "top": "10",
-             "right": "10",
-             "bottom": "10",
-             "left": "10",
-             "isLinked": true
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_title": "Foto: Evaluasi Keselamatan Radiasi RSU Is"
-           },
-           "elements": [],
-           "isInner": false
-          },
-          {
-           "id": "d7fcede5",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "settings": {
-            "editor": "<p>Evaluasi Keselamatan Radiasi RSU Islam Klaten</p>",
-            "text_color": "#636363",
-            "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            }
-           },
-           "elements": []
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7fd69a1",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "8",
-           "row": "8",
-           "isLinked": true,
-           "unit": "px",
-           "size": 8
-          },
-          "width": {
-           "unit": "%",
-           "size": 31.8,
-           "sizes": []
-          },
-          "width_tablet": {
-           "unit": "%",
-           "size": 48.5,
-           "sizes": []
-          },
-          "width_mobile": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "_flex_size": "none",
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#E3E3E3",
-          "border_radius": {
-           "unit": "px",
-           "top": "12",
-           "right": "12",
-           "bottom": "12",
-           "left": "12",
-           "isLinked": true
-          },
-          "padding": {
-           "unit": "px",
-           "top": "12",
-           "right": "12",
-           "bottom": "12",
-           "left": "12",
-           "isLinked": true
-          },
-          "_title": "Galeri: Purwarupa Perisai Pesawat Sina"
-         },
-         "elements": [
-          {
-           "id": "d7fd2bc3",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "min_height": {
-             "unit": "px",
-             "size": 230,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 200,
-             "sizes": []
-            },
-            "background_background": "classic",
-            "background_image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
-             "id": "",
-             "alt": "Purwarupa Perisai Pesawat Sinar-X"
-            },
-            "background_position": "center center",
-            "background_size": "cover",
-            "background_repeat": "no-repeat",
-            "border_radius": {
-             "unit": "px",
-             "top": "10",
-             "right": "10",
-             "bottom": "10",
-             "left": "10",
-             "isLinked": true
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_title": "Foto: Purwarupa Perisai Pesawat Sinar-X"
-           },
-           "elements": [],
-           "isInner": false
-          },
-          {
-           "id": "d7fd4ab2",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "settings": {
-            "editor": "<p>Purwarupa Perisai Pesawat Sinar-X</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -4632,7 +4410,7 @@
            "left": "12",
            "isLinked": true
           },
-          "_title": "Galeri: Pelatihan Pengenalan Teknologi"
+          "_title": "Galeri: Evaluasi Keselamatan Radiasi R"
          },
          "elements": [
           {
@@ -4645,21 +4423,304 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-rontgen-klaten.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
              "unit": "px",
-             "size": 230,
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto: Evaluasi Keselamatan Radiasi RSU Is"
+           },
+           "elements": [
+            {
+             "id": "d7fd69a1",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7fda77f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Evaluasi Keselamatan Radiasi RSU Islam Klaten</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
              "sizes": []
             },
-            "min_height_mobile": {
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fe422a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Galeri: Purwarupa Perisai Pesawat Sina"
+         },
+         "elements": [
+          {
+           "id": "d7fe044c",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
              "unit": "px",
-             "size": 200,
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto: Purwarupa Perisai Pesawat Sinar-X"
+           },
+           "elements": [
+            {
+             "id": "d7fde55d",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7fe233b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Purwarupa Perisai Pesawat Sinar-X</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7febde6",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Galeri: Pelatihan Pengenalan Teknologi"
+         },
+         "elements": [
+          {
+           "id": "d7fe8008",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
              "sizes": []
             },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-suco-pelatihan.jpg",
              "id": "",
-             "alt": "Pelatihan Pengenalan Teknologi Nuklir"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -4682,11 +4743,30 @@
             },
             "_title": "Foto: Pelatihan Pengenalan Teknologi Nukl"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7fe6119",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7fda77f",
+           "id": "d7fe9ef7",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -4712,7 +4792,7 @@
          "isInner": false
         },
         {
-         "id": "d7fe233b",
+         "id": "d7ff39a2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -4772,7 +4852,7 @@
          },
          "elements": [
           {
-           "id": "d7fde55d",
+           "id": "d7fefbc4",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -4781,21 +4861,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 230,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 200,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/RSI-Klaten-1024x768-1.jpg",
              "id": "",
-             "alt": "Pemetaan Paparan Radiasi Fasilitas Medis"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -4818,11 +4889,30 @@
             },
             "_title": "Foto: Pemetaan Paparan Radiasi Fasilitas "
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7fedcd5",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7fe044c",
+           "id": "d7ff1ab3",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -4848,7 +4938,7 @@
          "isInner": false
         },
         {
-         "id": "d7fe8008",
+         "id": "d7ffb55e",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -4908,7 +4998,7 @@
          },
          "elements": [
           {
-           "id": "d7fe422a",
+           "id": "d7ff7780",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -4917,21 +5007,12 @@
              "size": 100,
              "sizes": []
             },
-            "min_height": {
-             "unit": "px",
-             "size": 230,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 200,
-             "sizes": []
-            },
             "background_background": "classic",
             "background_image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/5-1024x670-1.jpg",
              "id": "",
-             "alt": "Kegiatan Praktikum dan Pengujian Laboratorium"
+             "size": "",
+             "source": "library"
             },
             "background_position": "center center",
             "background_size": "cover",
@@ -4954,11 +5035,30 @@
             },
             "_title": "Foto: Kegiatan Praktikum dan Pengujian La"
            },
-           "elements": [],
+           "elements": [
+            {
+             "id": "d7ff5891",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 220,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
            "isInner": false
           },
           {
-           "id": "d7fe6119",
+           "id": "d7ff966f",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
