@@ -12,9 +12,9 @@ Proyek: situs DTNTF UGM (v1.katur.online = pratinjau, tf.ugm.ac.id = produksi). 
 7. `backup/` — JSON halaman tf/v1 (20 Nov) untuk pemulihan.
 
 ## Posisi terakhir
-- Branch aktif: `foto-dosen-20nov` (foto 15 dosen seragam sudah dipasang di tf; catatan 66 selesai). Belum di-PR/merge ke `main`.
+- Foto 15 dosen seragam sudah dipasang di tf dan digabung ke `main` (PR #52); Catatan 66 selesai.
 - Berkas `uji-*.html` termodifikasi & `uji-mitra/prodi-*.html` baru: halaman uji lokal, hasil generator.
-- Sisa antrian: lihat kotak `[ ]` di `docs/antrian-revisi.md` (mis. detail 38 profil dosen: angka bagian center + lebih besar).
+- Sisa antrian: bagian A di `docs/antrian-revisi.md`.
 
 ## Aturan penting (ringkas)
 - tf menyaring `<style>/<svg>/<script>` → halaman tf 100% widget native Elementor. Pakai `_flex_size`, warna hex (rgba disaring).

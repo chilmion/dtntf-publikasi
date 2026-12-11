@@ -1,5 +1,7 @@
 # Serah terima deploy: v1.katur.online → tf.ugm.ac.id (19 Nov 2026)
 
+> **ARSIP (19 Nov pagi).** Status di bawah sudah usang. Status terbaru: `docs/antrian-revisi.md`. Bagian jebakan masih berguna.
+
 Dibuat 19 Nov 2026 ± 04.00. Sumber rinci: `catatan-revisi-dosen.md` (entri 1–26 dan seterusnya), skrip di `docs/deploy-ugm/revisi/`, README: `docs/deploy-ugm/README.md`.
 
 ## Catatan penting (baca dulu)
