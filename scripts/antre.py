@@ -4,7 +4,8 @@
   python3 scripts/antre.py panduan layanan   # tambahkan halaman yang direvisi
   python3 scripts/antre.py                   # lihat antrean
   python3 scripts/antre.py --selesai         # kosongkan setelah deploy berhasil
-  python3 scripts/antre.py --kirim           # kirim paket (yang sudah di-commit) ke GitHub
+  python3 scripts/antre.py --kirim           # antrekan yang berubah, commit, kirim, cetak perintah
+  python3 scripts/antre.py --ganti layanan "teks lama" "teks baru"
 
 "dasar" = waktu terakhir halaman diubah di tf (data publik). Saat deploy, halaman yang
 sudah diubah orang lain sesudah itu akan dilewati, tidak ditimpa.
@@ -22,22 +23,61 @@ def git(*a, masuk=None):
     return r.stdout.strip()
 
 
+def ganti(k, lama, baru):
+    """Revisi teks atau tautan di satu halaman."""
+    f = D / "halaman" / f"{k}.json"
+    n = 0
+
+    def jalan(o):
+        nonlocal n
+        if isinstance(o, dict):
+            return {a: jalan(b) for a, b in o.items()}
+        if isinstance(o, list):
+            return [jalan(b) for b in o]
+        if isinstance(o, str) and lama in o:
+            n += o.count(lama)
+            return o.replace(lama, baru)
+        return o
+
+    isi = jalan(json.loads(f.read_text()))
+    if not n:
+        sys.exit("Teks lama tidak ditemukan.")
+    f.write_text(json.dumps(isi, ensure_ascii=False, indent=1))
+    print(f"{n} tempat diganti di {k}.")
+
+
 def kirim():
     """Branch paket-deploy hanya berisi deploy/: jsDelivr menolak repo di atas 50 MB."""
-    pohon = git("mktree", masuk=f"040000 tree {git('rev-parse', 'HEAD:deploy')}\tdeploy\n")
+    peta = json.loads((D / "peta.json").read_text())
     lama = git("ls-remote", "origin", "refs/heads/paket-deploy").split()
-    induk = []
+    berubah = []
     if lama:
         git("fetch", "-q", "origin", "paket-deploy")
-        induk = ["-p", lama[0]]
+        daftar = git("diff", "--name-only", lama[0], "--", "deploy/halaman")
+        daftar += "\n" + git("ls-files", "--others", "--exclude-standard", "deploy/halaman")
+        berubah = sorted({Path(x).stem for x in daftar.split() if Path(x).stem in peta})
+    if berubah:
+        main(berubah)
+    git("add", "deploy")
+    if git("status", "--porcelain", "deploy"):
+        git("commit", "-q", "-m", "Revisi halaman: " + (", ".join(berubah) or "paket"), "--", "deploy")
+    pohon = git("mktree", masuk=f"040000 tree {git('rev-parse', 'HEAD:deploy')}\tdeploy\n")
+    induk = ["-p", lama[0]] if lama else []
     c = git("commit-tree", pohon, *induk, "-m", "Paket deploy")
     git("push", "-q", "origin", f"{c}:refs/heads/paket-deploy")
-    print("SHA paket:", c[:10])
+    sha = c[:10]
+    u = f"https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@{sha}/deploy/pasang.js"
+    muat = f"(0,eval)(await(await fetch('{u}')).text());"
+    daftar = json.dumps(berubah)
+    print(f"\nSHA paket: {sha}\n\nDi wp-admin v1 (console browser):\n{muat} await DTNTF.pasang('{sha}', {daftar})"
+          f"\n\nDi wp-admin tf (memasang isi antrean):\n{muat} await DTNTF.pasang('{sha}')")
 
 
 def main(args):
     if args == ["--kirim"]:
         return kirim()
+    if args[:1] == ["--ganti"] and len(args) == 4:
+        return ganti(*args[1:])
     peta = json.loads((D / "peta.json").read_text())
     f = D / "antrian.json"
     antrian = json.loads(f.read_text()) if f.exists() else {}
