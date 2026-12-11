@@ -47,6 +47,10 @@ window.DTNTF = (() => {
         if (Array.isArray(h.settings)) h.settings = {};
         if (!h.settings.padding) h.settings.padding = { unit: 'px', top: '10', right: '10', bottom: '10', left: '10', isLinked: true };
       }
+      // Widget berita/agenda ElementsKit: ID kategori tf (328=Agenda, 8=Berita) belum tentu ada di v1 -> pakai kategori Berita v1 (10).
+      if (h.widgetType === 'elementskit-blog-posts' && Array.isArray(h.settings?.ekit_blog_posts_cats)) {
+        h.settings.ekit_blog_posts_cats = h.settings.ekit_blog_posts_cats.map(c => (String(c) === '328' || String(c) === '8') ? '10' : c);
+      }
       // Widget publikasi otomatis profil dosen: muat CSS+JS dari SHA paket aktif di v1.
       if (h.widgetType === 'html' && typeof h.settings?.html === 'string' && h.settings.html.includes('data-mode="luaran"') && !h.settings.html.includes('profil-luaran.js')) {
         h.settings.html += '\n<link rel="stylesheet" href="' + dasarUrl + 'profil-luaran.css">\n<script src="' + dasarUrl + 'profil-luaran.js"></script>';
