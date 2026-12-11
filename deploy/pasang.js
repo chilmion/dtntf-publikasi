@@ -38,7 +38,7 @@ window.DTNTF = (() => {
   // Untuk v1: tautan antarhalaman memakai slug v1, dan id gambar milik tf dikosongkan
   // supaya Elementor v1 tidak mengambil lampiran lain yang kebetulan ber-id sama.
   function untukV1(o, ganti) {
-    if (Array.isArray(o)) return o.filter(x => !(x && x.id === 'd7f3a002')).map(x => untukV1(x, ganti));
+    if (Array.isArray(o)) return o.filter(x => !(x && x.id === 'd7f3a002' && x.elType === 'container' && x.settings?._title === 'Footer DTNTF (halaman new)')).map(x => untukV1(x, ganti));
     if (o && typeof o === 'object') {
       const h = {};
       for (const k in o) h[k] = untukV1(o[k], ganti);
