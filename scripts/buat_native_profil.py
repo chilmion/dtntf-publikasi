@@ -257,33 +257,34 @@ def buat_data_diri(r, d, info):
         )
 
     w_nama = heading(nama_lengkap, "h4", "Plus Jakarta Sans", (18, 18, 17), "700", 1.35, INK, spasi=-0.01)
-    w_bidang = (
-        teks_editor(f"<p>{bp.esc(bidang)}</p>", INK, ukuran=(17, 16, 16), baris=1.5)
-        if bidang
-        else lorem_box(pendek=True)
-    )
-    w_email = (
-        teks_editor(
+    baris_items = []
+    if bidang:
+        w_bidang = teks_editor(f"<p>{bp.esc(bidang)}</p>", INK, ukuran=(17, 16, 16), baris=1.5)
+        baris_items.append(kv("Bidang kepakaran", w_bidang))
+    if email:
+        w_email = teks_editor(
             f'<p><a href="mailto:{bp.esc(email)}" style="color:{NAVY};text-decoration:none">{bp.esc(email)}</a></p>',
             NAVY,
             ukuran=(17, 16, 16),
             baris=1.5,
         )
-        if email
-        else lorem_box(pendek=True)
-    )
+        baris_items.append(kv("Email", w_email))
 
-    baris_bawah = be.container(
-        [kv("Bidang kepakaran", w_bidang), kv("Email", w_email)],
-        content_width="full",
-        flex_direction="row",
-        flex_direction_mobile="column",
-        flex_wrap="wrap",
-        flex_gap=be.gap(20),
-        padding=ruang(0),
-        _title="Kepakaran dan Email",
-    )
-    return [kv("Nama lengkap", w_nama, penuh=True), baris_bawah]
+    hasil = [kv("Nama lengkap", w_nama, penuh=True)]
+    if baris_items:
+        hasil.append(
+            be.container(
+                baris_items,
+                content_width="full",
+                flex_direction="row",
+                flex_direction_mobile="column",
+                flex_wrap="wrap",
+                flex_gap=be.gap(20),
+                padding=ruang(0),
+                _title="Kepakaran dan Email",
+            )
+        )
+    return hasil
 
 
 def buat_riwayat(items):
@@ -528,24 +529,32 @@ def bangun_profil(r, d, info):
     if gelar:
         kanan_anak.append(teks_editor(f"<p>{bp.esc(gelar)}</p>", ABU_TEKS, ukuran=(17, 16, 16), baris=1.5))
 
-    kanan_anak.extend(
-        [
-            bagian_native(1, "Data diri", buat_data_diri(r, d, info)),
-            bagian_native(2, "Riwayat pendidikan", buat_riwayat(cv.get("pendidikan") or [])),
-            bagian_native(3, "Sertifikat kompetensi", buat_riwayat(cv.get("sertifikat") or [])),
-            bagian_native(4, "Organisasi profesi", buat_riwayat(cv.get("organisasi") or [])),
-            bagian_native(5, "Pengalaman kerjasama", buat_kerjasama(cv.get("kerjasama") or [])),
-            be.widget(
-                "html",
-                html=(
-                    f'<div class="dtntf-kt kt-data" data-mode="luaran" data-base="{DATA_BASE}" '
-                    f'data-slug="{slug}" data-tampil="statistik,grafik,metrik">\n'
-                    f'  <div class="kt-memuat">Memuat daftar publikasi…</div>\n'
-                    f"</div>"
-                ),
-                _title="Daftar Publikasi Otomatis (SINTA)",
+    no_bag = 1
+    kanan_anak.append(bagian_native(no_bag, "Data diri", buat_data_diri(r, d, info)))
+    no_bag += 1
+    if cv.get("pendidikan"):
+        kanan_anak.append(bagian_native(no_bag, "Riwayat pendidikan", buat_riwayat(cv["pendidikan"])))
+        no_bag += 1
+    if cv.get("sertifikat"):
+        kanan_anak.append(bagian_native(no_bag, "Sertifikat kompetensi", buat_riwayat(cv["sertifikat"])))
+        no_bag += 1
+    if cv.get("organisasi"):
+        kanan_anak.append(bagian_native(no_bag, "Organisasi profesi", buat_riwayat(cv["organisasi"])))
+        no_bag += 1
+    if cv.get("kerjasama"):
+        kanan_anak.append(bagian_native(no_bag, "Pengalaman kerjasama", buat_kerjasama(cv["kerjasama"])))
+        no_bag += 1
+    kanan_anak.append(
+        be.widget(
+            "html",
+            html=(
+                f'<div class="dtntf-kt kt-data" data-mode="luaran" data-start="{no_bag}" data-base="{DATA_BASE}" '
+                f'data-slug="{slug}" data-tampil="statistik,grafik,metrik">\n'
+                f'  <div class="kt-memuat">Memuat daftar publikasi…</div>\n'
+                f"</div>"
             ),
-        ]
+            _title="Daftar Publikasi Otomatis (SINTA)",
+        )
     )
 
     kanan = be.container(

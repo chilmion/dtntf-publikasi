@@ -42,6 +42,7 @@ PDF_URLS = {
     ("teknik-nuklir", "Laporan Kinerja Akademik TA 2022/2023"): "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2022-2023-10-04-Final.pdf",
     ("teknik-nuklir", "Laporan Kinerja Akademik TA 2021/2022"): "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Laporan-Kinerja-Prodi-STN-2021-2022-09-19-Final.pdf",
     ("teknik-fisika", "Dokumen Kurikulum Teknik Fisika"): "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Naskah-Akademik-Kurikulum-STF-2026-v23-Final.pdf",
+    ("iup-teknik-nuklir", "Dokumen Kurikulum IUP Teknik Nuklir"): "https://drive.google.com/file/d/1uaAga5hvEiE8J7gEDB0fdcqn1uwAQb0Q/view?usp=sharing",
 }
 
 CUR_PRODI = [""]
@@ -283,7 +284,7 @@ def widget_blok(md):
             continue
         if b.strip() == "[[lorem]]":
             tutup()
-            out.append(bp.teks(f'<p style="{bpr.GAYA_LOREM}">{bpr.LOREM}</p>', "#7a5d00", 16, None))
+            out.append(bp.teks("<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>", ABU_TEKS, 16, None))
             continue
         if b.startswith("- "):
             if para:
@@ -444,7 +445,7 @@ def main():
                 lambda m: URLS.get(m.group(1).rsplit(".", 1)[0], m.group(0)),
                 s,
             )
-            return s.replace("[[lorem]]", bpr.LOREM)
+            return s.replace("[[lorem]]", "Informasi sedang dalam proses pemutakhiran oleh program studi.")
 
         s_exp = patch_str(
             json.dumps({"version": "0.4", "title": judul, "type": "container", "content": [h], "page_settings": []}, ensure_ascii=False)
