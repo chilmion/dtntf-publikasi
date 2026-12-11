@@ -326,13 +326,11 @@ def seksi_fasilitas(L):
     kartu = []
     for idx, f in enumerate(L["fasilitas"], 1):
         foto_box = be.container(
-            [],
+            [be.widget("spacer", space=be.ukuran(220, "px"), space_mobile=be.ukuran(190, "px"))],
             content_width="full",
             width=be.ukuran(100, "%"),
-            min_height=be.ukuran(220, "px"),
-            min_height_mobile=be.ukuran(190, "px"),
             background_background="classic",
-            background_image={"url": f["foto"], "id": "", "alt": f["judul"]},
+            background_image={"url": f["foto"], "id": "", "size": "", "source": "library"},
             background_position="center center",
             background_size="cover",
             background_repeat="no-repeat",
@@ -476,13 +474,11 @@ def seksi_galeri(L):
     kartu = []
     for url, cap in L["galeri"]:
         foto_box = be.container(
-            [],
+            [be.widget("spacer", space=be.ukuran(220, "px"), space_mobile=be.ukuran(190, "px"))],
             content_width="full",
             width=be.ukuran(100, "%"),
-            min_height=be.ukuran(230, "px"),
-            min_height_mobile=be.ukuran(200, "px"),
             background_background="classic",
-            background_image={"url": url, "id": "", "alt": cap},
+            background_image={"url": url, "id": "", "size": "", "source": "library"},
             background_position="center center",
             background_size="cover",
             background_repeat="no-repeat",
