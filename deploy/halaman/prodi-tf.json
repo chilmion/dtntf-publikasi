@@ -1,9 +1,10 @@
 {
  "elements": [
   {
-   "id": "d7fae006",
+   "id": "d7fb3cd3",
    "elType": "container",
    "settings": {
+    "content_width": "boxed",
     "boxed_width": {
      "unit": "px",
      "size": 1180,
@@ -11,11 +12,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "24",
-     "row": "24",
+     "column": "32",
+     "row": "32",
      "isLinked": true,
      "unit": "px",
-     "size": 24
+     "size": 32
     },
     "padding": {
      "unit": "px",
@@ -109,6 +110,7 @@
         {
          "id": "d7f01eef",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Program Sarjana · Departemen Teknik Nuklir dan Teknik Fisika",
           "header_size": "span",
@@ -126,18 +128,17 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Program Sarjana · Departemen Teknik Nuklir dan Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f03dde",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Mengenal Program Sarjana Teknik Fisika UGM",
+          "header_size": "h2",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Plus Jakarta Sans",
@@ -171,16 +172,14 @@
            "unit": "px",
            "size": 0,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Mengenal Program Sarjana Teknik Fisika UGM</h2>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
          "id": "d7f05ccd",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Fundamental Teknik Fisika terletak pada perannya sebagai jembatan esensial antara sains dasar (fisika) dan beragam aplikasi rekayasa yang secara kokoh membentuk ciri khasnya sebagai bidang General Engineering. Disiplin ini secara sadar tidak mengkotak-kotakkan keilmuan; sebaliknya, disiplin tersebut bertujuan mencetak insinyur yang memiliki kemampuan analisis fundamental yang tajam dengan cakupan keahlian yang sangat luas. Lulusan Program Sarjana Program Studi Teknik Fisika dibekali kerangka berpikir yang integral, berbasis pada dua pilar utama: fenomena multifisika dan teknik sistem.</p>",
           "text_color": "rgba(255,255,255,.88)",
@@ -206,12 +205,9 @@
            "unit": "px",
            "size": 16,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Fundamental Teknik Fisika terletak pada perannya sebagai jembatan esensial antara sains dasar (fisika) dan beragam aplikasi rekayasa yang secara kokoh membentuk ciri khasnya sebagai bidang General Engineering. Disiplin ini secara sadar tidak mengkotak-kotakkan keilmuan; sebaliknya, disiplin tersebut bertujuan mencetak insinyur yang memiliki kemampuan analisis fundamental yang tajam dengan cakupan keahlian yang sangat luas. Lulusan Program Sarjana Program Studi Teknik Fisika dibekali kerangka berpikir yang integral, berbasis pada dua pilar utama: fenomena multifisika dan teknik sistem.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -236,6 +232,7 @@
         {
          "id": "d7f09aab",
          "elType": "widget",
+         "widgetType": "image",
          "settings": {
           "image": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-hero.png",
@@ -257,9 +254,7 @@
            "isLinked": true
           }
          },
-         "elements": [],
-         "widgetType": "image",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-hero.png\" title=\"\" alt=\"Mengenal Program Sarjana Teknik Fisika UGM\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -268,12 +263,14 @@
      "isInner": false
     },
     {
-     "id": "d7f2e668",
+     "id": "d7f34335",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "row",
       "flex_wrap": "wrap",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "stretch",
       "flex_gap": {
        "column": "16",
        "row": "16",
@@ -282,11 +279,19 @@
        "size": 16
       },
       "flex_direction_mobile": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
       "_title": "Kartu ringkas"
      },
      "elements": [
       {
-       "id": "d7f15445",
+       "id": "d7f1b112",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -310,15 +315,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -330,41 +335,135 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Akreditasi"
        },
        "elements": [
         {
-         "id": "d7f0f778",
-         "elType": "widget",
+         "id": "d7f15445",
+         "elType": "container",
          "settings": {
-          "title": "Disiplin",
-          "header_size": "span",
-          "title_color": "#1A2C43",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_wrap": "nowrap",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "center",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
            "unit": "px",
-           "size": 12,
-           "sizes": []
+           "size": 8
           },
-          "typography_text_transform": "uppercase",
-          "typography_letter_spacing": {
+          "padding": {
            "unit": "px",
-           "size": 0.8,
-           "sizes": []
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
           },
-          "eael_vto_writing_gradient_color_repeater": []
+          "_title": "Header Kartu Akreditasi"
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Disiplin</span>\t\t\t\t</div>\n\t\t"
+         "elements": [
+          {
+           "id": "d7f13556",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Akreditasi",
+            "header_size": "span",
+            "title_color": "#1A2C43",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f11667",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "width": {
+             "unit": "px",
+             "size": 48,
+             "sizes": []
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "center",
+            "_flex_size": "none",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "8",
+             "right": "8",
+             "bottom": "8",
+             "left": "8",
+             "isLinked": true
+            },
+            "padding": {
+             "unit": "px",
+             "top": "6",
+             "right": "6",
+             "bottom": "6",
+             "left": "6",
+             "isLinked": true
+            },
+            "_title": "Badge LAM Teknik"
+           },
+           "elements": [
+            {
+             "id": "d7f0f778",
+             "elType": "widget",
+             "widgetType": "image",
+             "settings": {
+              "image": {
+               "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/lam-teknik-s.png",
+               "id": "",
+               "alt": "LAM Teknik"
+              },
+              "image_size": "full",
+              "width": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "height": {
+               "unit": "px",
+               "size": 36,
+               "sizes": []
+              },
+              "_title": "Logo LAM Teknik",
+              "object-fit": "contain"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
         },
         {
-         "id": "d7f11667",
+         "id": "d7f17334",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
-          "title": "General Engineering",
+          "title": "Unggul",
           "header_size": "div",
           "title_color": "#1A2C43",
           "typography_typography": "custom",
@@ -372,7 +471,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 36,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -389,53 +488,38 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">General Engineering</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f13556",
+         "id": "d7f19223",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Jembatan antara sains dasar (fisika) dan beragam aplikasi rekayasa</p>",
+          "editor": "<p>LAM Teknik, berlaku 1 April 2023–31 Maret 2028</p>",
           "text_color": "#1A2C43",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Jembatan antara sains dasar (fisika) dan beragam aplikasi rekayasa</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f1d001",
+       "id": "d7f22cce",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -459,11 +543,11 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "border_border": "solid",
         "border_width": {
@@ -477,7 +561,7 @@
         "border_color": "#E3E3E3",
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -489,12 +573,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Beban studi"
        },
        "elements": [
         {
-         "id": "d7f17334",
+         "id": "d7f1d001",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Beban studi",
           "header_size": "span",
@@ -512,16 +599,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Beban studi</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f19223",
+         "id": "d7f1eef0",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "144–150",
           "header_size": "div",
@@ -548,16 +633,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">144–150</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f1b112",
+         "id": "d7f20ddf",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>SKS, sesuai persyaratan IABEE</p>",
           "text_color": "#636363",
@@ -566,35 +649,22 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>SKS, sesuai persyaratan IABEE</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f24bbd",
+       "id": "d7f2a88a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -618,15 +688,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -638,12 +708,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Pilar keilmuan"
        },
        "elements": [
         {
-         "id": "d7f1eef0",
+         "id": "d7f24bbd",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Pilar keilmuan",
           "header_size": "span",
@@ -661,16 +734,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Pilar keilmuan</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f20ddf",
+         "id": "d7f26aac",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "2",
           "header_size": "div",
@@ -697,53 +768,38 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">2</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f22cce",
+         "id": "d7f2899b",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Fenomena multifisika dan teknik sistem</p>",
-          "text_color": "rgba(255,255,255,.86)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Fenomena multifisika dan teknik sistem</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
       },
       {
-       "id": "d7f2c779",
+       "id": "d7f32446",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -767,15 +823,15 @@
         },
         "flex_direction": "column",
         "flex_gap": {
-         "column": "6",
-         "row": "6",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 6
+         "size": 8
         },
         "width": {
          "unit": "%",
-         "size": 23,
+         "size": 23.6,
          "sizes": []
         },
         "width_mobile": {
@@ -787,12 +843,15 @@
          "unit": "%",
          "size": 48.5,
          "sizes": []
-        }
+        },
+        "_flex_size": "none",
+        "_title": "Kartu Bidang teknologi"
        },
        "elements": [
         {
-         "id": "d7f26aac",
+         "id": "d7f2c779",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "Bidang teknologi",
           "header_size": "span",
@@ -810,16 +869,14 @@
            "unit": "px",
            "size": 0.8,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Bidang teknologi</span>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2899b",
+         "id": "d7f2e668",
          "elType": "widget",
+         "widgetType": "heading",
          "settings": {
           "title": "4",
           "header_size": "div",
@@ -846,16 +903,14 @@
            "unit": "px",
            "size": 44,
            "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">4</div>\t\t\t\t</div>\n\t\t"
+         "elements": []
         },
         {
-         "id": "d7f2a88a",
+         "id": "d7f30557",
          "elType": "widget",
+         "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Instrumentasi &amp; kontrol, lingkungan terbangun &amp; sistem energi, material, energi terbarukan</p>",
           "text_color": "#636363",
@@ -864,29 +919,16 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 15,
            "sizes": []
           },
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.5,
            "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
+          }
          },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Instrumentasi &amp; kontrol, lingkungan terbangun &amp; sistem energi, material, energi terbarukan</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
@@ -895,8 +937,9 @@
      "isInner": false
     },
     {
-     "id": "d7f30557",
+     "id": "d7f36224",
      "elType": "widget",
+     "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Pilar pertama, fenomena multifisika, membekali lulusan dengan kemampuan untuk menganalisis dan merekayasa sistem di mana berbagai domain fisika, seperti mekanika, termodinamika, optika, akustika, dan elektromagnetika berinteraksi secara simultan. Hal tersebut adalah kunci untuk inovasi. Oleh karena itu, program ini harus mempersiapkan lulusan untuk terlibat langsung dalam pengembangan teknologi terdepan (forefront of technology), seperti pada bidang instrumentasi &amp; kontrol, lingkungan terbangun dan sistem energi, desain dan pemrosesan material, serta energi terbarukan seperti yang dicantumkan dalam Discipline Criteria for Engineering Physics dari IABEE.</p><p>Pilar kedua, teknik sistem, melatih lulusan untuk mengatasi permasalahan rekayasa yang kompleks dengan pendekatan yang terstruktur dan sistemik. Proses ini mencakup seluruh siklus rekayasa: mulai dari pemodelan, simulasi, perancangan sistem kendali, hingga pengembangan antarmuka pengguna. Untuk memastikan keberhasilan di dunia profesional, kurikulum harus menyediakan fondasi yang kuat dalam matematika, fisika, ilmu rekayasa, dan desain keteknikan. Kurikulum juga wajib mencakup kemampuan untuk berkembang di sektor industri, seperti ekonomi rekayasa, manajemen proyek, serta kompetensi inti lainnya yang relevan dengan perkembangan teknologi. Kombinasi dari dua pilar inilah yang menjadikan lulusan Teknik Fisika sebagai pemecah masalah yang andal dan adaptif di berbagai sektor industri.</p>",
       "text_color": "#636363",
@@ -932,15 +975,12 @@
        "unit": "px",
        "size": 16,
        "sizes": []
-      },
-      "eael_vto_writing_gradient_color_repeater": []
+      }
      },
-     "elements": [],
-     "widgetType": "text-editor",
-     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Pilar pertama, fenomena multifisika, membekali lulusan dengan kemampuan untuk menganalisis dan merekayasa sistem di mana berbagai domain fisika, seperti mekanika, termodinamika, optika, akustika, dan elektromagnetika berinteraksi secara simultan. Hal tersebut adalah kunci untuk inovasi. Oleh karena itu, program ini harus mempersiapkan lulusan untuk terlibat langsung dalam pengembangan teknologi terdepan (forefront of technology), seperti pada bidang instrumentasi &amp; kontrol, lingkungan terbangun dan sistem energi, desain dan pemrosesan material, serta energi terbarukan seperti yang dicantumkan dalam Discipline Criteria for Engineering Physics dari IABEE.</p><p>Pilar kedua, teknik sistem, melatih lulusan untuk mengatasi permasalahan rekayasa yang kompleks dengan pendekatan yang terstruktur dan sistemik. Proses ini mencakup seluruh siklus rekayasa: mulai dari pemodelan, simulasi, perancangan sistem kendali, hingga pengembangan antarmuka pengguna. Untuk memastikan keberhasilan di dunia profesional, kurikulum harus menyediakan fondasi yang kuat dalam matematika, fisika, ilmu rekayasa, dan desain keteknikan. Kurikulum juga wajib mencakup kemampuan untuk berkembang di sektor industri, seperti ekonomi rekayasa, manajemen proyek, serta kompetensi inti lainnya yang relevan dengan perkembangan teknologi. Kombinasi dari dua pilar inilah yang menjadikan lulusan Teknik Fisika sebagai pemecah masalah yang andal dan adaptif di berbagai sektor industri.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+     "elements": []
     },
     {
-     "id": "d7f3a002",
+     "id": "d7f3fccf",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -973,8 +1013,9 @@
      },
      "elements": [
       {
-       "id": "d7f32446",
+       "id": "d7f38113",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Visi dan Misi Keilmuan",
         "header_size": "span",
@@ -992,16 +1033,14 @@
          "unit": "px",
          "size": 0.8,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Visi dan Misi Keilmuan</span>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f34335",
+       "id": "d7f3a002",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Penerapan ilmu fisika dasar, matematika, dan teknologi rekayasa (engineering) untuk mengembangkan teknologi sistem multifisika (instrumentasi, sistem energi, fisika bangunan, dan material).",
         "header_size": "h3",
@@ -1038,18 +1077,16 @@
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Penerapan ilmu fisika dasar, matematika, dan teknologi rekayasa (engineering) untuk mengembangkan teknologi sistem multifisika (instrumentasi, sistem energi, fisika bangunan, dan material).</h3>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f36224",
+       "id": "d7f3bef1",
        "elType": "widget",
+       "widgetType": "text-editor",
        "settings": {
-        "editor": "<p style=\"margin:0 0 12px\"><strong>Misi Keilmuan Program Studi</strong></p>",
+        "editor": "<p style='margin:0 0 12px'><strong>Misi Keilmuan Program Studi</strong></p>",
         "text_color": "#1A2C43",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -1073,18 +1110,16 @@
          "unit": "px",
          "size": 16,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "text-editor",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"margin:0 0 12px\"><strong>Misi Keilmuan Program Studi</strong></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f38113",
+       "id": "d7f3dde0",
        "elType": "widget",
+       "widgetType": "text-editor",
        "settings": {
-        "editor": "<ul style=\"margin:0 0 14px;padding-left:22px\"><li style=\"margin:4px 0\">Menyelenggarakan pendidikan bagi, penelitian untuk, dan pengabdian kepada masyarakat dalam bidang Teknik Fisika.</li><li style=\"margin:4px 0\">Menumbuhkan suasana akademik yang menggairahkan iklim belajar dan mengembangkan ilmu pengetahuan dan teknologi bidang Teknik Fisika.</li><li style=\"margin:4px 0\">Menjalin kerjasama dengan masyarakat pengguna dalam bidang pendidikan, penelitian dan pengabdian kepada masyarakat.</li></ul>",
+        "editor": "<ul style='margin:0 0 14px;padding-left:22px'><li style='margin:4px 0'>Menyelenggarakan pendidikan bagi, penelitian untuk, dan pengabdian kepada masyarakat dalam bidang Teknik Fisika.</li><li style='margin:4px 0'>Menumbuhkan suasana akademik yang menggairahkan iklim belajar dan mengembangkan ilmu pengetahuan dan teknologi bidang Teknik Fisika.</li><li style='margin:4px 0'>Menjalin kerjasama dengan masyarakat pengguna dalam bidang pendidikan, penelitian dan pengabdian kepada masyarakat.</li></ul>",
         "text_color": "#1A2C43",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -1108,111 +1143,188 @@
          "unit": "px",
          "size": 16,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "text-editor",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<ul style=\"margin:0 0 14px;padding-left:22px\"><li style=\"margin:4px 0\">Menyelenggarakan pendidikan bagi, penelitian untuk, dan pengabdian kepada masyarakat dalam bidang Teknik Fisika.</li><li style=\"margin:4px 0\">Menumbuhkan suasana akademik yang menggairahkan iklim belajar dan mengembangkan ilmu pengetahuan dan teknologi bidang Teknik Fisika.</li><li style=\"margin:4px 0\">Menjalin kerjasama dengan masyarakat pengguna dalam bidang pendidikan, penelitian dan pengabdian kepada masyarakat.</li></ul>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+       "elements": []
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7fac117",
+     "id": "d7fb1de4",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_border": "solid",
-      "border_width": {
-       "unit": "px",
-       "top": "1",
-       "right": "1",
-       "bottom": "1",
-       "left": "1",
-       "isLinked": true
-      },
-      "border_color": "#E3E3E3",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
+      "flex_direction": "column",
       "padding": {
        "unit": "px",
-       "top": "8",
-       "right": "8",
-       "bottom": "8",
-       "left": "8",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
        "isLinked": true
       },
       "_title": "Bagian akordeon"
      },
      "elements": [
       {
-       "id": "d7faa228",
+       "id": "d7fafef5",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
           "item_title": "Kurikulum",
-          "_id": "d7f3bef"
+          "_id": "d7f41bb",
+          "element_css_id": ""
          },
          {
           "item_title": "Statistik Mahasiswa dan Alumni",
-          "_id": "d7f58ef"
+          "_id": "d7f5ebb",
+          "element_css_id": ""
          },
          {
           "item_title": "Student Final Project",
-          "_id": "d7f5ebb"
+          "_id": "d7f6488",
+          "element_css_id": ""
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7f6488"
+          "_id": "d7f6a55",
+          "element_css_id": ""
          }
         ],
         "title_tag": "h3",
         "default_state": "all_collapsed",
+        "max_items_expended": "one",
+        "accordion_item_title_position_horizontal": "stretch",
         "accordion_item_title_icon_position": "end",
-        "title_typography_typography": "custom",
-        "title_typography_font_family": "Plus Jakarta Sans",
-        "title_typography_font_weight": "400",
-        "title_typography_font_size": {
+        "accordion_item_title_icon": {
+         "value": "fas fa-chevron-down",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_icon_active": {
+         "value": "fas fa-chevron-up",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_space_between": {
          "unit": "px",
-         "size": 26,
+         "size": 12,
          "sizes": []
         },
-        "title_typography_letter_spacing": {
+        "accordion_padding": {
          "unit": "px",
-         "size": -1.3,
+         "top": "18",
+         "right": "22",
+         "bottom": "18",
+         "left": "22",
+         "isLinked": false
+        },
+        "accordion_border_normal_border": "solid",
+        "accordion_border_normal_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_normal_color": "#E3E3E3",
+        "accordion_border_hover_border": "solid",
+        "accordion_border_hover_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_hover_color": "#073C64",
+        "accordion_border_active_border": "solid",
+        "accordion_border_active_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_active_color": "#073C64",
+        "accordion_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "accordion_background_normal_background": "classic",
+        "accordion_background_normal_color": "#FFFFFF",
+        "accordion_background_hover_background": "classic",
+        "accordion_background_hover_color": "#073C64",
+        "accordion_background_active_background": "classic",
+        "accordion_background_active_color": "#073C64",
+        "content_background_background": "classic",
+        "content_background_color": "#FFFFFF",
+        "content_border_border": "solid",
+        "content_border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "content_border_color": "#E3E3E3",
+        "title_typography_typography": "custom",
+        "title_typography_font_family": "Plus Jakarta Sans",
+        "title_typography_font_weight": "600",
+        "title_typography_font_size": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "title_typography_line_height": {
+         "unit": "em",
+         "size": 1.35,
          "sizes": []
         },
         "normal_title_color": "#161616",
-        "hover_title_color": "#073C64",
-        "active_title_color": "#073C64",
-        "_title": "Akordeon"
+        "hover_title_color": "#FFFFFF",
+        "active_title_color": "#FFFFFF",
+        "normal_icon_color": "#073C64",
+        "hover_icon_color": "#C8E86D",
+        "active_icon_color": "#C8E86D",
+        "_title": "Akordeon Program Studi"
        },
        "elements": [
         {
-         "id": "d7f57003",
+         "id": "d7f5ccd0",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1220,12 +1332,15 @@
            "left": "16",
            "isLinked": true
           },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "_title": "Kurikulum"
          },
          "elements": [
           {
-           "id": "d7f3dde0",
+           "id": "d7f43aad",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Struktur keilmuan kurikulum Teknik Fisika digambarkan sebagai pohon: akar ilmu dasar, batang dasar keteknikan, dua cabang (teknologi proses dan integrasi sistem), dan buah berupa perancangan sistem teknik fisika.</p>",
             "text_color": "#636363",
@@ -1251,16 +1366,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Struktur keilmuan kurikulum Teknik Fisika digambarkan sebagai pohon: akar ilmu dasar, batang dasar keteknikan, dua cabang (teknologi proses dan integrasi sistem), dan buah berupa perancangan sistem teknik fisika.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f3fccf",
+           "id": "d7f4599c",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-pohon-kurikulum.png",
@@ -1283,13 +1396,12 @@
             },
             "_title": "Gambar: Pohon kurikulum Teknik Fisika"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-tf-pohon-kurikulum.png\" title=\"\" alt=\"Pohon kurikulum Teknik Fisika\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f41bbe",
+           "id": "d7f4788b",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Komposisi beban studi (144–150 SKS) dan kesesuaiannya dengan persyaratan IABEE:</p>",
             "text_color": "#636363",
@@ -1315,16 +1427,14 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Komposisi beban studi (144–150 SKS) dan kesesuaiannya dengan persyaratan IABEE:</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f43aad",
+           "id": "d7f4977a",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kategori</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">SKS</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Persentase</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Syarat IABEE</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Matematika &amp; Ilmu Dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">30</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">20,83%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Min. 20%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Topik Keteknikan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">61</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">42,36%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Min. 40%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pendidikan Umum</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">23</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15,97%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Max. 30%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan Prodi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12–18</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Max 12,50%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan Prodi/luar Prodi/Program Lain</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12,50%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Total</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>144–150</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>100%</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr></tbody></table>",
             "text_color": "#161616",
@@ -1333,61 +1443,54 @@
             "typography_font_weight": "400",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
+             "size": 15,
              "sizes": []
             },
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.5,
              "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kategori</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">SKS</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Persentase</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Syarat IABEE</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Matematika &amp; Ilmu Dasar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">30</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">20,83%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Min. 20%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Topik Keteknikan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">61</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">42,36%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Min. 40%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pendidikan Umum</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">23</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15,97%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Max. 30%</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan Prodi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12–18</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Max 12,50%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pilihan Prodi/luar Prodi/Program Lain</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12,50%</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Total</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>144–150</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>100%</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td></tr></tbody></table>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f55114",
+           "id": "d7f5ade1",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f53225",
+             "id": "d7f58ef2",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -1409,25 +1512,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Dokumen Kurikulum Teknik Fisika"
              },
              "elements": [
               {
-               "id": "d7f4977a",
+               "id": "d7f4f447",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1443,6 +1546,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -1472,8 +1576,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f4599c",
+                 "id": "d7f4b669",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -1493,18 +1598,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f4788b",
+                 "id": "d7f4d558",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Kurikulum Teknik Fisika",
                   "header_size": "span",
@@ -1524,20 +1627,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kurikulum Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f51336",
+               "id": "d7f57003",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1549,13 +1649,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f4d558",
+                 "id": "d7f53225",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Dokumen Kurikulum Teknik Fisika",
                   "header_size": "h4",
@@ -1592,16 +1693,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Dokumen Kurikulum Teknik Fisika</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f4f447",
+                 "id": "d7f55114",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah dan komposisi beban studi Program Sarjana Teknik Fisika.</p>",
                   "text_color": "#5B6670",
@@ -1617,21 +1716,19 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Struktur mata kuliah dan komposisi beban studi Program Sarjana Teknik Fisika.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f4b669",
+                 "id": "d7f51336",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
                    "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Naskah-Akademik-Kurikulum-STF-2026-v23-Final.pdf",
-                   "is_external": "",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -1668,9 +1765,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -1685,81 +1780,27 @@
          "isInner": false
         },
         {
-         "id": "d7f5ccd0",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "14",
-           "row": "14",
-           "isLinked": true,
-           "unit": "px",
-           "size": 14
-          },
-          "padding": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "_title": "Statistik Mahasiswa dan Alumni"
-         },
-         "elements": [
-          {
-           "id": "d7f5ade1",
-           "elType": "widget",
-           "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
-            "text_color": "#7a5d00",
-            "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.6,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
-           },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-          }
-         ],
-         "isInner": false
-        },
-        {
          "id": "d7f6299d",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1767,12 +1808,15 @@
            "left": "16",
            "isLinked": true
           },
-          "_title": "Student Final Project"
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Statistik Mahasiswa dan Alumni"
          },
          "elements": [
           {
            "id": "d7f60aae",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
             "text_color": "#7a5d00",
@@ -1798,30 +1842,35 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           }
          ],
          "isInner": false
         },
         {
-         "id": "d7fa8339",
+         "id": "d7f6866a",
          "elType": "container",
          "settings": {
           "content_width": "full",
           "flex_direction": "column",
           "flex_gap": {
-           "column": "14",
-           "row": "14",
+           "column": "16",
+           "row": "16",
            "isLinked": true,
            "unit": "px",
-           "size": 14
+           "size": 16
           },
           "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
            "unit": "px",
            "top": "16",
            "right": "16",
@@ -1829,12 +1878,15 @@
            "left": "16",
            "isLinked": true
           },
-          "_title": "Laporan Kinerja Akademik"
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Student Final Project"
          },
          "elements": [
           {
            "id": "d7f6677b",
            "elType": "widget",
+           "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
             "text_color": "#7a5d00",
@@ -1860,44 +1912,117 @@
              "unit": "px",
              "size": 16,
              "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fae006",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Laporan Kinerja Akademik"
+         },
+         "elements": [
+          {
+           "id": "d7f6c448",
+           "elType": "widget",
            "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "settings": {
+            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+            "text_color": "#7a5d00",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
           },
           {
-           "id": "d7fa644a",
+           "id": "d7fac117",
            "elType": "container",
            "settings": {
             "content_width": "full",
-            "flex_direction": "row",
-            "flex_wrap": "wrap",
+            "flex_direction": "column",
             "flex_gap": {
-             "column": "20",
-             "row": "20",
+             "column": "16",
+             "row": "16",
              "isLinked": true,
              "unit": "px",
-             "size": 20
+             "size": 16
             },
-            "flex_direction_mobile": "column",
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
             "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f75ef3",
+             "id": "d7f7bbc0",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -1919,25 +2044,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025"
              },
              "elements": [
               {
-               "id": "d7f6c448",
+               "id": "d7f72115",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1953,6 +2078,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -1982,8 +2108,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f6866a",
+                 "id": "d7f6e337",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -2003,18 +2130,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f6a559",
+                 "id": "d7f70226",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2024/2025",
                   "header_size": "span",
@@ -2034,20 +2159,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2024/2025</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f74004",
+               "id": "d7f79cd1",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2059,13 +2181,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f70226",
+                 "id": "d7f75ef3",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2024/2025",
                   "header_size": "h4",
@@ -2102,16 +2225,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2024/2025</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f72115",
+                 "id": "d7f77de2",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2024/2025.</p>",
                   "text_color": "#5B6670",
@@ -2127,16 +2248,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2024/2025.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f6e337",
+                 "id": "d7f74004",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -2178,9 +2297,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -2189,18 +2306,18 @@
              "isInner": false
             },
             {
-             "id": "d7f8566b",
+             "id": "d7f8b338",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -2222,25 +2339,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024"
              },
              "elements": [
               {
-               "id": "d7f7bbc0",
+               "id": "d7f8188d",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2256,6 +2373,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -2285,8 +2403,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f77de2",
+                 "id": "d7f7daaf",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -2306,18 +2425,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f79cd1",
+                 "id": "d7f7f99e",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2023/2024",
                   "header_size": "span",
@@ -2337,20 +2454,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2023/2024</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f8377c",
+               "id": "d7f89449",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2362,13 +2476,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f7f99e",
+                 "id": "d7f8566b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2023/2024",
                   "header_size": "h4",
@@ -2405,16 +2520,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2023/2024</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f8188d",
+                 "id": "d7f8755a",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2023/2024.</p>",
                   "text_color": "#5B6670",
@@ -2430,16 +2543,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2023/2024.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f7daaf",
+                 "id": "d7f8377c",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -2481,9 +2592,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -2492,18 +2601,18 @@
              "isInner": false
             },
             {
-             "id": "d7f94de3",
+             "id": "d7f9aab0",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -2525,25 +2634,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023"
              },
              "elements": [
               {
-               "id": "d7f8b338",
+               "id": "d7f91005",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2559,6 +2668,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -2588,8 +2698,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f8755a",
+                 "id": "d7f8d227",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -2609,18 +2720,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f89449",
+                 "id": "d7f8f116",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2022/2023",
                   "header_size": "span",
@@ -2640,20 +2749,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2022/2023</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7f92ef4",
+               "id": "d7f98bc1",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2665,13 +2771,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f8f116",
+                 "id": "d7f94de3",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2022/2023",
                   "header_size": "h4",
@@ -2708,16 +2815,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2022/2023</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f91005",
+                 "id": "d7f96cd2",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2022/2023.</p>",
                   "text_color": "#5B6670",
@@ -2733,16 +2838,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2022/2023.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f8d227",
+                 "id": "d7f92ef4",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -2784,9 +2887,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
@@ -2795,18 +2896,18 @@
              "isInner": false
             },
             {
-             "id": "d7fa455b",
+             "id": "d7faa228",
              "elType": "container",
              "settings": {
               "content_width": "full",
               "flex_direction": "row",
               "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "16",
-               "row": "16",
+               "column": "18",
+               "row": "18",
                "isLinked": true,
                "unit": "px",
-               "size": 16
+               "size": 18
               },
               "flex_align_items": "center",
               "width": {
@@ -2828,25 +2929,25 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
               "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022"
              },
              "elements": [
               {
-               "id": "d7f9aab0",
+               "id": "d7fa077d",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2862,6 +2963,7 @@
                  "size": 100,
                  "sizes": []
                 },
+                "_flex_size": "none",
                 "flex_gap": {
                  "column": "18",
                  "row": "18",
@@ -2891,8 +2993,9 @@
                },
                "elements": [
                 {
-                 "id": "d7f96cd2",
+                 "id": "d7f9c99f",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
@@ -2912,18 +3015,16 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">DTNTF · UGM</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f98bc1",
+                 "id": "d7f9e88e",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja 2021/2022",
                   "header_size": "span",
@@ -2943,20 +3044,17 @@
                   },
                   "typography_line_height": {
                    "unit": "em",
-                   "size": 1.15,
+                   "size": 1.2,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja 2021/2022</span>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
               },
               {
-               "id": "d7fa266c",
+               "id": "d7fa8339",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2968,13 +3066,14 @@
                  "unit": "px",
                  "size": 8
                 },
-                "flex_size": "grow",
+                "_flex_size": "grow",
                 "_title": "Isi kartu dokumen"
                },
                "elements": [
                 {
-                 "id": "d7f9e88e",
+                 "id": "d7fa455b",
                  "elType": "widget",
+                 "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2021/2022",
                   "header_size": "h4",
@@ -3011,16 +3110,14 @@
                    "unit": "px",
                    "size": 0,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "heading",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h4 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laporan Kinerja Akademik TA 2021/2022</h4>\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7fa077d",
+                 "id": "d7fa644a",
                  "elType": "widget",
+                 "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2021/2022.</p>",
                   "text_color": "#5B6670",
@@ -3036,16 +3133,14 @@
                    "unit": "em",
                    "size": 1.5,
                    "sizes": []
-                  },
-                  "eael_vto_writing_gradient_color_repeater": []
+                  }
                  },
-                 "elements": [],
-                 "widgetType": "text-editor",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2021/2022.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 },
                 {
-                 "id": "d7f9c99f",
+                 "id": "d7fa266c",
                  "elType": "widget",
+                 "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
@@ -3087,9 +3182,7 @@
                    "sizes": []
                   }
                  },
-                 "elements": [],
-                 "widgetType": "button",
-                 "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Unduh dokumen</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+                 "elements": []
                 }
                ],
                "isInner": false
