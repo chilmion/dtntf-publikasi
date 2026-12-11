@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7fa644a",
+   "id": "d7fa455b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -38,7 +38,7 @@
    },
    "elements": [
     {
-     "id": "d7fa455b",
+     "id": "d7fa266c",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -86,7 +86,7 @@
      },
      "elements": [
       {
-       "id": "d7f9e88e",
+       "id": "d7f9c99f",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -109,7 +109,7 @@
        "elements": []
       },
       {
-       "id": "d7fa077d",
+       "id": "d7f9e88e",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -154,7 +154,7 @@
        "elements": []
       },
       {
-       "id": "d7fa266c",
+       "id": "d7fa077d",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -187,7 +187,7 @@
      "isInner": false
     },
     {
-     "id": "d7f34335",
+     "id": "d7f32446",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -229,7 +229,7 @@
      },
      "elements": [
       {
-       "id": "d7f30557",
+       "id": "d7f2e668",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -274,11 +274,11 @@
        "elements": []
       },
       {
-       "id": "d7f32446",
+       "id": "d7f30557",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Arah pengembangan dan program unggulan pengabdian kepada masyarakat DTNTF berdasarkan Buku Peta Jalan P2M DTNTF 2026–2031.</p>",
+        "editor": "<p>PkM DTNTF 2026–2031 difokuskan pada pengabdian berbasis kebutuhan masyarakat melalui kepakaran dosen dan hilirisasi riset dalam lima tema unggulan.</p>",
         "text_color": "#636363",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -307,40 +307,7 @@
        "elements": []
       },
       {
-       "id": "d7f01eef",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Pengabdian kepada masyarakat (PkM) merupakan bagian integral dari Tridharma Perguruan Tinggi dan menjadi salah satu bentuk kontribusi Departemen Teknik Nuklir dan Teknik Fisika (DTNTF) dalam mewujudkan visi dan misinya. Melalui PkM, Departemen memanfaatkan ilmu pengetahuan, teknologi, dan kompetensi sivitas akademika untuk kepentingan bangsa dan kemanusiaan. PkM juga mendukung misi Departemen untuk menyelenggarakan penelitian dan pengabdian kepada masyarakat yang unggul, inovatif, dan strategis serta mengembangkan sinergi dengan berbagai lembaga di dalam dan di luar negeri.</p><p>DTNTF telah melaksanakan berbagai kegiatan PkM dengan memanfaatkan kompetensi keilmuan dosen maupun hasil penelitian. Kegiatan tersebut mencakup edukasi teknologi nuklir, pelatihan keselamatan dan keamanan nuklir, mitigasi dan kesiapsiagaan bencana, pemanfaatan energi terbarukan, konservasi energi, pengembangan bangunan hijau, penerapan teknologi tepat guna, serta peningkatan kapasitas sumber daya manusia. Rekam jejak ini menunjukkan luasnya potensi kontribusi Departemen dalam menjawab kebutuhan masyarakat.</p>",
-        "text_color": "#636363",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 17,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.6,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        }
-       },
-       "elements": []
-      },
-      {
-       "id": "d7f07bbc",
+       "id": "d7f05ccd",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -392,7 +359,7 @@
        },
        "elements": [
         {
-         "id": "d7f03dde",
+         "id": "d7f01eef",
          "elType": "widget",
          "widgetType": "image",
          "settings": {
@@ -427,7 +394,7 @@
          "elements": []
         },
         {
-         "id": "d7f05ccd",
+         "id": "d7f03dde",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -453,7 +420,7 @@
        "isInner": false
       },
       {
-       "id": "d7f0d889",
+       "id": "d7f0b99a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -505,7 +472,7 @@
        },
        "elements": [
         {
-         "id": "d7f09aab",
+         "id": "d7f07bbc",
          "elType": "widget",
          "widgetType": "image",
          "settings": {
@@ -540,7 +507,7 @@
          "elements": []
         },
         {
-         "id": "d7f0b99a",
+         "id": "d7f09aab",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -566,7 +533,7 @@
        "isInner": false
       },
       {
-       "id": "d7f2c779",
+       "id": "d7f2a88a",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -610,34 +577,34 @@
        "elements": []
       },
       {
-       "id": "d7f2e668",
+       "id": "d7f2c779",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
           "item_title": "01  Pemanfaatan Teknologi Nuklir dan Keselamatan Radiasi",
-          "_id": "d7f0f77",
+          "_id": "d7f0d88",
           "element_css_id": ""
          },
          {
           "item_title": "02  Mitigasi dan Kesiapsiagaan Bencana",
-          "_id": "d7f1544",
+          "_id": "d7f1355",
           "element_css_id": ""
          },
          {
           "item_title": "03  Kemandirian Energi dan Teknologi Tepat Guna",
-          "_id": "d7f1b11",
+          "_id": "d7f1922",
           "element_css_id": ""
          },
          {
           "item_title": "04  Lingkungan Binaan Sehat dan Berkelanjutan",
-          "_id": "d7f20dd",
+          "_id": "d7f1eef",
           "element_css_id": ""
          },
          {
           "item_title": "05  Peningkatan Literasi Sains dan Teknologi",
-          "_id": "d7f26aa",
+          "_id": "d7f24bb",
           "element_css_id": ""
          }
         ],
@@ -715,7 +682,7 @@
        },
        "elements": [
         {
-         "id": "d7f13556",
+         "id": "d7f11667",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -740,11 +707,11 @@
          },
          "elements": [
           {
-           "id": "d7f11667",
+           "id": "d7f0f778",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Pemanfaatan teknologi nuklir di bidang energi, kesehatan, dan industri memerlukan pemahaman yang memadai mengenai manfaat teknologi, keselamatan dan keamanan nuklir, serta proteksi radiasi. Pemahaman dan kapasitas masyarakat maupun tenaga profesional perlu ditingkatkan agar teknologi nuklir dimanfaatkan secara aman dan bertanggung jawab.</p><p>DTNTF telah melaksanakan berbagai kegiatan PkM di bidang ini, antara lain sosialisasi teknologi nuklir bagi siswa dan guru, pelatihan keselamatan dan keamanan nuklir, pemetaan paparan radiasi di fasilitas pelayanan kesehatan, penyusunan buku saku dan modul edukasi, serta layanan konsultasi dan bimbingan teknis. PkM di bidang keselamatan radiasi juga mencakup evaluasi keselamatan radiasi di sekitar ruang Roentgen UGD RSU Islam Klaten serta pelatihan dan pendampingan penggunaan perisai pesawat sinar-X portabel di Lapas Cebongan, Kabupaten Sleman. Kegiatan tersebut menunjukkan relevansi kompetensi keilmuan dosen dalam menjawab kebutuhan keselamatan radiasi pada berbagai sektor pelayanan masyarakat.</p><p>Pada periode 2026–2031, program ini diarahkan pada penguatan edukasi, pelatihan, evaluasi keselamatan radiasi, dan layanan kepakaran; pengembangan materi dan media diseminasi teknologi nuklir; serta bimbingan teknis dan pendampingan pemanfaatan teknologi nuklir dan radiasi. Program ini diharapkan dapat meningkatkan literasi masyarakat dan kompetensi tenaga profesional, serta mendukung penerapan teknologi nuklir yang memenuhi tuntutan keselamatan dan keamanan.</p>",
+            "editor": "<p>Penguatan edukasi, pelatihan keselamatan dan keamanan nuklir, evaluasi paparan radiasi fasilitas kesehatan dan layanan publik (antara lain RSU Islam Klaten dan Lapas Cebongan), serta bimbingan teknis pemanfaatan teknologi nuklir secara aman.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -766,7 +733,7 @@
          "isInner": false
         },
         {
-         "id": "d7f19223",
+         "id": "d7f17334",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -791,11 +758,11 @@
          },
          "elements": [
           {
-           "id": "d7f17334",
+           "id": "d7f15445",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Tingginya kerawanan bencana di Indonesia, sesuai dengan kondisi geografisnya, menuntut peningkatan kapasitas masyarakat dalam memahami risiko, mempersiapkan diri, dan merespons bencana. Teknologi pengukuran, pemantauan, komunikasi, dan pengolahan informasi dapat mendukung peningkatan kesiapsiagaan tersebut.</p><p>Rekam jejak PkM DTNTF di bidang kebencanaan mencakup pelatihan sistem komunikasi radio kebencanaan, pelatihan interpretasi data sistem peringatan dini, pemetaan daerah aman terhadap bahaya tsunami, serta pemasangan sistem peringatan dini gempa bumi dan banjir lahar dingin. Kesinambungan kegiatan juga ditunjukkan oleh pelatihan pembuatan sistem peringatan dini banjir lahar hujan berbasis sensor curah hujan di lereng Gunung Merapi serta pelatihan pemetaan partisipatif batas aman tsunami untuk meningkatkan ketangguhan masyarakat pesisir. Berbagai kegiatan tersebut memperlihatkan pentingnya keterlibatan masyarakat dalam pemanfaatan teknologi dan pengelolaan risiko bencana.</p><p>Program ini diarahkan pada penguatan kapasitas masyarakat dan lembaga terkait dalam memahami risiko bencana dan memanfaatkan teknologi kebencanaan, penerapan sistem pemantauan dan peringatan dini sesuai dengan karakteristik risiko setempat, pemetaan risiko secara partisipatif, serta pendampingan pengoperasian dan pemeliharaan sistem. Program ini diharapkan dapat meningkatkan kesiapsiagaan dan ketangguhan masyarakat dalam menghadapi bencana.</p>",
+            "editor": "<p>Peningkatan kesiapsiagaan masyarakat dan lembaga melalui penerapan sistem pemantauan serta peringatan dini gempa bumi dan banjir lahar hujan, komunikasi radio kebencanaan, serta pemetaan partisipatif batas aman tsunami.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -817,7 +784,7 @@
          "isInner": false
         },
         {
-         "id": "d7f1eef0",
+         "id": "d7f1d001",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -842,11 +809,11 @@
          },
          "elements": [
           {
-           "id": "d7f1d001",
+           "id": "d7f1b112",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Ketersediaan energi yang terjangkau dan berkelanjutan serta akses terhadap teknologi yang sesuai dengan kebutuhan merupakan faktor penting bagi produktivitas dan kesejahteraan masyarakat. Pemanfaatan sumber daya energi lokal dan teknologi tepat guna berpotensi mendukung kegiatan ekonomi, khususnya di sektor pertanian, usaha mikro, kecil, dan menengah (UMKM), serta ekonomi berbasis potensi lokal.</p><p>DTNTF telah melaksanakan PkM berupa penerapan sistem irigasi pertanian berbasis energi surya, pemanfaatan energi alternatif untuk mendukung pertanian dan pariwisata, penerapan sistem penerangan jalan berbasis sensor, serta pelatihan dan penerapan teknologi penyulingan minyak atsiri. DTNTF juga memberikan pelatihan pemanfaatan teknologi tepat guna untuk mewujudkan ketangguhan ekonomi masyarakat melalui peningkatan nilai tambah hasil pertanian di Kecamatan Patuk, Kabupaten Gunungkidul. Kegiatan tersebut menunjukkan bahwa teknologi tepat guna tidak hanya diarahkan pada pemenuhan kebutuhan energi, tetapi juga pada peningkatan produktivitas dan ketangguhan ekonomi masyarakat.</p><p>Hasil penelitian di bidang energi terbarukan, bioenergi, instrumentasi, otomasi, dan rekayasa proses membuka peluang pengembangan program lebih lanjut. Pada periode 2026–2031, program ini diarahkan pada identifikasi kebutuhan energi dan teknologi masyarakat, pemanfaatan sumber daya lokal, peningkatan nilai tambah produk, penerapan teknologi yang sesuai dengan kondisi masyarakat, serta pendampingan pengoperasian dan pemeliharaannya.</p><p>Program ini diharapkan dapat meningkatkan produktivitas, efisiensi pemanfaatan sumber daya, nilai tambah produk lokal, serta kemandirian energi dan ketangguhan ekonomi masyarakat.</p>",
+            "editor": "<p>Pemanfaatan energi terbarukan dan teknologi tepat guna berbasis potensi lokal — seperti irigasi surya, penerangan berbasis sensor, dan penyulingan minyak atsiri — untuk mendorong produktivitas pertanian, UMKM, dan kemandirian energi.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -868,7 +835,7 @@
          "isInner": false
         },
         {
-         "id": "d7f24bbd",
+         "id": "d7f22cce",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -893,11 +860,11 @@
          },
          "elements": [
           {
-           "id": "d7f22cce",
+           "id": "d7f20ddf",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Peningkatan kualitas lingkungan binaan penting untuk mendukung kesehatan, kenyamanan, keselamatan, efisiensi energi, dan keberlanjutan lingkungan. Tuntutan konservasi energi dan pengurangan emisi karbon juga mendorong perlunya peningkatan kapasitas masyarakat, pemerintah, dan industri dalam merencanakan, mengoperasikan, serta mengelola bangunan dan kawasan secara berkelanjutan.</p><p>DTNTF telah melaksanakan berbagai kegiatan PkM di bidang ini, antara lain edukasi bangunan hijau, perilaku hemat energi, dan lingkungan sehat; pendampingan pengembangan Green Campus dan Sustainability Campus; serta penyusunan rekomendasi kebijakan terkait bangunan nir emisi karbon. Selain itu, pelatihan audit energi pada bangunan komersial di Yogyakarta dilaksanakan untuk mendukung terwujudnya bangunan komersial hijau. Pelatihan tersebut menunjukkan pemanfaatan kompetensi keilmuan dosen untuk meningkatkan kapasitas pengelola bangunan dalam mengidentifikasi potensi konservasi energi dan menerapkan prinsip bangunan hijau.</p><p>Program ini diarahkan pada peningkatan pemahaman dan kapasitas pemangku kepentingan, audit dan konservasi energi, penerapan metode dan teknologi untuk meningkatkan kualitas lingkungan binaan, pendampingan pengembangan bangunan hijau dan bangunan nir emisi karbon, serta penyusunan rekomendasi teknis dan kebijakan. Kompetensi di bidang fisika bangunan, sistem energi, instrumentasi, dan material dimanfaatkan sesuai dengan kebutuhan setiap kegiatan. Program ini diharapkan dapat mendukung terwujudnya lingkungan binaan yang sehat, nyaman, aman, hemat energi, rendah emisi karbon, dan berkelanjutan.</p>",
+            "editor": "<p>Pendampingan audit dan konservasi energi, edukasi bangunan hijau, pengembangan Green Campus, serta penyusunan rekomendasi teknis menuju bangunan sehat, nyaman, hemat energi, dan rendah emisi karbon.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -919,7 +886,7 @@
          "isInner": false
         },
         {
-         "id": "d7f2a88a",
+         "id": "d7f2899b",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -944,11 +911,11 @@
          },
          "elements": [
           {
-           "id": "d7f2899b",
+           "id": "d7f26aac",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Pesatnya perkembangan ilmu pengetahuan dan teknologi menuntut peningkatan literasi dan keterampilan masyarakat, khususnya di lingkungan pendidikan. Pemahaman terhadap prinsip sains dan penerapannya dalam teknologi perlu diperkuat untuk meningkatkan kualitas pendidikan dan kesiapan generasi muda menghadapi perkembangan teknologi.</p><p>Rekam jejak PkM DTNTF di bidang ini mencakup penyusunan buku praktikum fisika yang menggunakan alat dan bahan sehari-hari, pengembangan media edukasi teknologi, serta pelatihan dasar Internet of Things (IoT) bagi siswa SMA/MA.</p><p>Pada periode 2026–2031, program ini diarahkan pada penyusunan dan pengembangan materi serta media pembelajaran, pelatihan bagi siswa dan guru, serta penerapan perangkat pembelajaran berbasis sains dan teknologi. Materi dan metode pembelajaran disesuaikan dengan kebutuhan, tingkat pendidikan, dan perkembangan teknologi. Program ini diharapkan dapat meningkatkan pemahaman, keterampilan, dan minat masyarakat terhadap sains dan teknologi, sekaligus memperkuat kapasitas lembaga pendidikan dalam menyelenggarakan pembelajaran yang relevan.</p><p>Kelima tema tersebut merupakan prioritas pengembangan PkM Departemen dan tidak dimaksudkan untuk membatasi dosen. Kegiatan di luar tema unggulan tetap dapat dikembangkan sepanjang relevan dengan kebutuhan masyarakat dan sesuai dengan kompetensi keilmuan dosen.</p>",
+            "editor": "<p>Pengembangan materi dan media pembelajaran sains aplikatif, penyusunan modul praktikum, serta pelatihan teknologi seperti dasar Internet of Things (IoT) bagi siswa dan guru.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -975,7 +942,7 @@
      "isInner": false
     },
     {
-     "id": "d7f4d558",
+     "id": "d7f4b669",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1002,7 +969,7 @@
      },
      "elements": [
       {
-       "id": "d7f3a002",
+       "id": "d7f38113",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1051,7 +1018,7 @@
        },
        "elements": [
         {
-         "id": "d7f38113",
+         "id": "d7f36224",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1076,7 +1043,7 @@
          "elements": []
         },
         {
-         "id": "d7f36224",
+         "id": "d7f34335",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1113,7 +1080,7 @@
        "isInner": false
       },
       {
-       "id": "d7f3fccf",
+       "id": "d7f3dde0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1172,7 +1139,7 @@
        },
        "elements": [
         {
-         "id": "d7f3dde0",
+         "id": "d7f3bef1",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1197,7 +1164,7 @@
          "elements": []
         },
         {
-         "id": "d7f3bef1",
+         "id": "d7f3a002",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1234,7 +1201,7 @@
        "isInner": false
       },
       {
-       "id": "d7f4599c",
+       "id": "d7f43aad",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1283,7 +1250,7 @@
        },
        "elements": [
         {
-         "id": "d7f43aad",
+         "id": "d7f41bbe",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1308,7 +1275,7 @@
          "elements": []
         },
         {
-         "id": "d7f41bbe",
+         "id": "d7f3fccf",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1345,7 +1312,7 @@
        "isInner": false
       },
       {
-       "id": "d7f4b669",
+       "id": "d7f4977a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1394,7 +1361,7 @@
        },
        "elements": [
         {
-         "id": "d7f4977a",
+         "id": "d7f4788b",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1419,7 +1386,7 @@
          "elements": []
         },
         {
-         "id": "d7f4788b",
+         "id": "d7f4599c",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1459,7 +1426,7 @@
      "isInner": false
     },
     {
-     "id": "d7f55114",
+     "id": "d7f53225",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1501,7 +1468,7 @@
      },
      "elements": [
       {
-       "id": "d7f51336",
+       "id": "d7f4f447",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1546,7 +1513,7 @@
        "elements": []
       },
       {
-       "id": "d7f53225",
+       "id": "d7f51336",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1579,7 +1546,7 @@
        "elements": []
       },
       {
-       "id": "d7f4f447",
+       "id": "d7f4d558",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
@@ -1602,7 +1569,7 @@
      "isInner": false
     },
     {
-     "id": "d7f9c99f",
+     "id": "d7f9aab0",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1644,7 +1611,7 @@
      },
      "elements": [
       {
-       "id": "d7f98bc1",
+       "id": "d7f96cd2",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1689,7 +1656,7 @@
        "elements": []
       },
       {
-       "id": "d7f9aab0",
+       "id": "d7f98bc1",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1722,64 +1689,64 @@
        "elements": []
       },
       {
-       "id": "d7f96cd2",
+       "id": "d7f94de3",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
           "item_title": "2026  (24 kegiatan)",
-          "_id": "d7f5700",
+          "_id": "d7f5511",
           "element_css_id": ""
          },
          {
           "item_title": "2025  (30 kegiatan)",
-          "_id": "d7f5ccd",
+          "_id": "d7f5ade",
           "element_css_id": ""
          },
          {
           "item_title": "2024  (32 kegiatan)",
-          "_id": "d7f6299",
+          "_id": "d7f60aa",
           "element_css_id": ""
          },
          {
           "item_title": "2023  (38 kegiatan)",
-          "_id": "d7f6866",
+          "_id": "d7f6677",
           "element_css_id": ""
          },
          {
           "item_title": "2022  (29 kegiatan)",
-          "_id": "d7f6e33",
+          "_id": "d7f6c44",
           "element_css_id": ""
          },
          {
           "item_title": "2021  (14 kegiatan)",
-          "_id": "d7f7400",
+          "_id": "d7f7211",
           "element_css_id": ""
          },
          {
           "item_title": "2020  (12 kegiatan)",
-          "_id": "d7f79cd",
+          "_id": "d7f77de",
           "element_css_id": ""
          },
          {
           "item_title": "2019  (28 kegiatan)",
-          "_id": "d7f7f99",
+          "_id": "d7f7daa",
           "element_css_id": ""
          },
          {
           "item_title": "2018  (19 kegiatan)",
-          "_id": "d7f8566",
+          "_id": "d7f8377",
           "element_css_id": ""
          },
          {
           "item_title": "2017  (22 kegiatan)",
-          "_id": "d7f8b33",
+          "_id": "d7f8944",
           "element_css_id": ""
          },
          {
           "item_title": "2016  (11 kegiatan)",
-          "_id": "d7f9100",
+          "_id": "d7f8f11",
           "element_css_id": ""
          }
         ],
@@ -1857,7 +1824,7 @@
        },
        "elements": [
         {
-         "id": "d7f5ade1",
+         "id": "d7f58ef2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1882,7 +1849,7 @@
          },
          "elements": [
           {
-           "id": "d7f58ef2",
+           "id": "d7f57003",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1908,7 +1875,7 @@
          "isInner": false
         },
         {
-         "id": "d7f60aae",
+         "id": "d7f5ebbf",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1933,7 +1900,7 @@
          },
          "elements": [
           {
-           "id": "d7f5ebbf",
+           "id": "d7f5ccd0",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1959,7 +1926,7 @@
          "isInner": false
         },
         {
-         "id": "d7f6677b",
+         "id": "d7f6488c",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1984,7 +1951,7 @@
          },
          "elements": [
           {
-           "id": "d7f6488c",
+           "id": "d7f6299d",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2010,7 +1977,7 @@
          "isInner": false
         },
         {
-         "id": "d7f6c448",
+         "id": "d7f6a559",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2035,7 +2002,7 @@
          },
          "elements": [
           {
-           "id": "d7f6a559",
+           "id": "d7f6866a",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2061,7 +2028,7 @@
          "isInner": false
         },
         {
-         "id": "d7f72115",
+         "id": "d7f70226",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2086,7 +2053,7 @@
          },
          "elements": [
           {
-           "id": "d7f70226",
+           "id": "d7f6e337",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2112,7 +2079,7 @@
          "isInner": false
         },
         {
-         "id": "d7f77de2",
+         "id": "d7f75ef3",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2137,7 +2104,7 @@
          },
          "elements": [
           {
-           "id": "d7f75ef3",
+           "id": "d7f74004",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2163,7 +2130,7 @@
          "isInner": false
         },
         {
-         "id": "d7f7daaf",
+         "id": "d7f7bbc0",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2188,7 +2155,7 @@
          },
          "elements": [
           {
-           "id": "d7f7bbc0",
+           "id": "d7f79cd1",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2214,7 +2181,7 @@
          "isInner": false
         },
         {
-         "id": "d7f8377c",
+         "id": "d7f8188d",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2239,7 +2206,7 @@
          },
          "elements": [
           {
-           "id": "d7f8188d",
+           "id": "d7f7f99e",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2265,7 +2232,7 @@
          "isInner": false
         },
         {
-         "id": "d7f89449",
+         "id": "d7f8755a",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2290,7 +2257,7 @@
          },
          "elements": [
           {
-           "id": "d7f8755a",
+           "id": "d7f8566b",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2316,7 +2283,7 @@
          "isInner": false
         },
         {
-         "id": "d7f8f116",
+         "id": "d7f8d227",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2341,7 +2308,7 @@
          },
          "elements": [
           {
-           "id": "d7f8d227",
+           "id": "d7f8b338",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2367,7 +2334,7 @@
          "isInner": false
         },
         {
-         "id": "d7f94de3",
+         "id": "d7f92ef4",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2392,7 +2359,7 @@
          },
          "elements": [
           {
-           "id": "d7f92ef4",
+           "id": "d7f91005",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
