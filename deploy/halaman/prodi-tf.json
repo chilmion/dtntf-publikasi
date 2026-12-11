@@ -2007,7 +2007,10 @@
              "left": "0",
              "isLinked": true
             },
-            "_title": "Dokumen"
+            "_title": "Dokumen",
+            "hide_desktop": "hidden-desktop",
+            "hide_tablet": "hidden-tablet",
+            "hide_mobile": "hidden-mobile"
            },
            "elements": [
             {
@@ -2058,7 +2061,10 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025",
+              "hide_desktop": "hidden-desktop",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile"
              },
              "elements": [
               {
@@ -2353,7 +2359,10 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024",
+              "hide_desktop": "hidden-desktop",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile"
              },
              "elements": [
               {
@@ -2648,7 +2657,10 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023",
+              "hide_desktop": "hidden-desktop",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile"
              },
              "elements": [
               {
@@ -2943,7 +2955,10 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022",
+              "hide_desktop": "hidden-desktop",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile"
              },
              "elements": [
               {
