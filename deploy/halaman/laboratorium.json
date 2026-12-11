@@ -1,0 +1,1672 @@
+{
+ "elements": [
+  {
+   "id": "2999e8e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "14",
+     "row": "14",
+     "isLinked": true,
+     "size": 14
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "24",
+     "bottom": "56",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "24",
+     "bottom": "45",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "20",
+     "bottom": "36",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "gradient",
+    "background_color": "#073C64",
+    "background_color_b": "#1A2C43",
+    "background_gradient_angle": {
+     "unit": "deg",
+     "size": 135,
+     "sizes": []
+    }
+   },
+   "elements": [
+    {
+     "id": "7f83048",
+     "elType": "widget",
+     "settings": {
+      "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Tentang Kami &nbsp;/&nbsp; Laboratorium",
+      "text_color": "rgba(255,255,255,0.8)",
+      "align": "left",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "custom_css": "selector a{color:#fff;text-decoration:underline;text-underline-offset:3px}selector a:hover{color:#C8E86D}"
+     },
+     "elements": [],
+     "widgetType": "text-editor",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Tentang Kami &nbsp;/&nbsp; Laboratorium\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+    },
+    {
+     "id": "18c7031",
+     "elType": "widget",
+     "settings": {
+      "title": "Laboratorium",
+      "header_size": "h1",
+      "align": "left",
+      "title_color": "#FFFFFF",
+      "typography_typography": "custom",
+      "typography_font_family": "Plus Jakarta Sans",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 48,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 32,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.12,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": -1.2,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "widgetType": "heading",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laboratorium</h1>\t\t\t\t</div>\n\t\t"
+    },
+    {
+     "id": "d32a72c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "column": "0",
+       "row": "0",
+       "isLinked": true,
+       "size": 0
+      },
+      "background_background": "classic",
+      "background_color": "#C8E86D",
+      "width": {
+       "unit": "px",
+       "size": 64,
+       "sizes": []
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "2",
+       "right": "2",
+       "bottom": "2",
+       "left": "2",
+       "isLinked": true
+      },
+      "min_height": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "ea9b02c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "size": 32
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "24",
+     "bottom": "64",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "24",
+     "bottom": "51",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "20",
+     "bottom": "42",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "2e389b2",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "size": 12
+      }
+     },
+     "elements": [
+      {
+       "id": "81d3bd2",
+       "elType": "widget",
+       "settings": {
+        "title": "Laboratorium departemen",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.72,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laboratorium departemen</h2>\t\t\t\t</div>\n\t\t"
+      },
+      {
+       "id": "ca8ac69",
+       "elType": "widget",
+       "settings": {
+        "editor": "Laboratorium di lingkungan departemen untuk praktikum, penelitian, dan pengabdian kepada masyarakat.",
+        "text_color": "#333333",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        },
+        "_element_width": "initial",
+        "_element_custom_width": {
+         "unit": "px",
+         "size": 720,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tLaboratorium di lingkungan departemen untuk praktikum, penelitian, dan pengabdian kepada masyarakat.\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "1d2a2cb",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_gap": {
+       "unit": "px",
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "size": 24
+      },
+      "flex_align_items": "stretch",
+      "flex_wrap": "wrap",
+      "flex_justify_content": "center"
+     },
+     "elements": [
+      {
+       "id": "861ed3d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "overflow": "hidden",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "85e6a0f",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg",
+           "id": 16811,
+           "size": "",
+           "alt": "Lab Energi Terbarukan (ETER)",
+           "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "custom_css": "selector img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;border-radius:0px;display:block}"
+         },
+         "elements": [],
+         "widgetType": "image",
+         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"1280\" height=\"960\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg\" class=\"attachment-full size-full wp-image-16811\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg 1280w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1-300x225.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1-1024x768.jpg 1024w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1-768x576.jpg 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1-680x510.jpg 680w\" sizes=\"(max-width: 1280px) 100vw, 1280px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+        },
+        {
+         "id": "8be7a25",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "28",
+           "left": "24",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "24",
+           "left": "20",
+           "isLinked": false
+          },
+          "_flex_size": "grow"
+         },
+         "elements": [
+          {
+           "id": "cb34cf3",
+           "elType": "widget",
+           "settings": {
+            "title": "Lab Energi Terbarukan (ETER)",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -0.22,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Energi Terbarukan (ETER)</h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "723ac7d",
+           "elType": "widget",
+           "settings": {
+            "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian dasar maupun terapan seputar Energi Baru dan Terbarukan (Air, Surya, Bayu) berserta efisiensi dan konservasi energi untuk mewujudkan green and sustainable life.",
+            "text_color": "#636363",
+            "align": "left",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_flex_size": "grow"
+           },
+           "elements": [],
+           "widgetType": "text-editor",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tMerupakan wadah untuk melakukan praktikum dan eksperimen penelitian dasar maupun terapan seputar Energi Baru dan Terbarukan (Air, Surya, Bayu) berserta efisiensi dan konservasi energi untuk mewujudkan green and sustainable life.\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "0791dc1",
+           "elType": "widget",
+           "settings": {
+            "text": "Selengkapnya",
+            "link": {
+             "url": "/lab-energi-terbarukan/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "rgba(0,0,0,0)",
+            "button_text_color": "#073C64",
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "2",
+             "right": "2",
+             "bottom": "2",
+             "left": "2",
+             "isLinked": true
+            },
+            "border_color": "#073C64",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "28",
+             "bottom": "14",
+             "left": "28",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "button",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/lab-energi-terbarukan/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Selengkapnya</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "f14e4e0",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "overflow": "hidden",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "6f1316a",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1.jpg",
+           "id": 16814,
+           "size": "",
+           "alt": "Lab Sensor dan Sistem Telekontrol (SSTK)",
+           "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "custom_css": "selector img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;border-radius:0px;display:block}"
+         },
+         "elements": [],
+         "widgetType": "image",
+         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"1280\" height=\"960\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1.jpg\" class=\"attachment-full size-full wp-image-16814\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1.jpg 1280w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1-300x225.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1-1024x768.jpg 1024w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1-768x576.jpg 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-Sensor-1-680x510.jpg 680w\" sizes=\"(max-width: 1280px) 100vw, 1280px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+        },
+        {
+         "id": "04b4dbb",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "28",
+           "left": "24",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "24",
+           "left": "20",
+           "isLinked": false
+          },
+          "_flex_size": "grow"
+         },
+         "elements": [
+          {
+           "id": "cc6b39b",
+           "elType": "widget",
+           "settings": {
+            "title": "Lab Sensor dan Sistem Telekontrol (SSTK)",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -0.22,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Sensor dan Sistem Telekontrol (SSTK)</h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "5b5ea9d",
+           "elType": "widget",
+           "settings": {
+            "editor": "Merupakan wadah untuk melakukan praktikum, eksperimen penelitian dan technopreneurship seputar sensor dan perangkat kendali jarak jauh untuk aplikasi instrumentasi industri dan mitigasi kebencanaan.",
+            "text_color": "#636363",
+            "align": "left",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_flex_size": "grow"
+           },
+           "elements": [],
+           "widgetType": "text-editor",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tMerupakan wadah untuk melakukan praktikum, eksperimen penelitian dan technopreneurship seputar sensor dan perangkat kendali jarak jauh untuk aplikasi instrumentasi industri dan mitigasi kebencanaan.\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "cee927f",
+           "elType": "widget",
+           "settings": {
+            "text": "Selengkapnya",
+            "link": {
+             "url": "/lab-sensor-dan-sistem-telekontrol/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "rgba(0,0,0,0)",
+            "button_text_color": "#073C64",
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "2",
+             "right": "2",
+             "bottom": "2",
+             "left": "2",
+             "isLinked": true
+            },
+            "border_color": "#073C64",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "28",
+             "bottom": "14",
+             "left": "28",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "button",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/lab-sensor-dan-sistem-telekontrol/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Selengkapnya</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "1017821",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "overflow": "hidden",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "d78fb14",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
+           "id": 16812,
+           "size": "",
+           "alt": "Lab Teknologi Energi Nuklir (TEN)",
+           "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "custom_css": "selector img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;border-radius:0px;display:block}"
+         },
+         "elements": [],
+         "widgetType": "image",
+         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2048\" height=\"1536\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg\" class=\"attachment-full size-full wp-image-16812\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg 2048w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN-300x225.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN-1024x768.jpg 1024w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN-768x576.jpg 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN-1536x1152.jpg 1536w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN-680x510.jpg 680w\" sizes=\"(max-width: 2048px) 100vw, 2048px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+        },
+        {
+         "id": "4efae97",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "28",
+           "left": "24",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "24",
+           "left": "20",
+           "isLinked": false
+          },
+          "_flex_size": "grow"
+         },
+         "elements": [
+          {
+           "id": "f1a0e24",
+           "elType": "widget",
+           "settings": {
+            "title": "Lab Teknologi Energi Nuklir (TEN)",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -0.22,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Teknologi Energi Nuklir (TEN)</h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "f834551",
+           "elType": "widget",
+           "settings": {
+            "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen seputar deteksi dan pengukuran radiasi serta analisis kandungan unsur dalam suatu material menggunakan Analisis Aktivasi Neutron (AAN).",
+            "text_color": "#636363",
+            "align": "left",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_flex_size": "grow"
+           },
+           "elements": [],
+           "widgetType": "text-editor",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tMerupakan wadah untuk melakukan praktikum dan eksperimen seputar deteksi dan pengukuran radiasi serta analisis kandungan unsur dalam suatu material menggunakan Analisis Aktivasi Neutron (AAN).\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "0e75cb6",
+           "elType": "widget",
+           "settings": {
+            "text": "Selengkapnya",
+            "link": {
+             "url": "/lab-teknologi-energi-nuklir/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "rgba(0,0,0,0)",
+            "button_text_color": "#073C64",
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "2",
+             "right": "2",
+             "bottom": "2",
+             "left": "2",
+             "isLinked": true
+            },
+            "border_color": "#073C64",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "28",
+             "bottom": "14",
+             "left": "28",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "button",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/lab-teknologi-energi-nuklir/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Selengkapnya</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "6b4e544",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "overflow": "hidden",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "3b4008b",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN.jpg",
+           "id": 16813,
+           "size": "",
+           "alt": "Lab Teknologi Proses dan Kimia Nuklir (TPKN)",
+           "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "custom_css": "selector img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;border-radius:0px;display:block}"
+         },
+         "elements": [],
+         "widgetType": "image",
+         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2048\" height=\"1536\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN.jpg\" class=\"attachment-full size-full wp-image-16813\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN.jpg 2048w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN-300x225.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN-1024x768.jpg 1024w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN-768x576.jpg 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN-1536x1152.jpg 1536w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TPKN-680x510.jpg 680w\" sizes=\"(max-width: 2048px) 100vw, 2048px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+        },
+        {
+         "id": "006e5bf",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "28",
+           "left": "24",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "24",
+           "left": "20",
+           "isLinked": false
+          },
+          "_flex_size": "grow"
+         },
+         "elements": [
+          {
+           "id": "023301c",
+           "elType": "widget",
+           "settings": {
+            "title": "Lab Teknologi Proses dan Kimia Nuklir (TPKN)",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -0.22,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Teknologi Proses dan Kimia Nuklir (TPKN)</h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "e740adb",
+           "elType": "widget",
+           "settings": {
+            "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian seputar proses kimia secara umum dan kimia nuklir seperti pengelolaan limbah radioaktif dan penerapan zat radioaktif di berbagai bidang (termasuk radiotracer).",
+            "text_color": "#636363",
+            "align": "left",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_flex_size": "grow"
+           },
+           "elements": [],
+           "widgetType": "text-editor",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tMerupakan wadah untuk melakukan praktikum dan eksperimen penelitian seputar proses kimia secara umum dan kimia nuklir seperti pengelolaan limbah radioaktif dan penerapan zat radioaktif di berbagai bidang (termasuk radiotracer).\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "480a177",
+           "elType": "widget",
+           "settings": {
+            "text": "Selengkapnya",
+            "link": {
+             "url": "/lab-teknologi-proses-dan-kimia-nuklir/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "rgba(0,0,0,0)",
+            "button_text_color": "#073C64",
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "2",
+             "right": "2",
+             "bottom": "2",
+             "left": "2",
+             "isLinked": true
+            },
+            "border_color": "#073C64",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "28",
+             "bottom": "14",
+             "left": "28",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "button",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/lab-teknologi-proses-dan-kimia-nuklir/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Selengkapnya</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "52e2b13",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "overflow": "hidden",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "78e2fd0",
+         "elType": "widget",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1.jpeg",
+           "id": 16810,
+           "size": "",
+           "alt": "Lab Komputasi Multifisika (KMF)",
+           "source": "library"
+          },
+          "image_size": "full",
+          "align": "center",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "custom_css": "selector img{width:100%;height:auto;object-fit:cover;aspect-ratio:16/10;border-radius:0px;display:block}"
+         },
+         "elements": [],
+         "widgetType": "image",
+         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"2048\" height=\"1536\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1.jpeg\" class=\"attachment-full size-full wp-image-16810\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1.jpeg 2048w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1-300x225.jpeg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1-1024x768.jpeg 1024w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1-768x576.jpeg 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1-1536x1152.jpeg 1536w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1-680x510.jpeg 680w\" sizes=\"(max-width: 2048px) 100vw, 2048px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+        },
+        {
+         "id": "3e0dc3e",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "unit": "px",
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "28",
+           "left": "24",
+           "isLinked": false
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "24",
+           "left": "20",
+           "isLinked": false
+          },
+          "_flex_size": "grow"
+         },
+         "elements": [
+          {
+           "id": "6ae00a2",
+           "elType": "widget",
+           "settings": {
+            "title": "Lab Komputasi Multifisika (KMF)",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": -0.22,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Komputasi Multifisika (KMF)</h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "a60e36b",
+           "elType": "widget",
+           "settings": {
+            "editor": "Merupakan wadah untuk melakukan Praktikum Dasar Informatika (PDI), Praktikum Pemrograman Komputer (PPK) dan penelitian-penelitian lainnya yang berhubungan dengan simulasi sistem fisik, simulasi energi bangunan (IESEV) dan kecerdasan buatan.",
+            "text_color": "#636363",
+            "align": "left",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_flex_size": "grow"
+           },
+           "elements": [],
+           "widgetType": "text-editor",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tMerupakan wadah untuk melakukan Praktikum Dasar Informatika (PDI), Praktikum Pemrograman Komputer (PPK) dan penelitian-penelitian lainnya yang berhubungan dengan simulasi sistem fisik, simulasi energi bangunan (IESEV) dan kecerdasan buatan.\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "f2bc1bf",
+           "elType": "widget",
+           "settings": {
+            "text": "Selengkapnya",
+            "link": {
+             "url": "/lab-komputasi-multifisika/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "rgba(0,0,0,0)",
+            "button_text_color": "#073C64",
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "2",
+             "right": "2",
+             "bottom": "2",
+             "left": "2",
+             "isLinked": true
+            },
+            "border_color": "#073C64",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "28",
+             "bottom": "14",
+             "left": "28",
+             "isLinked": false
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_weight": "600"
+           },
+           "elements": [],
+           "widgetType": "button",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/lab-komputasi-multifisika/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Selengkapnya</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "custom_css": ""
+}

@@ -1,0 +1,182 @@
+{
+ "sejarah": {
+  "tf": 16872,
+  "v1": 779,
+  "slug_tf": "sejarah-v2",
+  "slug_v1": "sejarah"
+ },
+ "visi-misi": {
+  "tf": 16875,
+  "v1": 325,
+  "slug_tf": "visi-dan-misi-v2",
+  "slug_v1": "visi-dan-misi"
+ },
+ "struktur": {
+  "tf": 16890,
+  "v1": 1620,
+  "slug_tf": "struktur-organisasi",
+  "slug_v1": "struktur-organisasi"
+ },
+ "akreditasi": {
+  "tf": 16893,
+  "v1": 727,
+  "slug_tf": "akreditasi",
+  "slug_v1": "akreditasi"
+ },
+ "pengurus": {
+  "tf": 16793,
+  "v1": 368,
+  "slug_tf": "pengurus-departemen-v2",
+  "slug_v1": "pengurus-departemen"
+ },
+ "dosen-tetap": {
+  "tf": 16763,
+  "v1": 1195,
+  "slug_tf": "daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm",
+  "slug_v1": "daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm"
+ },
+ "tendik": {
+  "tf": 16884,
+  "v1": 1632,
+  "slug_tf": "tenaga-kependidikan-v3",
+  "slug_v1": "tenaga-kependidikan"
+ },
+ "fasilitas": {
+  "tf": 16901,
+  "v1": 1693,
+  "slug_tf": "fasilitas-umum",
+  "slug_v1": "fasilitas-umum"
+ },
+ "kalender": {
+  "tf": 16887,
+  "v1": 1707,
+  "slug_tf": "kalender-akademik-v2",
+  "slug_v1": "kalender-akademik"
+ },
+ "panduan": {
+  "tf": 16913,
+  "v1": 538,
+  "slug_tf": "panduan-akademik-prodi-s1-teknik-nuklir",
+  "slug_v1": "panduan-akademik-prodi-s1-teknik-nuklir"
+ },
+ "prodi-tn": {
+  "tf": 16919,
+  "v1": 688,
+  "slug_tf": "prodi",
+  "slug_v1": "prodi"
+ },
+ "prodi-tf": {
+  "tf": 16922,
+  "v1": 1763,
+  "slug_tf": "prodi-s1-teknik-fisika",
+  "slug_v1": "prodi-s1-teknik-fisika"
+ },
+ "prodi-iup": {
+  "tf": 16944,
+  "v1": 2345,
+  "slug_tf": "iup-teknik-nuklir",
+  "slug_v1": "iup-teknik-nuklir"
+ },
+ "prodi-magister": {
+  "tf": 16947,
+  "v1": 2346,
+  "slug_tf": "program-studi-magister-teknik-fisika",
+  "slug_v1": "program-studi-magister-teknik-fisika"
+ },
+ "kbk-enet": {
+  "tf": 16773,
+  "v1": 1921,
+  "slug_tf": "kbk-enet",
+  "slug_v1": "kbk-enet"
+ },
+ "kbk-proses-nuklir": {
+  "tf": 16778,
+  "v1": 1924,
+  "slug_tf": "kbk-proses-nuklir-v2",
+  "slug_v1": "kbk-proses-nuklir"
+ },
+ "kbk-multifisika": {
+  "tf": 16783,
+  "v1": 1925,
+  "slug_tf": "kbk-multifisika-v2",
+  "slug_v1": "kbk-multifisika"
+ },
+ "kbk-instrumentasi": {
+  "tf": 16788,
+  "v1": 1928,
+  "slug_tf": "kbk-instrumentasi-v2",
+  "slug_v1": "kbk-instrumentasi"
+ },
+ "pengabdian": {
+  "tf": 16798,
+  "v1": 1917,
+  "slug_tf": "pengabdian",
+  "slug_v1": "pengabdian"
+ },
+ "mitra-penelitian": {
+  "tf": 16907,
+  "v1": 1750,
+  "slug_tf": "mitra",
+  "slug_v1": "mitra"
+ },
+ "mitra-pengabdian": {
+  "tf": 17246,
+  "v1": 0,
+  "slug_tf": "mitra-pengabdian",
+  "slug_v1": "mitra-pengabdian"
+ },
+ "kemahasiswaan": {
+  "tf": 16910,
+  "v1": 1721,
+  "slug_tf": "kemahasiswaan",
+  "slug_v1": "kemahasiswaan"
+ },
+ "layanan": {
+  "tf": 16896,
+  "v1": 1818,
+  "slug_tf": "layanan-akademik",
+  "slug_v1": "layanan-akademik"
+ },
+ "laboratorium": {
+  "tf": 16881,
+  "v1": 514,
+  "slug_tf": "laboratorium-v2",
+  "slug_v1": "laboratorium"
+ },
+ "lab-eter": {
+  "tf": 17754,
+  "v1": 747,
+  "slug_tf": "lab-energi-terbarukan",
+  "slug_v1": "lab-energi-terbarukan-eter"
+ },
+ "lab-sstk": {
+  "tf": 17757,
+  "v1": 2428,
+  "slug_tf": "lab-sensor-dan-sistem-telekontrol",
+  "slug_v1": "lab-sensor-dan-sistem-telekontrol"
+ },
+ "lab-ten": {
+  "tf": 17760,
+  "v1": 2429,
+  "slug_tf": "lab-teknologi-energi-nuklir",
+  "slug_v1": "lab-teknologi-energi-nuklir"
+ },
+ "lab-tpkn": {
+  "tf": 17763,
+  "v1": 2430,
+  "slug_tf": "lab-teknologi-proses-dan-kimia-nuklir",
+  "slug_v1": "lab-teknologi-proses-dan-kimia-nuklir"
+ },
+ "lab-kmf": {
+  "tf": 17766,
+  "v1": 2431,
+  "slug_tf": "lab-komputasi-multifisika",
+  "slug_v1": "lab-komputasi-multifisika"
+ },
+ "galeri": {
+  "tf": 16904,
+  "v1": 1733,
+  "slug_tf": "galeri",
+  "slug_v1": "galeri"
+ }
+}
