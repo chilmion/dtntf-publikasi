@@ -1,9 +1,10 @@
 {
  "elements": [
   {
-   "id": "d7f4d558",
+   "id": "d7fefbc4",
    "elType": "container",
    "settings": {
+    "content_width": "boxed",
     "boxed_width": {
      "unit": "px",
      "size": 1180,
@@ -11,11 +12,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "24",
-     "row": "24",
+     "column": "32",
+     "row": "32",
      "isLinked": true,
      "unit": "px",
-     "size": 24
+     "size": 32
     },
     "padding": {
      "unit": "px",
@@ -37,32 +38,53 @@
    },
    "elements": [
     {
-     "id": "d7f4b669",
+     "id": "d7f01eef",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/laboratorium-v2/\" style=\"color:#073C64;text-decoration:none\">Laboratorium</a> › Lab Teknologi Energi Nuklir (TEN)</p>",
+      "text_color": "#636363",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d7f13556",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "flex_direction": "column",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "center",
       "flex_gap": {
-       "column": "12",
-       "row": "12",
+       "column": "28",
+       "row": "28",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 28
       },
-      "background_background": "gradient",
+      "background_background": "classic",
       "background_color": "#073C64",
-      "background_color_b": "#1A2C43",
-      "background_gradient_angle": {
-       "unit": "deg",
-       "size": 135,
-       "sizes": []
-      },
       "border_radius": {
        "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
+       "top": "14",
+       "right": "14",
+       "bottom": "14",
+       "left": "14",
        "isLinked": true
       },
       "padding": {
@@ -81,98 +103,38 @@
        "left": "24",
        "isLinked": true
       },
-      "_title": "Banner halaman"
+      "_title": "Sekilas (Hero + Video)"
      },
      "elements": [
       {
-       "id": "d7f4599c",
-       "elType": "widget",
-       "settings": {
-        "editor": "<p><a href=\"/\" style=\"color:#C8E86D\">Beranda</a> / Laboratorium / Lab Teknologi Energi Nuklir (TEN)</p>",
-        "text_color": "#FFFFFF",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 14,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.5,
-         "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
-       },
-       "elements": [],
-       "widgetType": "text-editor",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"/\" style=\"color:#C8E86D\">Beranda</a> / Laboratorium / Lab Teknologi Energi Nuklir (TEN)</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-      },
-      {
-       "id": "d7f4788b",
-       "elType": "widget",
-       "settings": {
-        "title": "Lab Teknologi Energi Nuklir (TEN)",
-        "header_size": "h1",
-        "title_color": "#FFFFFF",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 48,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 32,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.1,
-         "sizes": []
-        },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.025,
-         "sizes": []
-        },
-        "_title": "Judul halaman",
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 40,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
-       },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Teknologi Energi Nuklir (TEN)</h1>\t\t\t\t</div>\n\t\t"
-      },
-      {
-       "id": "d7f4977a",
+       "id": "d7f0d889",
        "elType": "container",
        "settings": {
         "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "justify_content": "center",
         "width": {
-         "unit": "px",
-         "size": 64,
+         "unit": "%",
+         "size": 53,
          "sizes": []
         },
-        "height": {
-         "unit": "px",
-         "size": 4,
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
          "sizes": []
         },
-        "background_background": "classic",
-        "background_color": "#C8E86D",
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
         "padding": {
          "unit": "px",
          "top": "0",
@@ -181,29 +143,1849 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Garis lime"
+        "_title": "Deskripsi singkat"
        },
-       "elements": [],
+       "elements": [
+        {
+         "id": "d7f03dde",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
+          "header_size": "span",
+          "title_color": "#C8E86D",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f05ccd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Lab Teknologi Energi Nuklir (TEN)",
+          "header_size": "h1",
+          "align": "left",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 36,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.025,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 48,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f07bbc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sekilas",
+          "header_size": "span",
+          "title_color": "#C8E86D",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f09aab",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Laboratorium Teknologi Energi Nuklir (TEN) mempelajari fenomena dasar kenukliran yang berkaitan dengan interaksi radiasi nuklir dengan materi, cara mendeteksinya serta aplikasinya. Di samping itu juga dipelajari cara-cara untuk menangani sumber radioaktif dalam skala kecil dari aspek proteksi dan keselamatan kerja di lingkungan radiasi.</p><p>Selain aspek di atas, pengembangan sistem energi nuklir juga dilakukan di Laboratorium TEN. Reaktor nuklir maju (advanced reactors) baik berskala besar, menengah, kecil maupun mikro telah dipelajari dan dikembangkan di laboratorium ini. Analisis keselamatan, keamanan, dan ekonomi juga dilakukan agar diperoleh sistem reaktor nuklir yang lebih aman dan ekonomis.</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f0b99a",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "← Semua laboratorium",
+          "link": {
+           "url": "/laboratorium-v2/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_background": "classic",
+          "background_color": "rgba(0,0,0,0)",
+          "button_text_color": "#C8E86D",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "10",
+           "right": "18",
+           "bottom": "10",
+           "left": "18",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#C8E86D",
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": 0.02,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f11667",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "justify_content": "center",
+        "width": {
+         "unit": "%",
+         "size": 44,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "12",
+         "right": "12",
+         "bottom": "12",
+         "left": "12",
+         "isLinked": true
+        },
+        "overflow": "hidden",
+        "_title": "Video kanan"
+       },
+       "elements": [
+        {
+         "id": "d7f0f778",
+         "elType": "widget",
+         "widgetType": "video",
+         "settings": {
+          "video_type": "hosted",
+          "hosted_url": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/11/lv_0_20221118104528-1.mp4",
+           "id": ""
+          },
+          "controls": "yes",
+          "poster": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
+           "id": ""
+          },
+          "aspect_ratio": "169",
+          "_title": "Video Laboratorium TEN"
+         },
+         "elements": []
+        }
+       ],
        "isInner": false
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f0f778",
+     "id": "d7f32446",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "flex_direction": "row",
-      "flex_wrap": "wrap",
+      "flex_direction": "column",
       "flex_gap": {
-       "column": "32",
-       "row": "32",
+       "column": "22",
+       "row": "22",
        "isLinked": true,
        "unit": "px",
-       "size": 32
+       "size": 22
       },
-      "flex_align_items": "center",
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Bagian: Aktivitas"
+     },
+     "elements": [
+      {
+       "id": "d7f2e668",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Aktivitas",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f30557",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Kegiatan tridharma yang dilaksanakan di Laboratorium Teknologi Energi Nuklir.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f2c779",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Grid 3 Kartu Aktivitas"
+       },
+       "elements": [
+        {
+         "id": "d7f1b112",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Kartu Aktivitas: Pendidikan",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3"
+         },
+         "elements": [
+          {
+           "id": "d7f15445",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "01 · AKTIVITAS",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f17334",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Pendidikan",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f19223",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul style='padding-left:18px;margin:0'><li style='margin-bottom:8px'>Praktikum Deteksi dan Pengukuran Radiasi yang dilaksanakan setiap semester.</li><li style='margin-bottom:8px'>Praktikum Radiokimia setiap semester genap.</li><li style='margin-bottom:8px'>Praktikum Sistem Pengukuran setiap semester genap.</li></ul>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f22cce",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#F5F5F5",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Kartu Aktivitas: Penelitian",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3"
+         },
+         "elements": [
+          {
+           "id": "d7f1d001",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "02 · AKTIVITAS",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f1eef0",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Penelitian",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f20ddf",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Riset yang dilakukan sebagian besar bersifat numerik berkaitan dengan pengembangan desain reaktor nuklir maju (advanced nuclear reactor), serta riset komposisi agregat beton tahan radiasi menggunakan bahan-bahan lokal.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f2a88a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#073C64",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Kartu Aktivitas: Pengabdian Masyarakat"
+         },
+         "elements": [
+          {
+           "id": "d7f24bbd",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "03 · AKTIVITAS",
+            "header_size": "span",
+            "title_color": "#C8E86D",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f26aac",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Pengabdian Masyarakat",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f2899b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul style='padding-left:18px;margin:0'><li style='margin-bottom:8px'>Pemetaan Paparan Radiasi di Instalasi Radiologi Rumah Sakit Akademik Universitas Gadjah Mada.</li><li style='margin-bottom:8px'>Pemetaan Paparan Radiasi di Ruang Rontgen RSU Islam Klaten.</li><li style='margin-bottom:8px'>Pelatihan Dasar-dasar Keselamatan Radiasi untuk Proteksi Diri Satuan Kimia Biologi Radiasi (KBR).</li><li style='margin-bottom:8px'>Pemetaan Paparan Radiasi di Ruang CT-Scan RSU Islam Klaten.</li></ul>",
+            "text_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f60aae",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#F5F5F5",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Bagian: Fasilitas dan Peralatan Utama"
+     },
+     "elements": [
+      {
+       "id": "d7f5ccd0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Fasilitas dan Peralatan Utama",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f5ebbf",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Peralatan eksperimen, deteksi radiasi, proteksi, dan perangkat komputasi pendukung praktikum serta penelitian.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f5ade1",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "stretch",
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Grid Fasilitas dan Peralatan"
+       },
+       "elements": [
+        {
+         "id": "d7f3bef1",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px",
+           "size": 10
+          },
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Alat: Sumber Radiasi Standar"
+         },
+         "elements": [
+          {
+           "id": "d7f34335",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
+             "id": "",
+             "alt": "Sumber Radiasi Standar"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto Sumber Radiasi Standar",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f36224",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "FASILITAS 01",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f38113",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Sumber Radiasi Standar",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f3a002",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Sumber radiasi jenis Co-60, Cs-137, Am-241, Sr-90, Na-22, Ra-226, dan Th-232 untuk praktikum interaksi radiasi dan kalibrasi detektor.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4599c",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px",
+           "size": 10
+          },
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Alat: Detektor Radiasi Nuklir & Elektronika Pendukung"
+         },
+         "elements": [
+          {
+           "id": "d7f3dde0",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-suco-pelatihan.jpg",
+             "id": "",
+             "alt": "Detektor Radiasi Nuklir & Elektronika Pendukung"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto Detektor Radiasi Nuklir & Elektronika Pendukung",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f3fccf",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "FASILITAS 02",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f41bbe",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Detektor Radiasi Nuklir & Elektronika Pendukung",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f43aad",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Detektor radiasi nuklir jenis Geiger-Müller (GM), Surface Barrier Detector, dan Detektor Sintilasi NaI(Tl) beserta peralatan elektronis pendukungnya.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4f447",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px",
+           "size": 10
+          },
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Alat: Peralatan Proteksi & Pemantauan Radiasi"
+         },
+         "elements": [
+          {
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
+             "id": "",
+             "alt": "Peralatan Proteksi & Pemantauan Radiasi"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto Peralatan Proteksi & Pemantauan Radiasi",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4977a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "FASILITAS 03",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4b669",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peralatan Proteksi & Pemantauan Radiasi",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4d558",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mini X-Ray, surveymeter analog dan digital, pocket dosimeter, serta perisai radiasi berbahan Pb, aluminium, stainless steel, dan beton.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f58ef2",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px",
+           "size": 10
+          },
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Alat: Komputasi Reaktor & Fluida Dinamik"
+         },
+         "elements": [
+          {
+           "id": "d7f51336",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-KMF-1.jpeg",
+             "id": "",
+             "alt": "Komputasi Reaktor & Fluida Dinamik"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto Komputasi Reaktor & Fluida Dinamik",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f53225",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "FASILITAS 04",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f55114",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Komputasi Reaktor & Fluida Dinamik",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f57003",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Komputer kerja dengan piranti lunak perhitungan reaksi nuklir dan fluida dinamik (SRAC) untuk pemodelan serta analisis keselamatan reaktor maju.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f8188d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
       "background_background": "classic",
       "background_color": "#FFFFFF",
       "border_radius": {
@@ -230,330 +2012,16 @@
        "left": "20",
        "isLinked": true
       },
-      "_title": "Tentang"
+      "_title": "Bagian Pengurus Laboratorium"
      },
      "elements": [
       {
-       "id": "d7f03dde",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "width": {
-         "unit": "%",
-         "size": 46,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "_title": "Foto"
-       },
-       "elements": [
-        {
-         "id": "d7f01eef",
-         "elType": "widget",
-         "settings": {
-          "image": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
-           "id": "",
-           "alt": "Lab Teknologi Energi Nuklir (TEN)"
-          },
-          "image_size": "full",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 340,
-           "sizes": []
-          },
-          "image_border_radius": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "_title": "Foto laboratorium",
-          "object-fit": "cover"
-         },
-         "elements": [],
-         "widgetType": "image",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg\" title=\"\" alt=\"Lab Teknologi Energi Nuklir (TEN)\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
-        }
-       ],
-       "isInner": false
-      },
-      {
-       "id": "d7f0d889",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "flex_gap": {
-         "column": "14",
-         "row": "14",
-         "isLinked": true,
-         "unit": "px",
-         "size": 14
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "flex_justify_content": "center",
-        "width": {
-         "unit": "%",
-         "size": 50,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "_title": "Tentang laboratorium"
-       },
-       "elements": [
-        {
-         "id": "d7f05ccd",
-         "elType": "widget",
-         "settings": {
-          "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
-          "header_size": "span",
-          "title_color": "#073C64",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 12,
-           "sizes": []
-          },
-          "typography_text_transform": "uppercase",
-          "typography_letter_spacing": {
-           "unit": "px",
-           "size": 0.8,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f07bbc",
-         "elType": "widget",
-         "settings": {
-          "title": "Lab Teknologi Energi Nuklir (TEN)",
-          "title_color": "#073C64",
-          "_title": "Nama laboratorium",
-          "typography_typography": "custom",
-          "typography_font_family": "Plus Jakarta Sans",
-          "typography_font_weight": "400",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 36,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 30,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 28,
-           "sizes": []
-          },
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.15,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "em",
-           "size": -0.02,
-           "sizes": []
-          },
-          "typography_word_spacing": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Teknologi Energi Nuklir (TEN)</h2>\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f09aab",
-         "elType": "widget",
-         "settings": {
-          "editor": "<p>Merupakan wadah untuk melakukan praktikum dan eksperimen seputar deteksi dan pengukuran radiasi serta analisis kandungan unsur dalam suatu material menggunakan Analisis Aktivasi Neutron (AAN).</p>",
-          "text_color": "#161616",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "400",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.6,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Merupakan wadah untuk melakukan praktikum dan eksperimen seputar deteksi dan pengukuran radiasi serta analisis kandungan unsur dalam suatu material menggunakan Analisis Aktivasi Neutron (AAN).</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f0b99a",
-         "elType": "widget",
-         "settings": {
-          "text": "← Semua laboratorium",
-          "link": {
-           "url": "/laboratorium-v2/",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "align": "left",
-          "background_color": "rgba(0,0,0,0)",
-          "button_text_color": "#073C64",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#073C64",
-          "border_radius": {
-           "unit": "px",
-           "top": "999",
-           "right": "999",
-           "bottom": "999",
-           "left": "999",
-           "isLinked": true
-          },
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "em",
-           "size": 0.02,
-           "sizes": []
-          }
-         },
-         "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/laboratorium-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">← Semua laboratorium</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-        }
-       ],
-       "isInner": false
-      }
-     ],
-     "isInner": false
-    },
-    {
-     "id": "d7f30557",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "24",
-       "row": "24",
-       "isLinked": true,
-       "unit": "px",
-       "size": 24
-      },
-      "background_background": "classic",
-      "background_color": "#F5F5F5",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Bagian Pengelola laboratorium"
-     },
-     "elements": [
-      {
-       "id": "d7f2e668",
+       "id": "d7f7f99e",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
-        "title": "Pengelola laboratorium",
+        "title": "Pengurus Laboratorium",
+        "header_size": "h2",
         "title_color": "#161616",
         "_title": "Judul bagian",
         "align": "center",
@@ -589,15 +2057,12 @@
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Pengelola laboratorium</h2>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f2c779",
+       "id": "d7f7daaf",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -620,11 +2085,11 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Kartu Pengelola laboratorium"
+        "_title": "Kartu Pengurus Laboratorium"
        },
        "elements": [
         {
-         "id": "d7f1eef0",
+         "id": "d7f70226",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -686,8 +2151,9 @@
          },
          "elements": [
           {
-           "id": "d7f11667",
+           "id": "d7f6299d",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Dr.-Ir.-Alexander-Agung-S.T.-M.Sc_.-IPU-819x1024.jpg",
@@ -735,12 +2201,10 @@
             "object-fit": "cover",
             "object-position": "center 12%"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Dr.-Ir.-Alexander-Agung-S.T.-M.Sc_.-IPU-819x1024.jpg\" title=\"\" alt=\"Dr. Ir. Alexander Agung\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f1d001",
+           "id": "d7f6e337",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -781,7 +2245,7 @@
            },
            "elements": [
             {
-             "id": "d7f19223",
+             "id": "d7f6a559",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -805,8 +2269,9 @@
              },
              "elements": [
               {
-               "id": "d7f13556",
+               "id": "d7f6488c",
                "elType": "widget",
+               "widgetType": "text-editor",
                "settings": {
                 "editor": "<p>Kepala Laboratorium</p>",
                 "text_color": "#003D79",
@@ -824,43 +2289,42 @@
                  "sizes": []
                 },
                 "_title": "Jabatan",
-                "align_mobile": "center",
-                "eael_vto_writing_gradient_color_repeater": []
+                "align_mobile": "center"
                },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kepala Laboratorium</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+               "elements": []
               },
               {
-               "id": "d7f15445",
+               "id": "d7f6677b",
                "elType": "widget",
+               "widgetType": "heading",
                "settings": {
                 "title": "Dr. Ir. Alexander Agung",
                 "header_size": "h3",
                 "title_color": "#073C64",
                 "_title": "Nama",
+                "_nm": 18,
                 "align_mobile": "center",
                 "typography_typography": "custom",
                 "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "700",
+                "typography_font_weight": "500",
                 "typography_font_size": {
                  "unit": "px",
-                 "size": 18,
+                 "size": 22,
                  "sizes": []
                 },
                 "typography_font_size_tablet": {
                  "unit": "px",
-                 "size": 18,
+                 "size": 22,
                  "sizes": []
                 },
                 "typography_font_size_mobile": {
                  "unit": "px",
-                 "size": 18,
+                 "size": 20,
                  "sizes": []
                 },
                 "typography_line_height": {
                  "unit": "em",
-                 "size": 1.2,
+                 "size": 1.3,
                  "sizes": []
                 },
                 "typography_letter_spacing": {
@@ -872,16 +2336,14 @@
                  "unit": "px",
                  "size": 0,
                  "sizes": []
-                },
-                "eael_vto_writing_gradient_color_repeater": []
+                }
                },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Dr. Ir. Alexander Agung</h3>\t\t\t\t</div>\n\t\t"
+               "elements": []
               },
               {
-               "id": "d7f17334",
+               "id": "d7f6866a",
                "elType": "widget",
+               "widgetType": "text-editor",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU.</p>",
                 "text_color": "#636363",
@@ -898,19 +2360,17 @@
                  "size": 1.5,
                  "sizes": []
                 },
-                "align_mobile": "center",
-                "eael_vto_writing_gradient_color_repeater": []
+                "align_mobile": "center"
                },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>S.T., M.Sc., IPU.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+               "elements": []
               }
              ],
              "isInner": false
             },
             {
-             "id": "d7f1b112",
+             "id": "d7f6c448",
              "elType": "widget",
+             "widgetType": "text-editor",
              "settings": {
               "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>",
               "text_color": "#636363",
@@ -927,12 +2387,9 @@
                "size": 1.5,
                "sizes": []
               },
-              "align_mobile": "center",
-              "eael_vto_writing_gradient_color_repeater": []
+              "align_mobile": "center"
              },
-             "elements": [],
-             "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "elements": []
             }
            ],
            "isInner": false
@@ -941,7 +2398,7 @@
          "isInner": false
         },
         {
-         "id": "d7f2a88a",
+         "id": "d7f7bbc0",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1003,8 +2460,9 @@
          },
          "elements": [
           {
-           "id": "d7f20ddf",
+           "id": "d7f72115",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
             "image": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/WhatsApp-Image-2026-10-08-at-15.36.52-394x510-1.jpg",
@@ -1052,12 +2510,10 @@
             "object-fit": "cover",
             "object-position": "center 12%"
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/WhatsApp-Image-2026-10-08-at-15.36.52-394x510-1.jpg\" title=\"\" alt=\"Ardina Mei Devinta Suryana, S.S.T.\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f2899b",
+           "id": "d7f79cd1",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1098,8 +2554,9 @@
            },
            "elements": [
             {
-             "id": "d7f22cce",
+             "id": "d7f74004",
              "elType": "widget",
+             "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Teknisi / Laboran</p>",
               "text_color": "#003D79",
@@ -1117,43 +2574,42 @@
                "sizes": []
               },
               "_title": "Jabatan",
-              "align_mobile": "center",
-              "eael_vto_writing_gradient_color_repeater": []
+              "align_mobile": "center"
              },
-             "elements": [],
-             "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Teknisi / Laboran</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "elements": []
             },
             {
-             "id": "d7f24bbd",
+             "id": "d7f75ef3",
              "elType": "widget",
+             "widgetType": "heading",
              "settings": {
               "title": "Ardina Mei Devinta Suryana",
               "header_size": "h3",
               "title_color": "#073C64",
               "_title": "Nama",
+              "_nm": 18,
               "align_mobile": "center",
               "typography_typography": "custom",
               "typography_font_family": "Plus Jakarta Sans",
-              "typography_font_weight": "700",
+              "typography_font_weight": "500",
               "typography_font_size": {
                "unit": "px",
-               "size": 18,
+               "size": 22,
                "sizes": []
               },
               "typography_font_size_tablet": {
                "unit": "px",
-               "size": 18,
+               "size": 22,
                "sizes": []
               },
               "typography_font_size_mobile": {
                "unit": "px",
-               "size": 18,
+               "size": 20,
                "sizes": []
               },
               "typography_line_height": {
                "unit": "em",
-               "size": 1.2,
+               "size": 1.3,
                "sizes": []
               },
               "typography_letter_spacing": {
@@ -1165,16 +2621,14 @@
                "unit": "px",
                "size": 0,
                "sizes": []
-              },
-              "eael_vto_writing_gradient_color_repeater": []
+              }
              },
-             "elements": [],
-             "widgetType": "heading",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Ardina Mei Devinta Suryana</h3>\t\t\t\t</div>\n\t\t"
+             "elements": []
             },
             {
-             "id": "d7f26aac",
+             "id": "d7f77de2",
              "elType": "widget",
+             "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.S.T.</p>",
               "text_color": "#636363",
@@ -1191,12 +2645,9 @@
                "size": 1.5,
                "sizes": []
               },
-              "align_mobile": "center",
-              "eael_vto_writing_gradient_color_repeater": []
+              "align_mobile": "center"
              },
-             "elements": [],
-             "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>S.S.T.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "elements": []
             }
            ],
            "isInner": false
@@ -1211,34 +2662,34 @@
      "isInner": false
     },
     {
-     "id": "d7f3a002",
+     "id": "d7fc344b",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "column",
       "flex_gap": {
-       "column": "24",
-       "row": "24",
+       "column": "22",
+       "row": "22",
        "isLinked": true,
        "unit": "px",
-       "size": 24
+       "size": 22
       },
       "background_background": "classic",
-      "background_color": "#FFFFFF",
+      "background_color": "#F5F5F5",
       "border_radius": {
        "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
        "isLinked": true
       },
       "padding": {
        "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
        "isLinked": true
       },
       "padding_mobile": {
@@ -1249,27 +2700,24 @@
        "left": "20",
        "isLinked": true
       },
-      "_title": "Bagian Kegiatan dan fasilitas"
+      "_title": "Bagian: Layanan Laboratorium"
      },
      "elements": [
       {
-       "id": "d7f38113",
+       "id": "d7fbf66d",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
-        "title": "Kegiatan dan fasilitas",
+        "title": "Layanan Laboratorium",
+        "header_size": "h2",
+        "align": "left",
         "title_color": "#161616",
-        "_title": "Judul bagian",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
         "typography_font_size": {
          "unit": "px",
          "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
          "sizes": []
         },
         "typography_font_size_mobile": {
@@ -1287,33 +2735,69 @@
          "size": -0.02,
          "sizes": []
         },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
         "typography_word_spacing": {
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kegiatan dan fasilitas</h2>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f36224",
+       "id": "d7fc155c",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Prosedur Operasional Standar (POS/SOP) peminjaman alat, praktikum, penggunaan ruang, kunjungan, dan surat bebas laboratorium.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7fbd77e",
        "elType": "container",
        "settings": {
         "content_width": "full",
         "flex_direction": "row",
+        "flex_direction_mobile": "column",
         "flex_wrap": "wrap",
-        "flex_gap": {
-         "column": "16",
-         "row": "16",
-         "isLinked": true,
-         "unit": "px",
-         "size": 16
-        },
         "flex_justify_content": "center",
         "flex_align_items": "stretch",
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
         "padding": {
          "unit": "px",
          "top": "0",
@@ -1322,64 +2806,1170 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Kartu Kegiatan dan fasilitas"
+        "_title": "Grid Layanan SOP Lab"
        },
        "elements": [
         {
-         "id": "d7f34335",
+         "id": "d7f8d227",
          "elType": "container",
          "settings": {
           "content_width": "full",
-          "padding": {
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
            "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": true
+           "size": 16
           },
           "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
            "unit": "%",
            "size": 100,
            "sizes": []
           },
-          "_title": "Placeholder"
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "_title": "Kartu SOP: POS Bebas Laboratorium"
          },
          "elements": [
           {
-           "id": "d7f32446",
-           "elType": "widget",
+           "id": "d7f89449",
+           "elType": "container",
            "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Daftar praktikum, penelitian, dan peralatan laboratorium akan ditambahkan oleh jurusan.</p>",
-            "text_color": "#7a5d00",
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "grow",
+            "_title": "Isi kartu SOP"
+           },
+           "elements": [
+            {
+             "id": "d7f8377c",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS · LAB TEN",
+              "header_size": "span",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_text_transform": "uppercase",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": 0.8,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f8566b",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS Bebas Laboratorium",
+              "header_size": "h3",
+              "align": "left",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f8755a",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Prosedur pengurusan surat keterangan bebas fasilitas dan peminjaman alat Laboratorium TEN.</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f8b338",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Surat-Bebas-Fasilitas-Laboratorium-DTNTF-Final.pdf",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
+            "typography_font_weight": "600",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
+             "size": 14,
              "sizes": []
             },
-            "typography_line_height": {
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
              "unit": "em",
-             "size": 1.6,
+             "size": 0.02,
              "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Daftar praktikum, penelitian, dan peralatan laboratorium akan ditambahkan oleh jurusan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f98bc1",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "_title": "Kartu SOP: POS Peminjaman Alat Laboratorium"
+         },
+         "elements": [
+          {
+           "id": "d7f94de3",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "grow",
+            "_title": "Isi kartu SOP"
+           },
+           "elements": [
+            {
+             "id": "d7f8f116",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS · LAB TEN",
+              "header_size": "span",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_text_transform": "uppercase",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": 0.8,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f91005",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS Peminjaman Alat Laboratorium",
+              "header_size": "h3",
+              "align": "left",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f92ef4",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Prosedur peminjaman dan pengembalian peralatan praktikum maupun penelitian di Laboratorium TEN.</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f96cd2",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/16_WQ56pxQIMJY9jr_49ZeodfnkWFbbCd/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fa455b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "_title": "Kartu SOP: POS Pendaftaran Praktikum DPR"
+         },
+         "elements": [
+          {
+           "id": "d7fa077d",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "grow",
+            "_title": "Isi kartu SOP"
+           },
+           "elements": [
+            {
+             "id": "d7f9aab0",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS · LAB TEN",
+              "header_size": "span",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_text_transform": "uppercase",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": 0.8,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f9c99f",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS Pendaftaran Praktikum DPR",
+              "header_size": "h3",
+              "align": "left",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f9e88e",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Prosedur pendaftaran dan pelaksanaan Praktikum Deteksi dan Pengukuran Radiasi (DPR).</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7fa266c",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1-luJ5bzyFnhcPg2YOR_vDrIc_fzZ43zI/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fafef5",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "_title": "Kartu SOP: POS Penggunaan Ruang dan Fasilitas"
+         },
+         "elements": [
+          {
+           "id": "d7fac117",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "grow",
+            "_title": "Isi kartu SOP"
+           },
+           "elements": [
+            {
+             "id": "d7fa644a",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS · LAB TEN",
+              "header_size": "span",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_text_transform": "uppercase",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": 0.8,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7fa8339",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS Penggunaan Ruang dan Fasilitas",
+              "header_size": "h3",
+              "align": "left",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7faa228",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Prosedur penggunaan ruang kerja, instrumen, dan fasilitas praktikum/penelitian laboratorium.</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7fae006",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/14T0mRar_IODk7UAex42x6avpn52_GBca/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fbb88f",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_justify_content": "space-between",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "_title": "Kartu SOP: POS Kunjungan Laboratorium"
+         },
+         "elements": [
+          {
+           "id": "d7fb7ab1",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "grow",
+            "_title": "Isi kartu SOP"
+           },
+           "elements": [
+            {
+             "id": "d7fb1de4",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS · LAB TEN",
+              "header_size": "span",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_text_transform": "uppercase",
+              "typography_letter_spacing": {
+               "unit": "px",
+               "size": 0.8,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7fb3cd3",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "POS Kunjungan Laboratorium",
+              "header_size": "h3",
+              "align": "left",
+              "title_color": "#073C64",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7fb5bc2",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Prosedur permohonan dan tata tertib kunjungan akademik, sekolah, maupun instansi mitra.</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 14,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7fb99a0",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1MsO7J9J-46eWA1nkcwQ2f7N4e6QrQwQ5/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
@@ -1391,34 +3981,34 @@
      "isInner": false
     },
     {
-     "id": "d7f43aad",
+     "id": "d7fedcd5",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "column",
       "flex_gap": {
-       "column": "24",
-       "row": "24",
+       "column": "22",
+       "row": "22",
        "isLinked": true,
        "unit": "px",
-       "size": 24
+       "size": 22
       },
       "background_background": "classic",
-      "background_color": "#F5F5F5",
+      "background_color": "#FFFFFF",
       "border_radius": {
        "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
        "isLinked": true
       },
       "padding": {
        "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
        "isLinked": true
       },
       "padding_mobile": {
@@ -1429,27 +4019,24 @@
        "left": "20",
        "isLinked": true
       },
-      "_title": "Bagian Kontak"
+      "_title": "Bagian: Galeri"
      },
      "elements": [
       {
-       "id": "d7f41bbe",
+       "id": "d7fe9ef7",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
-        "title": "Kontak",
+        "title": "Galeri",
+        "header_size": "h2",
+        "align": "left",
         "title_color": "#161616",
-        "_title": "Judul bagian",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
         "typography_font_size": {
          "unit": "px",
          "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
          "sizes": []
         },
         "typography_font_size_mobile": {
@@ -1467,33 +4054,68 @@
          "size": -0.02,
          "sizes": []
         },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
         "typography_word_spacing": {
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kontak</h2>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f3fccf",
+       "id": "d7febde6",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Dokumentasi fasilitas, praktikum, pelatihan, dan kegiatan pengabdian Laboratorium TEN.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7fe8008",
        "elType": "container",
        "settings": {
         "content_width": "full",
         "flex_direction": "row",
+        "flex_direction_mobile": "column",
         "flex_wrap": "wrap",
+        "flex_justify_content": "space-between",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "18",
+         "row": "18",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 18
         },
-        "flex_justify_content": "center",
-        "flex_align_items": "stretch",
         "padding": {
          "unit": "px",
          "top": "0",
@@ -1502,14 +4124,38 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Kartu Kontak"
+        "_title": "Grid Galeri Lab"
        },
        "elements": [
         {
-         "id": "d7f3dde0",
+         "id": "d7fc9118",
          "elType": "container",
          "settings": {
           "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
           "padding": {
            "unit": "px",
            "top": "0",
@@ -1518,48 +4164,637 @@
            "left": "0",
            "isLinked": true
           },
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "_title": "Email"
+          "_title": "Galeri: Ruang Laboratorium Teknologi E"
          },
          "elements": [
           {
-           "id": "d7f3bef1",
+           "id": "d7fc533a",
            "elType": "widget",
+           "widgetType": "image",
            "settings": {
-            "editor": "<p>Email: <a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\">sekdep-tntf.ft@ugm.ac.id</a></p>",
-            "text_color": "#161616",
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
+             "id": "",
+             "alt": "Ruang Laboratorium Teknologi Energi Nuklir"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-TEN.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Ruang Laboratorium Teknologi Energi",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fc7229",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Ruang Laboratorium Teknologi Energi Nuklir</p>",
+            "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
+             "size": 14,
              "sizes": []
             },
             "typography_line_height": {
              "unit": "em",
-             "size": 1.6,
+             "size": 1.5,
              "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "eael_vto_writing_gradient_color_repeater": []
+            }
            },
-           "elements": [],
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fcede5",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Galeri: Evaluasi Keselamatan Radiasi R"
+         },
+         "elements": [
+          {
+           "id": "d7fcb007",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-rontgen-klaten.jpg",
+             "id": "",
+             "alt": "Evaluasi Keselamatan Radiasi RSU Islam Klaten"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-rontgen-klaten.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Evaluasi Keselamatan Radiasi RSU Is",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fccef6",
+           "elType": "widget",
            "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Email: <a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\">sekdep-tntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "settings": {
+            "editor": "<p>Evaluasi Keselamatan Radiasi RSU Islam Klaten</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fd4ab2",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Galeri: Purwarupa Perisai Pesawat Sina"
+         },
+         "elements": [
+          {
+           "id": "d7fd0cd4",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
+             "id": "",
+             "alt": "Purwarupa Perisai Pesawat Sinar-X"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-sinar-x-lapas.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Purwarupa Perisai Pesawat Sinar-X",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fd2bc3",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Purwarupa Perisai Pesawat Sinar-X</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fda77f",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Galeri: Pelatihan Pengenalan Teknologi"
+         },
+         "elements": [
+          {
+           "id": "d7fd69a1",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-suco-pelatihan.jpg",
+             "id": "",
+             "alt": "Pelatihan Pengenalan Teknologi Nuklir"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-mitra-suco-pelatihan.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Pelatihan Pengenalan Teknologi Nukl",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fd8890",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pelatihan Pengenalan Teknologi Nuklir</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fe044c",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Galeri: Pemetaan Paparan Radiasi Fasil"
+         },
+         "elements": [
+          {
+           "id": "d7fdc66e",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/RSI-Klaten-1024x768-1.jpg",
+             "id": "",
+             "alt": "Pemetaan Paparan Radiasi Fasilitas Medis"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/RSI-Klaten-1024x768-1.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Pemetaan Paparan Radiasi Fasilitas ",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fde55d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pemetaan Paparan Radiasi Fasilitas Medis</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fe6119",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Galeri: Kegiatan Praktikum dan Penguji"
+         },
+         "elements": [
+          {
+           "id": "d7fe233b",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/5-1024x670-1.jpg",
+             "id": "",
+             "alt": "Kegiatan Praktikum dan Pengujian Laboratorium"
+            },
+            "image_size": "full",
+            "link_to": "custom",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/5-1024x670-1.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 200,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Foto: Kegiatan Praktikum dan Pengujian La",
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fe422a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Kegiatan Praktikum dan Pengujian Laboratorium</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
