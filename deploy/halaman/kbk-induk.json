@@ -937,6 +937,7 @@
            "custom_attributes": ""
           },
           "align": "center",
+          "background_background": "classic",
           "background_color": "#073C64",
           "button_text_color": "#FFFFFF",
           "border_radius": {
@@ -1551,6 +1552,7 @@
            "custom_attributes": ""
           },
           "align": "center",
+          "background_background": "classic",
           "background_color": "#C8E86D",
           "button_text_color": "#1A2C43",
           "border_radius": {
@@ -2175,6 +2177,7 @@
            "custom_attributes": ""
           },
           "align": "center",
+          "background_background": "classic",
           "background_color": "#073C64",
           "button_text_color": "#FFFFFF",
           "border_radius": {
@@ -2799,6 +2802,7 @@
            "custom_attributes": ""
           },
           "align": "center",
+          "background_background": "classic",
           "background_color": "#073C64",
           "button_text_color": "#FFFFFF",
           "border_radius": {
