@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7fb3cd3",
+   "id": "d7fc344b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1151,7 +1151,7 @@
      "isInner": false
     },
     {
-     "id": "d7fb1de4",
+     "id": "d7fc155c",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1168,7 +1168,7 @@
      },
      "elements": [
       {
-       "id": "d7fafef5",
+       "id": "d7fbf66d",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
@@ -1920,7 +1920,7 @@
          "isInner": false
         },
         {
-         "id": "d7fae006",
+         "id": "d7fbd77e",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1958,7 +1958,7 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program Sarjana Teknik Fisika UGM secara berkala menyusun dan mempublikasikan Laporan Kinerja Akademik sebagai bentuk transparansi, akuntabilitas, serta evaluasi mutu pendidikan berbasis Outcome-Based Education (OBE). Dokumen laporan kinerja memuat ringkasan capaian akademik, perkembangan kurikulum, sumber daya, serta kegiatan penelitian dan pengabdian program studi.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1987,7 +1987,7 @@
            "elements": []
           },
           {
-           "id": "d7fac117",
+           "id": "d7fbb88f",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -2007,10 +2007,7 @@
              "left": "0",
              "isLinked": true
             },
-            "_title": "Dokumen",
-            "hide_desktop": "hidden-desktop",
-            "hide_tablet": "hidden-tablet",
-            "hide_mobile": "hidden-mobile"
+            "_title": "Dokumen"
            },
            "elements": [
             {
@@ -2061,10 +2058,7 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025",
-              "hide_desktop": "hidden-desktop",
-              "hide_tablet": "hidden-tablet",
-              "hide_mobile": "hidden-mobile"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2025/2026"
              },
              "elements": [
               {
@@ -2147,7 +2141,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja 2024/2025",
+                  "title": "Laporan Kinerja 2025/2026",
                   "header_size": "span",
                   "title_color": "#FFFFFF",
                   "typography_typography": "custom",
@@ -2196,7 +2190,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja Akademik TA 2024/2025",
+                  "title": "Laporan Kinerja Akademik TA 2025/2026",
                   "header_size": "h4",
                   "title_color": "#073C64",
                   "typography_typography": "custom",
@@ -2240,7 +2234,7 @@
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
-                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2024/2025.</p>",
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2025/2026.</p>",
                   "text_color": "#5B6670",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
@@ -2265,8 +2259,8 @@
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
-                   "url": "",
-                   "is_external": "",
+                   "url": "https://v1.katur.online/wp-content/uploads/2026/12/Laporan-Kinerja-Prodi-STF-TA2025-2026-Final.pdf",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -2359,7 +2353,7 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024",
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2024/2025",
               "hide_desktop": "hidden-desktop",
               "hide_tablet": "hidden-tablet",
               "hide_mobile": "hidden-mobile"
@@ -2445,7 +2439,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja 2023/2024",
+                  "title": "Laporan Kinerja 2024/2025",
                   "header_size": "span",
                   "title_color": "#FFFFFF",
                   "typography_typography": "custom",
@@ -2494,7 +2488,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja Akademik TA 2023/2024",
+                  "title": "Laporan Kinerja Akademik TA 2024/2025",
                   "header_size": "h4",
                   "title_color": "#073C64",
                   "typography_typography": "custom",
@@ -2538,7 +2532,7 @@
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
-                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2023/2024.</p>",
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2024/2025.</p>",
                   "text_color": "#5B6670",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
@@ -2657,7 +2651,7 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023",
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2023/2024",
               "hide_desktop": "hidden-desktop",
               "hide_tablet": "hidden-tablet",
               "hide_mobile": "hidden-mobile"
@@ -2743,7 +2737,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja 2022/2023",
+                  "title": "Laporan Kinerja 2023/2024",
                   "header_size": "span",
                   "title_color": "#FFFFFF",
                   "typography_typography": "custom",
@@ -2792,7 +2786,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja Akademik TA 2022/2023",
+                  "title": "Laporan Kinerja Akademik TA 2023/2024",
                   "header_size": "h4",
                   "title_color": "#073C64",
                   "typography_typography": "custom",
@@ -2836,7 +2830,7 @@
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
-                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2022/2023.</p>",
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2023/2024.</p>",
                   "text_color": "#5B6670",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
@@ -2955,7 +2949,7 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022",
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2022/2023",
               "hide_desktop": "hidden-desktop",
               "hide_tablet": "hidden-tablet",
               "hide_mobile": "hidden-mobile"
@@ -3041,7 +3035,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja 2021/2022",
+                  "title": "Laporan Kinerja 2022/2023",
                   "header_size": "span",
                   "title_color": "#FFFFFF",
                   "typography_typography": "custom",
@@ -3090,7 +3084,7 @@
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Laporan Kinerja Akademik TA 2021/2022",
+                  "title": "Laporan Kinerja Akademik TA 2022/2023",
                   "header_size": "h4",
                   "title_color": "#073C64",
                   "typography_typography": "custom",
@@ -3134,7 +3128,7 @@
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
-                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2021/2022.</p>",
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2022/2023.</p>",
                   "text_color": "#5B6670",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
@@ -3154,6 +3148,304 @@
                 },
                 {
                  "id": "d7fa266c",
+                 "elType": "widget",
+                 "widgetType": "button",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "",
+                   "is_external": "",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                }
+               ],
+               "isInner": false
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7fb99a0",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "flex_gap": {
+               "column": "18",
+               "row": "18",
+               "isLinked": true,
+               "unit": "px",
+               "size": 18
+              },
+              "flex_align_items": "center",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2021/2022",
+              "hide_desktop": "hidden-desktop",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile"
+             },
+             "elements": [
+              {
+               "id": "d7fafef5",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
+                 "unit": "px",
+                 "size": 240,
+                 "sizes": []
+                },
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "_flex_size": "none",
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7fac117",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.2,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7fae006",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "Laporan Kinerja 2021/2022",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.2,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                }
+               ],
+               "isInner": false
+              },
+              {
+               "id": "d7fb7ab1",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 8
+                },
+                "_flex_size": "grow",
+                "_title": "Isi kartu dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7fb3cd3",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2021/2022",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7fb5bc2",
+                 "elType": "widget",
+                 "widgetType": "text-editor",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2021/2022.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7fb1de4",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {

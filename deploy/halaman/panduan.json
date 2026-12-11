@@ -2894,18 +2894,20 @@
            },
            "elements": [
             {
-             "id": "d7f6a202",
+             "id": "d7f6a210",
              "elType": "container",
              "settings": {
               "content_width": "full",
-              "flex_direction": "column",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
               "flex_gap": {
-               "column": "8",
-               "row": "8",
+               "column": "16",
+               "row": "16",
                "isLinked": true,
                "unit": "px",
-               "size": 8
+               "size": 16
               },
+              "flex_align_items": "center",
               "width": {
                "unit": "%",
                "size": 100,
@@ -2925,72 +2927,265 @@
               "border_color": "#E3E3E3",
               "border_radius": {
                "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
                "top": "14",
                "right": "14",
                "bottom": "14",
                "left": "14",
                "isLinked": true
               },
-              "padding": {
-               "unit": "px",
-               "top": "24",
-               "right": "24",
-               "bottom": "24",
-               "left": "24",
-               "isLinked": true
-              },
-              "_title": "Info Laporan Kinerja Akademik S1 Teknik Fisika"
+              "_title": "Kartu dokumen: Laporan Kinerja Akademik TA 2025/2026"
              },
              "elements": [
               {
-               "id": "d7f6a203",
-               "elType": "widget",
-               "widgetType": "heading",
+               "id": "d7f6a211",
+               "elType": "container",
                "settings": {
-                "title": "Laporan Kinerja Akademik S1 Teknik Fisika",
-                "header_size": "h4",
-                "title_color": "#073C64",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "600",
-                "typography_font_size": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
                  "unit": "px",
-                 "size": 18,
+                 "size": 240,
                  "sizes": []
                 },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.3,
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
                  "sizes": []
                 },
-                "_title": "Judul info"
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
                },
-               "elements": []
+               "elements": [
+                {
+                 "id": "d7f6a212",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading"
+                },
+                {
+                 "id": "d7f6a213",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja 2025/2026",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.15,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading"
+                }
+               ],
+               "isInner": false
               },
               {
-               "id": "d7f6a204",
-               "elType": "widget",
-               "widgetType": "text-editor",
+               "id": "d7f6a214",
+               "elType": "container",
                "settings": {
-                "editor": "<p>Dokumen Laporan Kinerja Akademik Program Studi S1 Teknik Fisika sedang dalam proses pemutakhiran dan akan segera tersedia di sini.</p>",
-                "text_color": "#636363",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
                  "unit": "px",
-                 "size": 15,
-                 "sizes": []
+                 "size": 8
                 },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.5,
-                 "sizes": []
-                }
+                "flex_size": "grow",
+                "_title": "Isi kartu dokumen"
                },
-               "elements": []
+               "elements": [
+                {
+                 "id": "d7f6a215",
+                 "elType": "widget",
+                 "settings": {
+                  "title": "Laporan Kinerja Akademik TA 2025/2026",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "heading"
+                },
+                {
+                 "id": "d7f6a216",
+                 "elType": "widget",
+                 "settings": {
+                  "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2025/2026.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "text-editor"
+                },
+                {
+                 "id": "d7f6a217",
+                 "elType": "widget",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://v1.katur.online/wp-content/uploads/2026/12/Laporan-Kinerja-Prodi-STF-TA2025-2026-Final.pdf",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": [],
+                 "widgetType": "button"
+                }
+               ],
+               "isInner": false
               }
-             ]
+             ],
+             "isInner": false
             }
            ]
           },
