@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7f8188d",
+   "id": "d7fa644a",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -181,7 +181,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Program IUP (International Undergraduate Program) Teknik Nuklir diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada.</p>",
+          "editor": "<p>Program IUP (International Undergraduate Program) Teknik Nuklir diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada — dirancang sebagai jembatan menuju karier nuklir internasional untuk menjawab kebutuhan dunia akan energi bersih (“Your Bridge to an International Nuclear Career — Fulfilling the World's Need for Clean Energy”).</p>",
           "text_color": "rgba(255,255,255,.88)",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -463,7 +463,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "Unggul",
           "header_size": "div",
           "title_color": "#1A2C43",
           "typography_typography": "custom",
@@ -471,7 +471,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -481,7 +481,7 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
@@ -497,7 +497,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>LAM Teknik (2025–2030) dan Terakreditasi IABEE</p>",
           "text_color": "#1A2C43",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -608,7 +608,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "2026",
           "header_size": "div",
           "title_color": "#161616",
           "typography_typography": "custom",
@@ -642,7 +642,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>SKS dan pendekatan pembelajaran, data menyusul</p>",
+          "editor": "<p>4 blok kompetensi berbasis Outcome-Based Education</p>",
           "text_color": "#636363",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -743,7 +743,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "Inggris",
           "header_size": "div",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
@@ -751,7 +751,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -761,7 +761,7 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
@@ -777,7 +777,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>Kelas internasional untuk karier nuklir global</p>",
           "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -845,7 +845,7 @@
          "sizes": []
         },
         "_flex_size": "none",
-        "_title": "Kartu Lulusan"
+        "_title": "Kartu Rencana buka"
        },
        "elements": [
         {
@@ -853,7 +853,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Lulusan",
+          "title": "Rencana buka",
           "header_size": "span",
           "title_color": "#073C64",
           "typography_typography": "custom",
@@ -878,7 +878,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "2027",
           "header_size": "div",
           "title_color": "#161616",
           "typography_typography": "custom",
@@ -912,7 +912,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>Eksposur internasional pertama direncanakan 2029</p>",
           "text_color": "#636363",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -941,7 +941,7 @@
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
-      "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+      "editor": "<p>Seiring percepatan transisi energi global, lebih dari 38 negara telah menandatangani deklarasi untuk melipattigakan kapasitas energi nuklir pada tahun 2050. Kebutuhan akan pembangkit daya rendah karbon skala besar, daya beban dasar (baseload power) yang andal, dekarbonisasi multisektor, pendanaan proyek energi bersih, serta inovasi teknologi nuklir mendorong meningkatnya kebutuhan talenta teknik nuklir di pasar kerja internasional.</p><p>Program IUP Teknik Nuklir UGM dirancang khusus bagi calon mahasiswa yang bercita-cita melanjutkan studi maupun berkarier di sektor nuklir internasional. Program ini terbuka bagi lulusan SMA internasional di Indonesia, SMA swasta unggulan di Indonesia, serta lulusan SMA dari negara-negara ASEAN. Pembukaan program direncanakan mulai tahun 2027, dengan program eksposur internasional pertama direncanakan berlangsung pada tahun 2029.</p>",
       "text_color": "#636363",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -980,7 +980,7 @@
      "elements": []
     },
     {
-     "id": "d7f3bef1",
+     "id": "d7f3fccf",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1042,7 +1042,7 @@
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
-        "title": "Informasi sedang dalam proses pemutakhiran oleh program studi.",
+        "title": "“Nuklir untuk emisi neto nol, kesehatan, pangan, air, dan lingkungan.”",
         "header_size": "h3",
         "title_color": "#1A2C43",
         "typography_typography": "custom",
@@ -1080,12 +1080,89 @@
         }
        },
        "elements": []
+      },
+      {
+       "id": "d7f3bef1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "“Nuclear for net zero emission, health, food, water, and environment.”",
+        "header_size": "h3",
+        "title_color": "#1A2C43",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.01,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f3dde0",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p style='margin:0 0 12px'>Visi keilmuan ini menjadi landasan Program IUP Teknik Nuklir UGM dalam mencetak lulusan berdaya saing global yang mampu mengembangkan dan memanfaatkan teknologi nuklir secara aman, etis, dan berkelanjutan.</p>",
+        "text_color": "#1A2C43",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f7f99e",
+     "id": "d7fa455b",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1102,34 +1179,39 @@
      },
      "elements": [
       {
-       "id": "d7f7daaf",
+       "id": "d7fa266c",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
-          "item_title": "Akreditasi dan Gelar",
-          "_id": "d7f3dde",
+          "item_title": "Akreditasi, Gelar, dan Capaian Program",
+          "_id": "d7f41bb",
           "element_css_id": ""
          },
          {
           "item_title": "Kurikulum",
-          "_id": "d7f43aa",
+          "_id": "d7f4d55",
           "element_css_id": ""
          },
          {
-          "item_title": "Statistik Mahasiswa dan Alumni",
-          "_id": "d7f5ade",
+          "item_title": "Program Eksposur Internasional dan Jejaring Global",
+          "_id": "d7f6677",
           "element_css_id": ""
          },
          {
-          "item_title": "Student Final Project",
-          "_id": "d7f60aa",
+          "item_title": "Prospek Karier Internasional",
+          "_id": "d7f75ef",
+          "element_css_id": ""
+         },
+         {
+          "item_title": "Fasilitas dan Infrastruktur Pembelajaran",
+          "_id": "d7f8377",
           "element_css_id": ""
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7f6677",
+          "_id": "d7f8b33",
           "element_css_id": ""
          }
         ],
@@ -1243,7 +1325,7 @@
        },
        "elements": [
         {
-         "id": "d7f41bbe",
+         "id": "d7f4b669",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1273,15 +1355,15 @@
           },
           "background_background": "classic",
           "background_color": "#FFFFFF",
-          "_title": "Akreditasi dan Gelar"
+          "_title": "Akreditasi, Gelar, dan Capaian Program"
          },
          "elements": [
           {
-           "id": "d7f3fccf",
+           "id": "d7f43aad",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program Sarjana Teknik Nuklir UGM telah memperoleh akreditasi nasional dengan peringkat <strong>Unggul</strong> dari Lembaga Akreditasi Mandiri (LAM) Teknik berdasarkan SK No. 0009/SK/LAM Teknik/AS/IV/2025, berlaku <strong>21 April 2025–20 April 2030</strong>. Program studi juga memperoleh akreditasi internasional <strong>Accredited</strong> dari Indonesian Accreditation Board for Engineering Education (<strong>IABEE</strong>) (No. 000286.A.I) dalam disiplin Nuclear and Similarly-named Engineering Programs.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1308,50 +1390,13 @@
             }
            },
            "elements": []
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7f58ef2",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "16",
-           "row": "16",
-           "isLinked": true,
-           "unit": "px",
-           "size": 16
           },
-          "padding": {
-           "unit": "px",
-           "top": "24",
-           "right": "24",
-           "bottom": "24",
-           "left": "24",
-           "isLinked": true
-          },
-          "padding_mobile": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "_title": "Kurikulum"
-         },
-         "elements": [
           {
            "id": "d7f4599c",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Lulusan Program IUP Teknik Nuklir memperoleh gelar <strong>Sarjana Teknik (S.T.)</strong>.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1380,370 +1425,55 @@
            "elements": []
           },
           {
-           "id": "d7f57003",
-           "elType": "container",
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "16",
-             "row": "16",
-             "isLinked": true,
+            "title": "Capaian Program (Program Outcomes)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
              "unit": "px",
-             "size": 16
+             "size": 20,
+             "sizes": []
             },
-            "padding": {
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
              "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
+             "size": 20,
+             "sizes": []
             },
-            "_title": "Dokumen"
-           },
-           "elements": [
-            {
-             "id": "d7f55114",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "row",
-              "flex_direction_mobile": "column",
-              "flex_gap": {
-               "column": "18",
-               "row": "18",
-               "isLinked": true,
-               "unit": "px",
-               "size": 18
-              },
-              "flex_align_items": "center",
-              "width": {
-               "unit": "%",
-               "size": 100,
-               "sizes": []
-              },
-              "background_background": "classic",
-              "background_color": "#FFFFFF",
-              "border_border": "solid",
-              "border_width": {
-               "unit": "px",
-               "top": "1",
-               "right": "1",
-               "bottom": "1",
-               "left": "1",
-               "isLinked": true
-              },
-              "border_color": "#E3E3E3",
-              "border_radius": {
-               "unit": "px",
-               "top": "14",
-               "right": "14",
-               "bottom": "14",
-               "left": "14",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "16",
-               "right": "16",
-               "bottom": "16",
-               "left": "16",
-               "isLinked": true
-              },
-              "_title": "Kartu dokumen: Dokumen Kurikulum IUP Teknik Nuklir"
-             },
-             "elements": [
-              {
-               "id": "d7f4b669",
-               "elType": "container",
-               "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "justify_content": "space-between",
-                "width": {
-                 "unit": "px",
-                 "size": 240,
-                 "sizes": []
-                },
-                "width_mobile": {
-                 "unit": "%",
-                 "size": 100,
-                 "sizes": []
-                },
-                "_flex_size": "none",
-                "flex_gap": {
-                 "column": "18",
-                 "row": "18",
-                 "isLinked": true,
-                 "unit": "px",
-                 "size": 18
-                },
-                "background_background": "classic",
-                "background_color": "#073C64",
-                "border_radius": {
-                 "unit": "px",
-                 "top": "8",
-                 "right": "8",
-                 "bottom": "8",
-                 "left": "8",
-                 "isLinked": true
-                },
-                "padding": {
-                 "unit": "px",
-                 "top": "16",
-                 "right": "16",
-                 "bottom": "16",
-                 "left": "16",
-                 "isLinked": true
-                },
-                "_title": "Sampul dokumen"
-               },
-               "elements": [
-                {
-                 "id": "d7f4788b",
-                 "elType": "widget",
-                 "widgetType": "heading",
-                 "settings": {
-                  "title": "DTNTF · UGM",
-                  "header_size": "span",
-                  "title_color": "#C8E86D",
-                  "typography_typography": "custom",
-                  "typography_font_family": "Barlow",
-                  "typography_font_weight": "700",
-                  "typography_font_size": {
-                   "unit": "px",
-                   "size": 11,
-                   "sizes": []
-                  },
-                  "typography_letter_spacing": {
-                   "unit": "px",
-                   "size": 0,
-                   "sizes": []
-                  },
-                  "typography_line_height": {
-                   "unit": "em",
-                   "size": 1.2,
-                   "sizes": []
-                  }
-                 },
-                 "elements": []
-                },
-                {
-                 "id": "d7f4977a",
-                 "elType": "widget",
-                 "widgetType": "heading",
-                 "settings": {
-                  "title": "Kurikulum IUP",
-                  "header_size": "span",
-                  "title_color": "#FFFFFF",
-                  "typography_typography": "custom",
-                  "typography_font_family": "Plus Jakarta Sans",
-                  "typography_font_weight": "800",
-                  "typography_font_size": {
-                   "unit": "px",
-                   "size": 22,
-                   "sizes": []
-                  },
-                  "typography_letter_spacing": {
-                   "unit": "px",
-                   "size": 0,
-                   "sizes": []
-                  },
-                  "typography_line_height": {
-                   "unit": "em",
-                   "size": 1.2,
-                   "sizes": []
-                  }
-                 },
-                 "elements": []
-                }
-               ],
-               "isInner": false
-              },
-              {
-               "id": "d7f53225",
-               "elType": "container",
-               "settings": {
-                "content_width": "full",
-                "flex_direction": "column",
-                "flex_gap": {
-                 "column": "8",
-                 "row": "8",
-                 "isLinked": true,
-                 "unit": "px",
-                 "size": 8
-                },
-                "_flex_size": "grow",
-                "_title": "Isi kartu dokumen"
-               },
-               "elements": [
-                {
-                 "id": "d7f4f447",
-                 "elType": "widget",
-                 "widgetType": "heading",
-                 "settings": {
-                  "title": "Dokumen Kurikulum IUP Teknik Nuklir",
-                  "header_size": "h4",
-                  "title_color": "#073C64",
-                  "typography_typography": "custom",
-                  "typography_font_family": "Plus Jakarta Sans",
-                  "typography_font_weight": "500",
-                  "typography_font_size": {
-                   "unit": "px",
-                   "size": 20,
-                   "sizes": []
-                  },
-                  "typography_letter_spacing": {
-                   "unit": "em",
-                   "size": -0.01,
-                   "sizes": []
-                  },
-                  "typography_line_height": {
-                   "unit": "em",
-                   "size": 1.3,
-                   "sizes": []
-                  },
-                  "typography_font_size_tablet": {
-                   "unit": "px",
-                   "size": 20,
-                   "sizes": []
-                  },
-                  "typography_font_size_mobile": {
-                   "unit": "px",
-                   "size": 18,
-                   "sizes": []
-                  },
-                  "typography_word_spacing": {
-                   "unit": "px",
-                   "size": 0,
-                   "sizes": []
-                  }
-                 },
-                 "elements": []
-                },
-                {
-                 "id": "d7f51336",
-                 "elType": "widget",
-                 "widgetType": "text-editor",
-                 "settings": {
-                  "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program IUP Teknik Nuklir.</p>",
-                  "text_color": "#5B6670",
-                  "typography_typography": "custom",
-                  "typography_font_family": "Barlow",
-                  "typography_font_weight": "400",
-                  "typography_font_size": {
-                   "unit": "px",
-                   "size": 14,
-                   "sizes": []
-                  },
-                  "typography_line_height": {
-                   "unit": "em",
-                   "size": 1.5,
-                   "sizes": []
-                  }
-                 },
-                 "elements": []
-                },
-                {
-                 "id": "d7f4d558",
-                 "elType": "widget",
-                 "widgetType": "button",
-                 "settings": {
-                  "text": "Unduh dokumen",
-                  "link": {
-                   "url": "https://drive.google.com/file/d/1uaAga5hvEiE8J7gEDB0fdcqn1uwAQb0Q/view?usp=sharing",
-                   "is_external": "on",
-                   "nofollow": "",
-                   "custom_attributes": ""
-                  },
-                  "align": "left",
-                  "background_color": "#073C64",
-                  "button_text_color": "#FFFFFF",
-                  "border_radius": {
-                   "unit": "px",
-                   "top": "999",
-                   "right": "999",
-                   "bottom": "999",
-                   "left": "999",
-                   "isLinked": true
-                  },
-                  "typography_typography": "custom",
-                  "typography_font_family": "Barlow",
-                  "typography_font_weight": "600",
-                  "typography_font_size": {
-                   "unit": "px",
-                   "size": 14,
-                   "sizes": []
-                  },
-                  "text_padding": {
-                   "unit": "px",
-                   "top": "10",
-                   "right": "18",
-                   "bottom": "10",
-                   "left": "18",
-                   "isLinked": false
-                  },
-                  "typography_letter_spacing": {
-                   "unit": "em",
-                   "size": 0.02,
-                   "sizes": []
-                  }
-                 },
-                 "elements": []
-                }
-               ],
-               "isInner": false
-              }
-             ],
-             "isInner": false
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
             }
-           ],
-           "isInner": false
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7f5ebbf",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "16",
-           "row": "16",
-           "isLinked": true,
-           "unit": "px",
-           "size": 16
+           },
+           "elements": []
           },
-          "padding": {
-           "unit": "px",
-           "top": "24",
-           "right": "24",
-           "bottom": "24",
-           "left": "24",
-           "isLinked": true
-          },
-          "padding_mobile": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "_title": "Statistik Mahasiswa dan Alumni"
-         },
-         "elements": [
           {
-           "id": "d7f5ccd0",
+           "id": "d7f4977a",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<ul><li><strong>Technical Competence &amp; Safety</strong> — Mampu bekerja dan berkontribusi memenuhi kebutuhan masyarakat berdasarkan kompetensi teknik nuklir dan fondasi keteknikan yang kuat, dengan menerapkan prinsip keamanan dan keselamatan untuk mencapai kesejahteraan berkelanjutan.</li><li><strong>Communication &amp; Professional Ethics</strong> — Mampu berkomunikasi secara efektif dalam lingkungan yang beragam dan multidisipliner, serta menerapkan nilai inti, etika, dan standar profesional.</li><li><strong>Continuous Development &amp; Leadership</strong> — Mampu mengembangkan kompetensi diri secara berkelanjutan dalam inovasi, kapasitas intelektual, kepemimpinan, serta integritas dan karakter untuk beradaptasi menghadapi berbagai tantangan.</li></ul>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1805,15 +1535,831 @@
           },
           "background_background": "classic",
           "background_color": "#FFFFFF",
-          "_title": "Student Final Project"
+          "_title": "Kurikulum"
          },
          "elements": [
           {
-           "id": "d7f6299d",
+           "id": "d7f4f447",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program IUP Teknik Nuklir mengacu pada <strong>Kurikulum 2026 Program Sarjana Teknik Nuklir</strong> yang disusun secara bertahap (Building Competence Block by Block) berbasis pendekatan Outcome-Based Education (OBE). Struktur kurikulum membangun kompetensi mahasiswa secara berjenjang mulai dari sains dasar, keteknikan dasar, ketekniknukliran dasar, hingga teknologi energi nuklir lanjut.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f51336",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Tahap</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kelompok Kompetensi</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Cakupan Mata Kuliah Utama</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">01</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sains Dasar, Matematika, dan Pendidikan Umum Universitas</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Matematika, Fisika, Kimia, Biologi, Statistika, Pancasila, Kewarganegaraan, Agama, KKN-PPM (Community Service &amp; Empowerment), dll.</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">02</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Keteknikan Dasar (General Engineering Foundation)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Termodinamika, Mekanika Fluida, Ilmu Material, Elektronika, Metode Numerik, Ekonomi Teknik, Pemrograman Komputer, dll.</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">03</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Ketekniknukliran Dasar (Foundational Nuclear Engineering)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Fisika Atom dan Inti, Deteksi dan Pengukuran Radiasi, Proteksi Radiasi, Nuclear 3S (Safety, Security, and Safeguards), Fisika Reaktor Nuklir, dll.</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">04</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Teknologi Energi Nuklir Lanjut (Advanced Nuclear Energy Technology)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Analisis Reaktor Nuklir, Rekayasa Pembangkitan Daya Nuklir, Siklus Bahan Bakar Nuklir, Termal-Hidraulika Nuklir, Analisis Keselamatan Nuklir, Perancangan Sistem Nuklir, dll.</td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6299d",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "16",
+             "row": "16",
+             "isLinked": true,
+             "unit": "px",
+             "size": 16
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Dokumen"
+           },
+           "elements": [
+            {
+             "id": "d7f60aae",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_direction_mobile": "column",
+              "flex_gap": {
+               "column": "18",
+               "row": "18",
+               "isLinked": true,
+               "unit": "px",
+               "size": 18
+              },
+              "flex_align_items": "center",
+              "width": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              },
+              "padding": {
+               "unit": "px",
+               "top": "16",
+               "right": "16",
+               "bottom": "16",
+               "left": "16",
+               "isLinked": true
+              },
+              "_title": "Kartu dokumen: Dokumen Kurikulum IUP Teknik Nuklir"
+             },
+             "elements": [
+              {
+               "id": "d7f57003",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "justify_content": "space-between",
+                "width": {
+                 "unit": "px",
+                 "size": 240,
+                 "sizes": []
+                },
+                "width_mobile": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "_flex_size": "none",
+                "flex_gap": {
+                 "column": "18",
+                 "row": "18",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 18
+                },
+                "background_background": "classic",
+                "background_color": "#073C64",
+                "border_radius": {
+                 "unit": "px",
+                 "top": "8",
+                 "right": "8",
+                 "bottom": "8",
+                 "left": "8",
+                 "isLinked": true
+                },
+                "padding": {
+                 "unit": "px",
+                 "top": "16",
+                 "right": "16",
+                 "bottom": "16",
+                 "left": "16",
+                 "isLinked": true
+                },
+                "_title": "Sampul dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f53225",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "DTNTF · UGM",
+                  "header_size": "span",
+                  "title_color": "#C8E86D",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "700",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 11,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.2,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7f55114",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "Kurikulum IUP",
+                  "header_size": "span",
+                  "title_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "800",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 22,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.2,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                }
+               ],
+               "isInner": false
+              },
+              {
+               "id": "d7f5ebbf",
+               "elType": "container",
+               "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                 "column": "8",
+                 "row": "8",
+                 "isLinked": true,
+                 "unit": "px",
+                 "size": 8
+                },
+                "_flex_size": "grow",
+                "_title": "Isi kartu dokumen"
+               },
+               "elements": [
+                {
+                 "id": "d7f5ade1",
+                 "elType": "widget",
+                 "widgetType": "heading",
+                 "settings": {
+                  "title": "Dokumen Kurikulum IUP Teknik Nuklir",
+                  "header_size": "h4",
+                  "title_color": "#073C64",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Plus Jakarta Sans",
+                  "typography_font_weight": "500",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": -0.01,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.3,
+                   "sizes": []
+                  },
+                  "typography_font_size_tablet": {
+                   "unit": "px",
+                   "size": 20,
+                   "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                   "unit": "px",
+                   "size": 18,
+                   "sizes": []
+                  },
+                  "typography_word_spacing": {
+                   "unit": "px",
+                   "size": 0,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7f5ccd0",
+                 "elType": "widget",
+                 "widgetType": "text-editor",
+                 "settings": {
+                  "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program IUP Teknik Nuklir.</p>",
+                  "text_color": "#5B6670",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "400",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "typography_line_height": {
+                   "unit": "em",
+                   "size": 1.5,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                },
+                {
+                 "id": "d7f58ef2",
+                 "elType": "widget",
+                 "widgetType": "button",
+                 "settings": {
+                  "text": "Unduh dokumen",
+                  "link": {
+                   "url": "https://drive.google.com/file/d/1uaAga5hvEiE8J7gEDB0fdcqn1uwAQb0Q/view?usp=sharing",
+                   "is_external": "on",
+                   "nofollow": "",
+                   "custom_attributes": ""
+                  },
+                  "align": "left",
+                  "background_color": "#073C64",
+                  "button_text_color": "#FFFFFF",
+                  "border_radius": {
+                   "unit": "px",
+                   "top": "999",
+                   "right": "999",
+                   "bottom": "999",
+                   "left": "999",
+                   "isLinked": true
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Barlow",
+                  "typography_font_weight": "600",
+                  "typography_font_size": {
+                   "unit": "px",
+                   "size": 14,
+                   "sizes": []
+                  },
+                  "text_padding": {
+                   "unit": "px",
+                   "top": "10",
+                   "right": "18",
+                   "bottom": "10",
+                   "left": "18",
+                   "isLinked": false
+                  },
+                  "typography_letter_spacing": {
+                   "unit": "em",
+                   "size": 0.02,
+                   "sizes": []
+                  }
+                 },
+                 "elements": []
+                }
+               ],
+               "isInner": false
+              }
+             ],
+             "isInner": false
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f74004",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Program Eksposur Internasional dan Jejaring Global"
+         },
+         "elements": [
+          {
+           "id": "d7f6866a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Program IUP Teknik Nuklir direncanakan dibuka mulai tahun <strong>2027</strong>, dengan program eksposur internasional pertama direncanakan mulai tahun <strong>2029</strong>. Berbagai skema mobilitas mahasiswa dan jalur studi lanjut sedang disiapkan bersama universitas mitra di Eropa, Amerika Serikat, Australia, dan Asia.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6a559",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Skema Program Eksposur Internasional (Direncanakan)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6c448",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li><strong>Student Semester(s) Exchange</strong> — pertukaran mahasiswa selama satu atau lebih semester di universitas mitra luar negeri.</li><li><strong>Summer / Winter Short Course</strong> — program kursus singkat internasional musim panas atau musim dingin (seperti HTGR Summer School dan WNU-THU Week).</li><li><strong>Student Research Internship</strong> — magang penelitian mahasiswa di universitas atau lembaga riset mitra internasional.</li><li><strong>Graduate Study Pathway</strong> — jalur studi lanjut magister, termasuk skema Double Degree, Dual Degree, dan Fast Track.</li></ul>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6e337",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Jejaring Kolaborasi Universitas Internasional",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f70226",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Kolaborasi dengan universitas mitra berikut sedang berjalan pada berbagai tahap (MoU, penyusunan MoA, dan penjajakan bersama):</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f72115",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Universitas Mitra</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Negara</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Status Kolaborasi</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Rencana Program &amp; Bidang Terkait</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>IMT Atlantique</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Prancis</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penguatan kolaborasi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Double-Degree (5+1), Fast Track (3+1+1), Fast Track Double Degree (4+1) untuk MSc. in Nuclear Engineering (Advanced Nuclear Waste Management, Nuclear Energy Production &amp; Industrial Application, Nuclear Technologies for Medical Application)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Prince of Songkla University (PSU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Thailand</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penguatan kolaborasi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pertukaran mahasiswa, dosen, dan peneliti; riset kolaboratif; kuliah tamu &amp; simposium bersama (B.Sc. in Radiological Technology)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Tomsk Polytechnic University (TPU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rusia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU (Agustus 2026); rencana MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, Graduate Study Pathway (Dual Degree), Undergraduate Double Degree (Nuclear Physics &amp; Technology, Nuclear Power Installation Operation, Nuclear Medicine)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Australian National University (ANU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Australia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–ANU; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, Graduate Study Pathway (Dual Degree), rencana Undergraduate Double Degree (Nuclear Systems Major, M.Sc. in Nuclear Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Universiti Sains Malaysia (USM)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Malaysia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–USM; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, pembimbing &amp; penguji tugas akhir internasional (Medical Physics, Radiation Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Universiti Kebangsaan Malaysia (UKM)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Malaysia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–UKM; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa (Nuclear Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>UC Berkeley</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Amerika Serikat</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (difasilitasi KJRI San Francisco)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Graduate Study Pathway, Integrated Double Degree / Fast Track (Nuclear Engineering)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Tsinghua University</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Tiongkok</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (pertemuan awal September 2026)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Graduate Study Pathway, HTGR Summer School (2 minggu), WNU-THU Week (1 minggu)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>MEPhI (National Research Nuclear University)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rusia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (kunjungan Agustus &amp; Oktober 2026)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Dual Degree, Undergraduate Double Degree (Instrumentation, Nuclear Power Engineering &amp; Thermal Physics, Material Science &amp; Engineering)</td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f8188d",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Prospek Karier Internasional"
+         },
+         "elements": [
+          {
+           "id": "d7f77de2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Lulusan Program IUP Teknik Nuklir dipersiapkan untuk berkarier di ekosistem energi nuklir, riset, dan teknologi radiasi internasional, baik di organisasi antarpemerintah maupun industri teknologi nuklir global.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f79cd1",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Organisasi Nirlaba dan Antarpemerintah",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7bbc0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>International Atomic Energy Agency (<strong>IAEA</strong>)</li><li>Nuclear Energy Agency (<strong>NEA</strong>)</li><li><strong>ASEAN Centre for Energy (ACE)</strong></li><li>Paul Scherrer Institut (<strong>PSI</strong>) dan lembaga riset internasional lainnya</li></ul>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7daaf",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Perusahaan dan Startup Nuklir Internasional",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7f99e",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li><strong>Perusahaan energi dan rekayasa nuklir global</strong> — Westinghouse, GE Vernova Hitachi, EDF, NUVIA</li><li><strong>Inovator dan startup teknologi nuklir maju</strong> — TerraPower, X-energy, NuScale, Kairos Power, Copenhagen Atomics, Saltfoss, dan lainnya</li></ul>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1845,7 +2391,110 @@
          "isInner": false
         },
         {
-         "id": "d7f7bbc0",
+         "id": "d7f89449",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Fasilitas dan Infrastruktur Pembelajaran"
+         },
+         "elements": [
+          {
+           "id": "d7f8566b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Penyelenggaraan perkuliahan dan praktikum Program IUP Teknik Nuklir didukung oleh infrastruktur pembelajaran terpadu di DTNTF, Fakultas Teknik, FMIPA UGM, serta fasilitas reaktor penelitian nasional:</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8755a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li><strong>Ruang Kelas</strong> — Smart Green Learning Center (SGLC) Fakultas Teknik UGM dan 5 ruang kelas di DTNTF.</li><li><strong>Laboratorium DTNTF</strong> — Laboratorium Teknologi Energi Nuklir (Nuclear Engineering Technology Lab), Laboratorium Teknologi Proses dan Kimia Nuklir (Nuclear Chemical and Process Technology Lab), dan Laboratorium Komputasi (Computation Lab).</li><li><strong>Laboratorium FMIPA UGM</strong> — Laboratorium Kimia Dasar (General Chemistry Lab) dan Laboratorium Fisika Dasar (General Physics Lab).</li><li><strong>Fasilitas Eksternal</strong> — Laboratorium Reaktor Nuklir di BRIN.</li></ul>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7fa077d",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1879,11 +2528,11 @@
          },
          "elements": [
           {
-           "id": "d7f6866a",
+           "id": "d7f8d227",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program IUP Teknik Nuklir UGM direncanakan mulai menerima mahasiswa pada tahun <strong>2027</strong>. Data statistik mahasiswa dan alumni, karya tugas akhir (Student Final Project), serta dokumen Laporan Kinerja Akademik akan dipublikasikan secara berkala setelah program berjalan.</p>",
             "text_color": "#636363",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1912,7 +2561,7 @@
            "elements": []
           },
           {
-           "id": "d7f79cd1",
+           "id": "d7f9e88e",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1939,7 +2588,7 @@
            },
            "elements": [
             {
-             "id": "d7f77de2",
+             "id": "d7f9c99f",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -1993,7 +2642,7 @@
              },
              "elements": [
               {
-               "id": "d7f6e337",
+               "id": "d7f92ef4",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2039,7 +2688,7 @@
                },
                "elements": [
                 {
-                 "id": "d7f6a559",
+                 "id": "d7f8f116",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2068,7 +2717,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f6c448",
+                 "id": "d7f91005",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2100,7 +2749,7 @@
                "isInner": false
               },
               {
-               "id": "d7f75ef3",
+               "id": "d7f9aab0",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2117,7 +2766,7 @@
                },
                "elements": [
                 {
-                 "id": "d7f72115",
+                 "id": "d7f96cd2",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2161,7 +2810,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f74004",
+                 "id": "d7f98bc1",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2184,7 +2833,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f70226",
+                 "id": "d7f94de3",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
