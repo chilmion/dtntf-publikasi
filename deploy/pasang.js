@@ -11,11 +11,18 @@ window.DTNTF = (() => {
       if (!/^[0-9a-f]+$/.test(nonce)) { nonce = null; throw new Error('Belum login admin di ' + location.hostname); }
     }
     for (let i = 1; ; i++) {
-      const r = await fetch('/wp-json/wp/v2/' + path, {
+      let r;
+      try {
+        r = await fetch(path.startsWith('/') ? path : '/wp-json/wp/v2/' + path, {
+        signal: AbortSignal.timeout(90000),
         method: body ? 'POST' : 'GET',
         headers: { 'X-WP-Nonce': nonce, 'Content-Type': 'application/json' },
         body: body && JSON.stringify(body)
-      });
+        });
+      } catch (e) {
+        if (i === 4 || path === 'pages') throw e;
+        continue;
+      }
       if (r.ok) return r.json();
       if (r.status < 500 || i === 4) throw new Error(path + ' -> HTTP ' + r.status);
       await tidur(10000);
@@ -51,6 +58,76 @@ window.DTNTF = (() => {
     return o;
   }
 
+  const px = n => ({ unit: 'px', size: n, sizes: [] });
+  const em = n => ({ unit: 'em', size: n, sizes: [] });
+
+  // Nilai huruf satu gaya dari token.json, dengan awalan pengaturan Elementor.
+  function nilaiHuruf(t, awal) {
+    const o = {
+      typography: 'custom', font_family: t.font, font_weight: t.tebal,
+      font_size: px(t.ukuran[0]), font_size_tablet: px(t.ukuran[1]), font_size_mobile: px(t.ukuran[2]),
+      line_height: em(t.baris), word_spacing: px(0),
+      letter_spacing: t.spasi_px ? px(t.spasi_px) : em(t.spasi || 0),
+      text_transform: t.kapital ? 'uppercase' : 'none'
+    };
+    return Object.fromEntries(Object.entries(o).map(([k, v]) => [awal + k, v]));
+  }
+
+  function gaya(widget, font, ukuran, tebal, kapital) {
+    if (widget === 'button') return 'tombol';
+    if (font === 'Plus Jakarta Sans') {
+      if (tebal >= 800 && ukuran >= 24) return 'angka';
+      return ukuran >= 44 ? 'h1' : ukuran >= 26 ? 'h2' : ukuran >= 19 ? 'h3' : 'h4';
+    }
+    if (ukuran >= 16) return tebal >= 600 ? 'subjudul' : 'isi';
+    if (ukuran >= 13) return tebal >= 600 ? 'keciltebal' : 'kecil';
+    return kapital ? 'label' : 'keterangan';
+  }
+
+  // Samakan huruf dan warna ke design system. Di v1 ditautkan ke Global; di tf ditulis angkanya
+  // (kit tf dipakai bersama halaman UGM lain, jadi tidak diubah).
+  function rapikan(o, token, global, widget) {
+    if (Array.isArray(o)) { o.forEach(x => rapikan(x, token, global, widget)); return; }
+    if (!o || typeof o !== 'object') return;
+    widget = o.widgetType || widget;
+    Object.values(o).forEach(v => rapikan(v, token, global, widget));
+    const tautan = {};
+    for (const k of Object.keys(o)) {
+      if (k.endsWith('typography') && o[k] === 'custom') {
+        const awal = k.slice(0, -'typography'.length);
+        const ukuran = o[awal + 'font_size']?.size;
+        if (!ukuran || !/Jakarta|Barlow/.test(o[awal + 'font_family'])) continue;
+        const nama = gaya(widget, o[awal + 'font_family'], ukuran, Number(o[awal + 'font_weight'] || 400), o[awal + 'text_transform'] === 'uppercase');
+        const nilai = nilaiHuruf(token.huruf[nama], awal);
+        for (const x of Object.keys(o)) if (x !== k && x in nilai) delete o[x];
+        if (global) { delete o[k]; tautan[k] = 'globals/typography?id=dtntf' + nama; }
+        else Object.assign(o, nilai);
+      } else if (typeof o[k] === 'string' && /^#[0-9a-f]{6}$/i.test(o[k])) {
+        const hex = token.samakan[o[k].toUpperCase()] || o[k].toUpperCase();
+        o[k] = hex;
+        if (global && token.warna[hex]) { tautan[k] = 'globals/colors?id=' + token.warna[hex].id; o[k] = ''; }
+      }
+    }
+    if (Object.keys(tautan).length) o.__globals__ = Object.assign({}, o.__globals__, tautan);
+  }
+
+  // v1: daftarkan gaya huruf ke Site Settings > Global Fonts (warna sudah ada di kit).
+  async function sistem(sha) {
+    if (situs !== 'v1') throw new Error('Global hanya dipasang di v1');
+    dasarUrl = 'https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@' + sha + '/deploy/';
+    const token = await ambil('token.json');
+    const ada = (await api('/wp-json/elementor/v1/globals')).typography;
+    const hasil = [];
+    for (const [nama, t] of Object.entries(token.huruf)) {
+      const id = 'dtntf' + nama;
+      try {
+        if (!ada[id]) await api('/wp-json/elementor/v1/globals/typography/' + id, { id, title: 'DTNTF ' + t.nama, value: nilaiHuruf(t, 'typography_') });
+        hasil.push(nama + ':' + (ada[id] ? 'sudah ada' : 'dibuat'));
+      } catch (e) { hasil.push(nama + ':GAGAL ' + e.message); }
+    }
+    return hasil.join(', ');
+  }
+
   async function bersihkanCache() {
     try {
       const h = await (await fetch('/wp-admin/admin.php?page=elementor-tools')).text();
@@ -67,6 +144,7 @@ window.DTNTF = (() => {
     if (!situs) throw new Error('Buka dulu wp-admin tf atau v1');
     dasarUrl = 'https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@' + sha + '/deploy/';
     const peta = await ambil('peta.json');
+    const token = await ambil('token.json');
     const antrian = situs === 'tf' ? await ambil('antrian.json') : {};
     kunci = kunci || Object.keys(antrian);
     const ganti = Object.values(peta).map(p => ['/' + p.slug_tf + '/', '/' + p.slug_v1 + '/'])
@@ -91,16 +169,18 @@ window.DTNTF = (() => {
         }
         let isi = await ambil('halaman/' + k + '.json');
         if (situs === 'v1') isi = untukV1(isi, ganti);
+        rapikan(isi.elements, token, situs === 'v1');
         const data = JSON.stringify(isi.elements);
         if (coba) { hasil.push([k, 'siap']); continue; }
+        if (lama.meta._elementor_data === data) { hasil.push([k, 'sudah sama', id]); continue; }
         // Cadangan di browser; kalau gagal disimpan, halaman tidak disentuh.
-        // Dijalankan ulang dengan isi sama: cadangan asli jangan tertimpa.
-        if (lama.meta._elementor_data !== data) localStorage.setItem('__dtntf_cad_' + id, JSON.stringify(lama.meta));
+        localStorage.setItem('__dtntf_cad_' + id, JSON.stringify(lama.meta));
         const meta = { _elementor_data: data, _elementor_edit_mode: 'builder' };
         if (isi.custom_css) meta._elementor_page_settings = Object.assign({}, Array.isArray(lama.meta._elementor_page_settings) ? {} : lama.meta._elementor_page_settings, { custom_css: isi.custom_css });
         await api('pages/' + id, { meta, template: 'elementor_header_footer' });
         const baru = await api('pages/' + id + '?context=edit&_fields=meta');
         hasil.push([k, baru.meta._elementor_data === data ? 'ok' : 'BEDA setelah disimpan, cek halaman', id]);
+        console.log('DTNTF', hasil.length + '/' + kunci.length, k);
         await tidur(situs === 'tf' ? 4000 : 500);
       } catch (e) { hasil.push([k, 'GAGAL: ' + e.message]); }
     }
@@ -116,5 +196,5 @@ window.DTNTF = (() => {
     return bersihkanCache();
   }
 
-  return { pasang, pulihkan };
+  return { pasang, pulihkan, sistem };
 })();
