@@ -399,7 +399,695 @@
      "isInner": false
     },
     {
-     "id": "d7f34335",
+     "id": "d7f36224",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "background_background": "classic",
+      "background_color": "#F5F5F5",
+      "border_radius": {
+       "unit": "px",
+       "top": "10",
+       "right": "10",
+       "bottom": "10",
+       "left": "10",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "40",
+       "bottom": "40",
+       "left": "40",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Bagian Pengurus Laboratorium"
+     },
+     "elements": [
+      {
+       "id": "d7f34335",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Pengurus Laboratorium",
+        "header_size": "h2",
+        "title_color": "#161616",
+        "_title": "Judul bagian",
+        "align": "center",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f32446",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "stretch",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Kartu Pengurus Laboratorium"
+       },
+       "elements": [
+        {
+         "id": "d7f24bbd",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_align_items": "stretch",
+          "flex_align_items_mobile": "center",
+          "flex_gap": {
+           "column": "18",
+           "row": "18",
+           "isLinked": true,
+           "unit": "px",
+           "size": 18
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "flex_direction_mobile": "column",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "_title": "Kartu: Dr. Ir. Alexander Agung"
+         },
+         "elements": [
+          {
+           "id": "d7f17334",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Dr.-Ir.-Alexander-Agung-S.T.-M.Sc_.-IPU-819x1024.jpg",
+             "id": "",
+             "alt": "Dr. Ir. Alexander Agung"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 154,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "12",
+             "right": "12",
+             "bottom": "12",
+             "left": "12",
+             "isLinked": true
+            },
+            "_title": "Foto Dr. Ir. Alexander Agung",
+            "_element_width": "initial",
+            "_element_custom_width": {
+             "unit": "px",
+             "size": 123,
+             "sizes": []
+            },
+            "_flex_size": "none",
+            "_element_custom_width_mobile": {
+             "unit": "px",
+             "size": 150,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 188,
+             "sizes": []
+            },
+            "align_mobile": "center",
+            "object-fit": "cover",
+            "object-position": "center 12%"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f22cce",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "6",
+             "row": "6",
+             "isLinked": true,
+             "unit": "px",
+             "size": 6
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "shrink",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "flex_justify_content": "space-between",
+            "min_height": {
+             "unit": "px",
+             "size": 154,
+             "sizes": []
+            },
+            "min_height_mobile": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_title": "Teks kartu"
+           },
+           "elements": [
+            {
+             "id": "d7f1eef0",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "6",
+               "row": "6",
+               "isLinked": true,
+               "unit": "px",
+               "size": 6
+              },
+              "padding": {
+               "unit": "px",
+               "top": "0",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": true
+              },
+              "_title": "Jabatan dan nama"
+             },
+             "elements": [
+              {
+               "id": "d7f19223",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "settings": {
+                "editor": "<p>Kepala Laboratorium</p>",
+                "text_color": "#003D79",
+                "typography_typography": "custom",
+                "typography_font_family": "Barlow",
+                "typography_font_weight": "700",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 12.5,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.4,
+                 "sizes": []
+                },
+                "_title": "Jabatan",
+                "align_mobile": "center"
+               },
+               "elements": []
+              },
+              {
+               "id": "d7f1b112",
+               "elType": "widget",
+               "widgetType": "heading",
+               "settings": {
+                "title": "Dr. Ir. Alexander Agung",
+                "header_size": "h3",
+                "title_color": "#073C64",
+                "_title": "Nama",
+                "_nm": 18,
+                "align_mobile": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_weight": "500",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 22,
+                 "sizes": []
+                },
+                "typography_font_size_tablet": {
+                 "unit": "px",
+                 "size": 22,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 20,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.3,
+                 "sizes": []
+                },
+                "typography_letter_spacing": {
+                 "unit": "em",
+                 "size": -0.01,
+                 "sizes": []
+                },
+                "typography_word_spacing": {
+                 "unit": "px",
+                 "size": 0,
+                 "sizes": []
+                }
+               },
+               "elements": []
+              },
+              {
+               "id": "d7f1d001",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "settings": {
+                "editor": "<p>S.T., M.Sc., IPU.</p>",
+                "text_color": "#636363",
+                "typography_typography": "custom",
+                "typography_font_family": "Barlow",
+                "typography_font_weight": "400",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 13,
+                 "sizes": []
+                },
+                "typography_line_height": {
+                 "unit": "em",
+                 "size": 1.5,
+                 "sizes": []
+                },
+                "align_mobile": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f20ddf",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              },
+              "align_mobile": "center"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f30557",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_align_items": "stretch",
+          "flex_align_items_mobile": "center",
+          "flex_gap": {
+           "column": "18",
+           "row": "18",
+           "isLinked": true,
+           "unit": "px",
+           "size": 18
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "flex_direction_mobile": "column",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "_title": "Kartu: Ardina Mei Devinta Suryana"
+         },
+         "elements": [
+          {
+           "id": "d7f26aac",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/WhatsApp-Image-2026-10-08-at-15.36.52-394x510-1.jpg",
+             "id": "",
+             "alt": "Ardina Mei Devinta Suryana, S.S.T."
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 154,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "12",
+             "right": "12",
+             "bottom": "12",
+             "left": "12",
+             "isLinked": true
+            },
+            "_title": "Foto Ardina Mei Devinta Suryana",
+            "_element_width": "initial",
+            "_element_custom_width": {
+             "unit": "px",
+             "size": 123,
+             "sizes": []
+            },
+            "_flex_size": "none",
+            "_element_custom_width_mobile": {
+             "unit": "px",
+             "size": 150,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 188,
+             "sizes": []
+            },
+            "align_mobile": "center",
+            "object-fit": "cover",
+            "object-position": "center 12%"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f2e668",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "6",
+             "row": "6",
+             "isLinked": true,
+             "unit": "px",
+             "size": 6
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_flex_size": "shrink",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "flex_justify_content": "flex-start",
+            "min_height": {
+             "unit": "px",
+             "size": 154,
+             "sizes": []
+            },
+            "min_height_mobile": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            },
+            "_title": "Teks kartu"
+           },
+           "elements": [
+            {
+             "id": "d7f2899b",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>Teknisi / Laboran</p>",
+              "text_color": "#003D79",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "700",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 12.5,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.4,
+               "sizes": []
+              },
+              "_title": "Jabatan",
+              "align_mobile": "center"
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f2a88a",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "Ardina Mei Devinta Suryana",
+              "header_size": "h3",
+              "title_color": "#073C64",
+              "_title": "Nama",
+              "_nm": 18,
+              "align_mobile": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Plus Jakarta Sans",
+              "typography_font_weight": "500",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 20,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.3,
+               "sizes": []
+              },
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": -0.01,
+               "sizes": []
+              },
+              "typography_word_spacing": {
+               "unit": "px",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d7f2c779",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>S.S.T.</p>",
+              "text_color": "#636363",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "400",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 13,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.5,
+               "sizes": []
+              },
+              "align_mobile": "center"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f55114",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -441,7 +1129,7 @@
      },
      "elements": [
       {
-       "id": "d7f30557",
+       "id": "d7f51336",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -486,7 +1174,7 @@
        "elements": []
       },
       {
-       "id": "d7f32446",
+       "id": "d7f53225",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -519,7 +1207,7 @@
        "elements": []
       },
       {
-       "id": "d7f2e668",
+       "id": "d7f4f447",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -547,7 +1235,7 @@
        },
        "elements": [
         {
-         "id": "d7f1d001",
+         "id": "d7f3dde0",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -615,7 +1303,7 @@
          },
          "elements": [
           {
-           "id": "d7f17334",
+           "id": "d7f38113",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -640,7 +1328,7 @@
            "elements": []
           },
           {
-           "id": "d7f19223",
+           "id": "d7f3a002",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -685,7 +1373,7 @@
            "elements": []
           },
           {
-           "id": "d7f1b112",
+           "id": "d7f3bef1",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -711,7 +1399,7 @@
          "isInner": false
         },
         {
-         "id": "d7f24bbd",
+         "id": "d7f4599c",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -779,7 +1467,7 @@
          },
          "elements": [
           {
-           "id": "d7f1eef0",
+           "id": "d7f3fccf",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -804,7 +1492,7 @@
            "elements": []
           },
           {
-           "id": "d7f20ddf",
+           "id": "d7f41bbe",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -849,7 +1537,7 @@
            "elements": []
           },
           {
-           "id": "d7f22cce",
+           "id": "d7f43aad",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -875,7 +1563,7 @@
          "isInner": false
         },
         {
-         "id": "d7f2c779",
+         "id": "d7f4d558",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -933,7 +1621,7 @@
          },
          "elements": [
           {
-           "id": "d7f26aac",
+           "id": "d7f4788b",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -958,7 +1646,7 @@
            "elements": []
           },
           {
-           "id": "d7f2899b",
+           "id": "d7f4977a",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1003,7 +1691,7 @@
            "elements": []
           },
           {
-           "id": "d7f2a88a",
+           "id": "d7f4b669",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1035,7 +1723,7 @@
      "isInner": false
     },
     {
-     "id": "d7f6a559",
+     "id": "d7f8b338",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1077,7 +1765,7 @@
      },
      "elements": [
       {
-       "id": "d7f6677b",
+       "id": "d7f8755a",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1122,7 +1810,7 @@
        "elements": []
       },
       {
-       "id": "d7f6866a",
+       "id": "d7f89449",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1155,7 +1843,7 @@
        "elements": []
       },
       {
-       "id": "d7f6488c",
+       "id": "d7f8566b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1183,7 +1871,7 @@
        },
        "elements": [
         {
-         "id": "d7f3fccf",
+         "id": "d7f60aae",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1243,7 +1931,7 @@
          },
          "elements": [
           {
-           "id": "d7f38113",
+           "id": "d7f58ef2",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1282,7 +1970,7 @@
            },
            "elements": [
             {
-             "id": "d7f36224",
+             "id": "d7f57003",
              "elType": "widget",
              "widgetType": "spacer",
              "settings": {
@@ -1303,7 +1991,7 @@
            "isInner": false
           },
           {
-           "id": "d7f3a002",
+           "id": "d7f5ade1",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1328,7 +2016,7 @@
            "elements": []
           },
           {
-           "id": "d7f3bef1",
+           "id": "d7f5ccd0",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1373,7 +2061,7 @@
            "elements": []
           },
           {
-           "id": "d7f3dde0",
+           "id": "d7f5ebbf",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1399,7 +2087,7 @@
          "isInner": false
         },
         {
-         "id": "d7f4b669",
+         "id": "d7f6c448",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1459,7 +2147,7 @@
          },
          "elements": [
           {
-           "id": "d7f43aad",
+           "id": "d7f6488c",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1498,7 +2186,7 @@
            },
            "elements": [
             {
-             "id": "d7f41bbe",
+             "id": "d7f6299d",
              "elType": "widget",
              "widgetType": "spacer",
              "settings": {
@@ -1519,7 +2207,7 @@
            "isInner": false
           },
           {
-           "id": "d7f4599c",
+           "id": "d7f6677b",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1544,7 +2232,7 @@
            "elements": []
           },
           {
-           "id": "d7f4788b",
+           "id": "d7f6866a",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1589,7 +2277,7 @@
            "elements": []
           },
           {
-           "id": "d7f4977a",
+           "id": "d7f6a559",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1615,7 +2303,7 @@
          "isInner": false
         },
         {
-         "id": "d7f57003",
+         "id": "d7f77de2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1675,7 +2363,7 @@
          },
          "elements": [
           {
-           "id": "d7f4f447",
+           "id": "d7f70226",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1714,7 +2402,7 @@
            },
            "elements": [
             {
-             "id": "d7f4d558",
+             "id": "d7f6e337",
              "elType": "widget",
              "widgetType": "spacer",
              "settings": {
@@ -1735,7 +2423,7 @@
            "isInner": false
           },
           {
-           "id": "d7f51336",
+           "id": "d7f72115",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1760,7 +2448,7 @@
            "elements": []
           },
           {
-           "id": "d7f53225",
+           "id": "d7f74004",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1805,7 +2493,7 @@
            "elements": []
           },
           {
-           "id": "d7f55114",
+           "id": "d7f75ef3",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1831,7 +2519,7 @@
          "isInner": false
         },
         {
-         "id": "d7f6299d",
+         "id": "d7f8377c",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1891,7 +2579,7 @@
          },
          "elements": [
           {
-           "id": "d7f5ade1",
+           "id": "d7f7bbc0",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1930,7 +2618,7 @@
            },
            "elements": [
             {
-             "id": "d7f58ef2",
+             "id": "d7f79cd1",
              "elType": "widget",
              "widgetType": "spacer",
              "settings": {
@@ -1951,7 +2639,7 @@
            "isInner": false
           },
           {
-           "id": "d7f5ccd0",
+           "id": "d7f7daaf",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1976,7 +2664,7 @@
            "elements": []
           },
           {
-           "id": "d7f5ebbf",
+           "id": "d7f7f99e",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2021,7 +2709,7 @@
            "elements": []
           },
           {
-           "id": "d7f60aae",
+           "id": "d7f8188d",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2053,694 +2741,6 @@
      "isInner": false
     },
     {
-     "id": "d7f8b338",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "24",
-       "row": "24",
-       "isLinked": true,
-       "unit": "px",
-       "size": 24
-      },
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Bagian Pengurus Laboratorium"
-     },
-     "elements": [
-      {
-       "id": "d7f89449",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Pengurus Laboratorium",
-        "header_size": "h2",
-        "title_color": "#161616",
-        "_title": "Judul bagian",
-        "align": "center",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 28,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.15,
-         "sizes": []
-        },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.02,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        }
-       },
-       "elements": []
-      },
-      {
-       "id": "d7f8755a",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "row",
-        "flex_wrap": "wrap",
-        "flex_gap": {
-         "column": "16",
-         "row": "16",
-         "isLinked": true,
-         "unit": "px",
-         "size": 16
-        },
-        "flex_justify_content": "center",
-        "flex_align_items": "stretch",
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_title": "Kartu Pengurus Laboratorium"
-       },
-       "elements": [
-        {
-         "id": "d7f79cd1",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "row",
-          "flex_align_items": "stretch",
-          "flex_align_items_mobile": "center",
-          "flex_gap": {
-           "column": "18",
-           "row": "18",
-           "isLinked": true,
-           "unit": "px",
-           "size": 18
-          },
-          "width": {
-           "unit": "%",
-           "size": 31.5,
-           "sizes": []
-          },
-          "width_tablet": {
-           "unit": "%",
-           "size": 48.5,
-           "sizes": []
-          },
-          "width_mobile": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "flex_direction_mobile": "column",
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#E3E3E3",
-          "border_radius": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "padding": {
-           "unit": "px",
-           "top": "14",
-           "right": "14",
-           "bottom": "14",
-           "left": "14",
-           "isLinked": true
-          },
-          "_title": "Kartu: Dr. Ir. Alexander Agung"
-         },
-         "elements": [
-          {
-           "id": "d7f6c448",
-           "elType": "widget",
-           "widgetType": "image",
-           "settings": {
-            "image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Dr.-Ir.-Alexander-Agung-S.T.-M.Sc_.-IPU-819x1024.jpg",
-             "id": "",
-             "alt": "Dr. Ir. Alexander Agung"
-            },
-            "image_size": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "height": {
-             "unit": "px",
-             "size": 154,
-             "sizes": []
-            },
-            "image_border_radius": {
-             "unit": "px",
-             "top": "12",
-             "right": "12",
-             "bottom": "12",
-             "left": "12",
-             "isLinked": true
-            },
-            "_title": "Foto Dr. Ir. Alexander Agung",
-            "_element_width": "initial",
-            "_element_custom_width": {
-             "unit": "px",
-             "size": 123,
-             "sizes": []
-            },
-            "_flex_size": "none",
-            "_element_custom_width_mobile": {
-             "unit": "px",
-             "size": 150,
-             "sizes": []
-            },
-            "height_mobile": {
-             "unit": "px",
-             "size": 188,
-             "sizes": []
-            },
-            "align_mobile": "center",
-            "object-fit": "cover",
-            "object-position": "center 12%"
-           },
-           "elements": []
-          },
-          {
-           "id": "d7f77de2",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "6",
-             "row": "6",
-             "isLinked": true,
-             "unit": "px",
-             "size": 6
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_flex_size": "shrink",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "flex_justify_content": "space-between",
-            "min_height": {
-             "unit": "px",
-             "size": 154,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 0,
-             "sizes": []
-            },
-            "_title": "Teks kartu"
-           },
-           "elements": [
-            {
-             "id": "d7f74004",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "flex_gap": {
-               "column": "6",
-               "row": "6",
-               "isLinked": true,
-               "unit": "px",
-               "size": 6
-              },
-              "padding": {
-               "unit": "px",
-               "top": "0",
-               "right": "0",
-               "bottom": "0",
-               "left": "0",
-               "isLinked": true
-              },
-              "_title": "Jabatan dan nama"
-             },
-             "elements": [
-              {
-               "id": "d7f6e337",
-               "elType": "widget",
-               "widgetType": "text-editor",
-               "settings": {
-                "editor": "<p>Kepala Laboratorium</p>",
-                "text_color": "#003D79",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 12.5,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.4,
-                 "sizes": []
-                },
-                "_title": "Jabatan",
-                "align_mobile": "center"
-               },
-               "elements": []
-              },
-              {
-               "id": "d7f70226",
-               "elType": "widget",
-               "widgetType": "heading",
-               "settings": {
-                "title": "Dr. Ir. Alexander Agung",
-                "header_size": "h3",
-                "title_color": "#073C64",
-                "_title": "Nama",
-                "_nm": 18,
-                "align_mobile": "center",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "500",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.3,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
-               },
-               "elements": []
-              },
-              {
-               "id": "d7f72115",
-               "elType": "widget",
-               "widgetType": "text-editor",
-               "settings": {
-                "editor": "<p>S.T., M.Sc., IPU.</p>",
-                "text_color": "#636363",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 13,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.5,
-                 "sizes": []
-                },
-                "align_mobile": "center"
-               },
-               "elements": []
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f75ef3",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "settings": {
-              "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
-              "typography_typography": "custom",
-              "typography_font_family": "Barlow",
-              "typography_font_weight": "400",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 12,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.5,
-               "sizes": []
-              },
-              "align_mobile": "center"
-             },
-             "elements": []
-            }
-           ],
-           "isInner": false
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7f8566b",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "row",
-          "flex_align_items": "stretch",
-          "flex_align_items_mobile": "center",
-          "flex_gap": {
-           "column": "18",
-           "row": "18",
-           "isLinked": true,
-           "unit": "px",
-           "size": 18
-          },
-          "width": {
-           "unit": "%",
-           "size": 31.5,
-           "sizes": []
-          },
-          "width_tablet": {
-           "unit": "%",
-           "size": 48.5,
-           "sizes": []
-          },
-          "width_mobile": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "flex_direction_mobile": "column",
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#E3E3E3",
-          "border_radius": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "padding": {
-           "unit": "px",
-           "top": "14",
-           "right": "14",
-           "bottom": "14",
-           "left": "14",
-           "isLinked": true
-          },
-          "_title": "Kartu: Ardina Mei Devinta Suryana"
-         },
-         "elements": [
-          {
-           "id": "d7f7bbc0",
-           "elType": "widget",
-           "widgetType": "image",
-           "settings": {
-            "image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/WhatsApp-Image-2026-10-08-at-15.36.52-394x510-1.jpg",
-             "id": "",
-             "alt": "Ardina Mei Devinta Suryana, S.S.T."
-            },
-            "image_size": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "height": {
-             "unit": "px",
-             "size": 154,
-             "sizes": []
-            },
-            "image_border_radius": {
-             "unit": "px",
-             "top": "12",
-             "right": "12",
-             "bottom": "12",
-             "left": "12",
-             "isLinked": true
-            },
-            "_title": "Foto Ardina Mei Devinta Suryana",
-            "_element_width": "initial",
-            "_element_custom_width": {
-             "unit": "px",
-             "size": 123,
-             "sizes": []
-            },
-            "_flex_size": "none",
-            "_element_custom_width_mobile": {
-             "unit": "px",
-             "size": 150,
-             "sizes": []
-            },
-            "height_mobile": {
-             "unit": "px",
-             "size": 188,
-             "sizes": []
-            },
-            "align_mobile": "center",
-            "object-fit": "cover",
-            "object-position": "center 12%"
-           },
-           "elements": []
-          },
-          {
-           "id": "d7f8377c",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "6",
-             "row": "6",
-             "isLinked": true,
-             "unit": "px",
-             "size": 6
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_flex_size": "shrink",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "flex_justify_content": "flex-start",
-            "min_height": {
-             "unit": "px",
-             "size": 154,
-             "sizes": []
-            },
-            "min_height_mobile": {
-             "unit": "px",
-             "size": 0,
-             "sizes": []
-            },
-            "_title": "Teks kartu"
-           },
-           "elements": [
-            {
-             "id": "d7f7daaf",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "settings": {
-              "editor": "<p>Teknisi / Laboran</p>",
-              "text_color": "#003D79",
-              "typography_typography": "custom",
-              "typography_font_family": "Barlow",
-              "typography_font_weight": "700",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 12.5,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.4,
-               "sizes": []
-              },
-              "_title": "Jabatan",
-              "align_mobile": "center"
-             },
-             "elements": []
-            },
-            {
-             "id": "d7f7f99e",
-             "elType": "widget",
-             "widgetType": "heading",
-             "settings": {
-              "title": "Ardina Mei Devinta Suryana",
-              "header_size": "h3",
-              "title_color": "#073C64",
-              "_title": "Nama",
-              "_nm": 18,
-              "align_mobile": "center",
-              "typography_typography": "custom",
-              "typography_font_family": "Plus Jakarta Sans",
-              "typography_font_weight": "500",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 22,
-               "sizes": []
-              },
-              "typography_font_size_tablet": {
-               "unit": "px",
-               "size": 22,
-               "sizes": []
-              },
-              "typography_font_size_mobile": {
-               "unit": "px",
-               "size": 20,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.3,
-               "sizes": []
-              },
-              "typography_letter_spacing": {
-               "unit": "em",
-               "size": -0.01,
-               "sizes": []
-              },
-              "typography_word_spacing": {
-               "unit": "px",
-               "size": 0,
-               "sizes": []
-              }
-             },
-             "elements": []
-            },
-            {
-             "id": "d7f8188d",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "settings": {
-              "editor": "<p>S.S.T.</p>",
-              "text_color": "#636363",
-              "typography_typography": "custom",
-              "typography_font_family": "Barlow",
-              "typography_font_weight": "400",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 13,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.5,
-               "sizes": []
-              },
-              "align_mobile": "center"
-             },
-             "elements": []
-            }
-           ],
-           "isInner": false
-          }
-         ],
-         "isInner": false
-        }
-       ],
-       "isInner": false
-      }
-     ],
-     "isInner": false
-    },
-    {
      "id": "d7fccef6",
      "elType": "container",
      "settings": {
@@ -2754,7 +2754,7 @@
        "size": 22
       },
       "background_background": "classic",
-      "background_color": "#F5F5F5",
+      "background_color": "#FFFFFF",
       "border_radius": {
        "unit": "px",
        "top": "12",
@@ -4073,7 +4073,7 @@
        "size": 22
       },
       "background_background": "classic",
-      "background_color": "#FFFFFF",
+      "background_color": "#F5F5F5",
       "border_radius": {
        "unit": "px",
        "top": "12",
