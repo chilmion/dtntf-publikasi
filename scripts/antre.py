@@ -4,17 +4,40 @@
   python3 scripts/antre.py panduan layanan   # tambahkan halaman yang direvisi
   python3 scripts/antre.py                   # lihat antrean
   python3 scripts/antre.py --selesai         # kosongkan setelah deploy berhasil
+  python3 scripts/antre.py --kirim           # kirim paket (yang sudah di-commit) ke GitHub
 
 "dasar" = waktu terakhir halaman diubah di tf (data publik). Saat deploy, halaman yang
 sudah diubah orang lain sesudah itu akan dilewati, tidak ditimpa.
 """
-import json, sys, urllib.request
+import json, subprocess, sys, urllib.request
 from pathlib import Path
 
 D = Path(__file__).resolve().parent.parent / "deploy"
 
 
+def git(*a, masuk=None):
+    r = subprocess.run(["git", "-C", str(D.parent), *a], input=masuk, text=True, capture_output=True)
+    if r.returncode:
+        sys.exit(r.stderr)
+    return r.stdout.strip()
+
+
+def kirim():
+    """Branch paket-deploy hanya berisi deploy/: jsDelivr menolak repo di atas 50 MB."""
+    pohon = git("mktree", masuk=f"040000 tree {git('rev-parse', 'HEAD:deploy')}\tdeploy\n")
+    lama = git("ls-remote", "origin", "refs/heads/paket-deploy").split()
+    induk = []
+    if lama:
+        git("fetch", "-q", "origin", "paket-deploy")
+        induk = ["-p", lama[0]]
+    c = git("commit-tree", pohon, *induk, "-m", "Paket deploy")
+    git("push", "-q", "origin", f"{c}:refs/heads/paket-deploy")
+    print("SHA paket:", c[:10])
+
+
 def main(args):
+    if args == ["--kirim"]:
+        return kirim()
     peta = json.loads((D / "peta.json").read_text())
     f = D / "antrian.json"
     antrian = json.loads(f.read_text()) if f.exists() else {}
