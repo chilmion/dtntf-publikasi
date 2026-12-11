@@ -197,24 +197,17 @@ def seksi_wrap(judul, subjudul, isi, bg=PUTIH, nama=None):
 
 
 def seksi_sekilas(L):
-    """1. Sekilas: Hero card navy 2 kolom (deskripsi kiri + video kanan, gaya KBK)."""
-    kiri = be.container(
+    """1. Sekilas (atas-bawah): Judul Lab -> Video full landscape -> Sekilas deskripsi."""
+    kepala = be.container(
         [
             bp.kicker("Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika", LIME),
-            h(L["nama"], 48, PUTIH, "h1", "400", -2.2),
-            bp.kicker("Sekilas", LIME),
-            bp.teks("".join(f"<p>{esc(p)}</p>" for p in L["deskripsi"]), PUTIH, 16, None),
-            tombol("← Semua laboratorium", "/laboratorium-v2/", bg=LIME, fg=LIME, eksternal=False, outline=True),
+            h(L["nama"], 52, PUTIH, "h1", "400", -2.2),
         ],
         content_width="full",
         flex_direction="column",
-        flex_gap=be.gap(14),
-        justify_content="center",
-        width=be.ukuran(53, "%"),
-        width_tablet=be.ukuran(100, "%"),
-        width_mobile=be.ukuran(100, "%"),
+        flex_gap=be.gap(10),
         padding=bp.ruang(0),
-        _title="Deskripsi singkat",
+        _title="Judul Laboratorium",
     )
 
     vid = be.widget(
@@ -224,37 +217,42 @@ def seksi_sekilas(L):
         controls="yes",
         poster={"url": L["poster"], "id": ""},
         aspect_ratio="169",
-        _title="Video Laboratorium TEN",
+        _title="Video Full Landscape Lab TEN",
     )
-    kanan = be.container(
+    bungkus_vid = be.container(
         [vid],
         content_width="full",
-        flex_direction="column",
-        justify_content="center",
-        width=be.ukuran(44, "%"),
-        width_tablet=be.ukuran(100, "%"),
-        width_mobile=be.ukuran(100, "%"),
+        width=be.ukuran(100, "%"),
         padding=bp.ruang(0),
         border_radius=bp.sudut(12),
         overflow="hidden",
-        _title="Video kanan",
+        _title="Video Full Landscape",
+    )
+
+    sekilas = be.container(
+        [
+            bp.kicker("Sekilas", LIME),
+            bp.teks("".join(f"<p>{esc(p)}</p>" for p in L["deskripsi"]), PUTIH, 17, None),
+            tombol("← Semua laboratorium", "/laboratorium-v2/", bg=LIME, fg=LIME, eksternal=False, outline=True),
+        ],
+        content_width="full",
+        flex_direction="column",
+        flex_gap=be.gap(14),
+        padding=bp.ruang(0),
+        _title="Sekilas Deskripsi",
     )
 
     return be.container(
-        [kiri, kanan],
+        [kepala, bungkus_vid, sekilas],
         content_width="full",
-        flex_direction="row",
-        flex_direction_mobile="column",
-        flex_wrap="wrap",
-        flex_justify_content="space-between",
-        flex_align_items="center",
-        flex_gap=be.gap(28),
+        flex_direction="column",
+        flex_gap=be.gap(24),
         background_background="classic",
         background_color=NAVY,
         border_radius=bp.sudut(14),
         padding=bp.ruang(40),
         padding_mobile=bp.ruang(24),
-        _title="Sekilas (Hero + Video)",
+        _title="Sekilas (Judul + Video Full Landscape + Deskripsi)",
     )
 
 
@@ -327,20 +325,24 @@ def seksi_fasilitas(L):
     """3. Fasilitas dan Peralatan Utama: list alat/fasilitas dengan foto (grid 2x2)."""
     kartu = []
     for idx, f in enumerate(L["fasilitas"], 1):
-        img = be.widget(
-            "image",
-            image={"url": f["foto"], "id": "", "alt": f["judul"]},
-            image_size="full",
+        foto_box = be.container(
+            [],
+            content_width="full",
             width=be.ukuran(100, "%"),
-            height=be.ukuran(220, "px"),
-            height_mobile=be.ukuran(190, "px"),
-            image_border_radius=bp.sudut(10),
+            min_height=be.ukuran(220, "px"),
+            min_height_mobile=be.ukuran(190, "px"),
+            background_background="classic",
+            background_image={"url": f["foto"], "id": "", "alt": f["judul"]},
+            background_position="center center",
+            background_size="cover",
+            background_repeat="no-repeat",
+            border_radius=bp.sudut(10),
+            padding=bp.ruang(0),
             _title="Foto " + f["judul"],
-            **{"object-fit": "cover"},
         )
         card = be.container(
             [
-                img,
+                foto_box,
                 bp.kicker(f"FASILITAS {idx:02d}", NAVY),
                 h(f["judul"], 20, INK, "h3", "600", -0.3),
                 bp.teks(f"<p>{esc(f['ket'])}</p>", ABU_TEKS, 15, None),
@@ -470,24 +472,26 @@ def seksi_layanan(L):
 
 
 def seksi_galeri(L):
-    """6. Galeri: Grid gambar 3 kolom."""
+    """6. Galeri: Grid gambar 3 kolom dengan ukuran kotak foto seragam 100% (background-size: cover)."""
     kartu = []
     for url, cap in L["galeri"]:
-        img = be.widget(
-            "image",
-            image={"url": url, "id": "", "alt": cap},
-            image_size="full",
-            link_to="custom",
-            link={"url": url, "is_external": "on", "nofollow": "", "custom_attributes": ""},
+        foto_box = be.container(
+            [],
+            content_width="full",
             width=be.ukuran(100, "%"),
-            height=be.ukuran(220, "px"),
-            height_mobile=be.ukuran(200, "px"),
-            image_border_radius=bp.sudut(10),
+            min_height=be.ukuran(230, "px"),
+            min_height_mobile=be.ukuran(200, "px"),
+            background_background="classic",
+            background_image={"url": url, "id": "", "alt": cap},
+            background_position="center center",
+            background_size="cover",
+            background_repeat="no-repeat",
+            border_radius=bp.sudut(10),
+            padding=bp.ruang(0),
             _title="Foto: " + cap[:35],
-            **{"object-fit": "cover"},
         )
         item = be.container(
-            [img, bp.teks(f"<p>{esc(cap)}</p>", ABU_TEKS, 14, None)],
+            [foto_box, bp.teks(f"<p>{esc(cap)}</p>", ABU_TEKS, 14, None)],
             content_width="full",
             flex_direction="column",
             flex_gap=be.gap(8),
@@ -495,7 +499,13 @@ def seksi_galeri(L):
             width_tablet=be.ukuran(48.5, "%"),
             width_mobile=be.ukuran(100, "%"),
             _flex_size="none",
-            padding=bp.ruang(0),
+            background_background="classic",
+            background_color=PUTIH,
+            border_border="solid",
+            border_width={"unit": "px", "top": "1", "right": "1", "bottom": "1", "left": "1", "isLinked": True},
+            border_color=GARIS,
+            border_radius=bp.sudut(12),
+            padding=bp.ruang(12),
             _title="Galeri: " + cap[:30],
         )
         kartu.append(item)
@@ -507,6 +517,7 @@ def seksi_galeri(L):
         flex_direction_mobile="column",
         flex_wrap="wrap",
         flex_justify_content="space-between",
+        flex_align_items="stretch",
         flex_gap=be.gap(18),
         padding=bp.ruang(0),
         _title="Grid Galeri Lab",
