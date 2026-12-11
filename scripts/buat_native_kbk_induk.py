@@ -3,8 +3,8 @@
 Halaman induk KBK (/kbk/ di v1, /kbk-v2/ di tf), 100% widget native Elementor
 (tanpa HTML/style/svg/script), mengikuti DESIGN.md dan deploy/token.json:
 - Banner navy + remah roti
-- Judul bagian rata tengah
-- Grid 2 kolom (desktop) / 1 kolom (HP), judul kartu rata tengah
+- Grid 2 kolom (4 kartu KBK, judul rata tengah) dengan jumlah dosen & riset unggulan 2026-2031
+- Peta Jalan Penelitian Departemen (2026-2043) dari Buku Peta Jalan P2M DTNTF 2026-2031
 - Tautan memakai slug_tf supaya deploy/pasang.js otomatis menerjemahkan ke slug_v1 di v1.
 
 Jalankan: python3 scripts/buat_native_kbk_induk.py -> deploy/halaman/kbk-induk.json
@@ -19,9 +19,11 @@ import buat_profil_dosen as bp  # noqa: E402
 
 ROOT = be.ROOT
 KBK_JSON = ROOT / "data" / "kbk" / "kbk.json"
+PETA26_JSON = ROOT / "data" / "kbk" / "peta-jalan-2026.json"
 URLS_TF = ROOT / "data" / "kbk" / "urls-tf.json"
 PETA = ROOT / "deploy" / "peta.json"
 OUT = ROOT / "deploy" / "halaman" / "kbk-induk.json"
+CDN_PETA = "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/"
 
 NAVY = "#073C64"
 DARK = "#1A2C43"
@@ -157,15 +159,13 @@ def banner():
     )
 
 
-def kartu_kbk(k, urls, peta, idx):
+def kartu_kbk(k, p26_kbk, urls, peta, idx):
     kode = k["kode"]
     peta_key = "kbk-" + kode
     slug_tf = peta[peta_key]["slug_tf"] if peta_key in peta else k["halaman"]
     target_url = "/" + slug_tf + "/"
 
     gbr_url = urls.get(k.get("gambar", ""), "")
-    # Variasi warna kartu (semua warna hex dari token.json, kontras tinggi):
-    # 0 & 3: Putih bergaris | 1: Navy | 2: Latar Abu bergaris
     gelap = idx in (1,)
     bg = NAVY if gelap else (LATAR_ABU if idx == 2 else PUTIH)
     warna_judul = PUTIH if gelap else INK
@@ -221,9 +221,10 @@ def kartu_kbk(k, urls, peta, idx):
             )
         )
 
+    info26 = p26_kbk.get(kode) or {}
     stat = k.get("statistik") or {}
-    dosen_n = str(stat.get("dosen") or "–")
-    tema_n = str(stat.get("tema") or "–")
+    dosen_n = str(info26.get("jumlah_dosen") or stat.get("dosen") or "–")
+    ru_n = str(len(info26.get("riset_unggulan") or []) or stat.get("tema") or "–")
     stat_row = be.container(
         [
             be.container(
@@ -242,8 +243,8 @@ def kartu_kbk(k, urls, peta, idx):
             ),
             be.container(
                 [
-                    heading(tema_n, "div", "Plus Jakarta Sans", (40, 34, 28), "800", 1.1, warna_angka, align="center", spasi=-0.02),
-                    heading("Tema Riset", "span", "Barlow", (12, 12, 12), "400", 1.5, warna_teks, align="center"),
+                    heading(ru_n, "div", "Plus Jakarta Sans", (40, 34, 28), "800", 1.1, warna_angka, align="center", spasi=-0.02),
+                    heading("Riset Unggulan", "span", "Barlow", (12, 12, 12), "400", 1.5, warna_teks, align="center"),
                 ],
                 content_width="full",
                 flex_direction="column",
@@ -252,7 +253,7 @@ def kartu_kbk(k, urls, peta, idx):
                 padding=ruang(0),
                 width={"unit": "%", "size": 46, "sizes": []},
                 _flex_size="none",
-                _title="Statistik Tema",
+                _title="Statistik Riset Unggulan",
             ),
         ],
         content_width="full",
@@ -291,8 +292,108 @@ def kartu_kbk(k, urls, peta, idx):
     return be.container(anak, **settings)
 
 
+def seksi_peta_departemen(dept):
+    img_url = CDN_PETA + dept["gambar"]
+    kepala = be.container(
+        [
+            heading(
+                "Arah Pengembangan Penelitian 2026–2043",
+                "span",
+                "Barlow",
+                (12, 12, 12),
+                "600",
+                1.4,
+                NAVY,
+                align="center",
+                spasi=0.8,
+                kapital=True,
+            ),
+            heading(
+                "Peta Jalan Penelitian Departemen",
+                "h2",
+                "Plus Jakarta Sans",
+                (36, 30, 28),
+                "400",
+                1.2,
+                INK,
+                align="center",
+                spasi=-0.02,
+            ),
+            teks_editor(
+                f"<p>{bp.esc(dept['intro'][0])}</p>",
+                ABU_TEKS,
+                ukuran=(17, 16, 16),
+                baris=1.6,
+                align="center",
+            ),
+        ],
+        content_width="full",
+        flex_direction="column",
+        flex_align_items="center",
+        flex_gap=be.gap(12),
+        padding=ruang(0),
+        _title="Judul Peta Jalan Departemen",
+    )
+
+    kartu_peta = be.container(
+        [
+            be.widget(
+                "image",
+                image={"url": img_url, "id": "", "alt": dept.get("caption") or "Peta Jalan Penelitian DTNTF"},
+                image_size="full",
+                link_to="custom",
+                link={"url": img_url, "is_external": "on", "nofollow": "", "custom_attributes": ""},
+                width={"unit": "%", "size": 100, "sizes": []},
+                image_border_radius=sudut(10),
+                _title="Gambar Peta Jalan Penelitian DTNTF",
+            ),
+            teks_editor(
+                f"<p>{bp.esc(dept.get('caption') or 'Peta Jalan Penelitian DTNTF')} · <em>Klik gambar untuk memperbesar</em></p>",
+                ABU_TEKS,
+                ukuran=(14, 14, 14),
+                baris=1.55,
+                align="center",
+            ),
+        ],
+        content_width="full",
+        flex_direction="column",
+        flex_gap=be.gap(12),
+        background_background="classic",
+        background_color=PUTIH,
+        border_border="solid",
+        border_width=ruang(1),
+        border_color=GARIS,
+        border_radius=sudut(16),
+        padding=ruang(24),
+        padding_mobile=ruang(16),
+        _title="Kartu Peta Jalan Departemen",
+    )
+
+    catatan = teks_editor(
+        f"<p>{bp.esc(dept['intro'][1])}</p>",
+        ABU_TEKS,
+        ukuran=(16, 15, 15),
+        baris=1.6,
+        align="center",
+    )
+
+    return be.container(
+        [kepala, kartu_peta, catatan],
+        content_width="boxed",
+        boxed_width=px(1180),
+        flex_direction="column",
+        flex_gap=be.gap(28),
+        background_background="classic",
+        background_color=LATAR_ABU,
+        padding=ruang(60, 24, 60, 24),
+        padding_mobile=ruang(40, 16, 40, 16),
+        _title="Bagian Peta Jalan Penelitian Departemen",
+    )
+
+
 def main():
     kbk_data = json.loads(KBK_JSON.read_text())["kbk"]
+    p26 = json.loads(PETA26_JSON.read_text())
     urls = json.loads(URLS_TF.read_text())
     peta = json.loads(PETA.read_text())
 
@@ -330,7 +431,7 @@ def main():
         _title="Judul Bagian KBK",
     )
 
-    kartu = [kartu_kbk(k, urls, peta, i) for i, k in enumerate(kbk_data)]
+    kartu = [kartu_kbk(k, p26["kbk"], urls, peta, i) for i, k in enumerate(kbk_data)]
     grid = be.container(
         kartu,
         content_width="full",
@@ -355,8 +456,13 @@ def main():
         _title="Daftar KBK",
     )
 
-    OUT.write_text(json.dumps({"elements": [banner(), badan], "custom_css": ""}, ensure_ascii=False, indent=1))
-    print(f"Tersimpan {OUT} ({len(kartu)} kartu KBK, 100% native Elementor).")
+    peta_dept = seksi_peta_departemen(p26["departemen_penelitian"])
+
+    OUT.write_text(
+        json.dumps({"elements": [banner(), badan, peta_dept], "custom_css": ""}, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
+    print(f"Tersimpan {OUT} ({len(kartu)} kartu KBK + Peta Jalan Departemen, 100% native Elementor).")
 
 
 if __name__ == "__main__":
