@@ -197,29 +197,52 @@ def accordion_gaya(items, panels, title_text, tag="h3"):
     return acc
 
 
+TEMA_RINGKAS = [
+    (
+        1,
+        "Pemanfaatan Teknologi Nuklir dan Keselamatan Radiasi",
+        "Penguatan edukasi, pelatihan keselamatan dan keamanan nuklir, evaluasi paparan radiasi fasilitas kesehatan dan layanan publik (antara lain RSU Islam Klaten dan Lapas Cebongan), serta bimbingan teknis pemanfaatan teknologi nuklir secara aman.",
+    ),
+    (
+        2,
+        "Mitigasi dan Kesiapsiagaan Bencana",
+        "Peningkatan kesiapsiagaan masyarakat dan lembaga melalui penerapan sistem pemantauan serta peringatan dini gempa bumi dan banjir lahar hujan, komunikasi radio kebencanaan, serta pemetaan partisipatif batas aman tsunami.",
+    ),
+    (
+        3,
+        "Kemandirian Energi dan Teknologi Tepat Guna",
+        "Pemanfaatan energi terbarukan dan teknologi tepat guna berbasis potensi lokal — seperti irigasi surya, penerangan berbasis sensor, dan penyulingan minyak atsiri — untuk mendorong produktivitas pertanian, UMKM, dan kemandirian energi.",
+    ),
+    (
+        4,
+        "Lingkungan Binaan Sehat dan Berkelanjutan",
+        "Pendampingan audit dan konservasi energi, edukasi bangunan hijau, pengembangan Green Campus, serta penyusunan rekomendasi teknis menuju bangunan sehat, nyaman, hemat energi, dan rendah emisi karbon.",
+    ),
+    (
+        5,
+        "Peningkatan Literasi Sains dan Teknologi",
+        "Pengembangan materi dan media pembelajaran sains aplikatif, penyusunan modul praktikum, serta pelatihan teknologi seperti dasar Internet of Things (IoT) bagi siswa dan guru.",
+    ),
+]
+
+
 def seksi_peta_pkm(pkm):
-    intro = bp.teks(
-        "".join(f"<p>{esc(p)}</p>" for p in pkm["arah_2026_2031"][:2]),
-        ABU_TEKS,
-        16,
-        None,
-    )
     g1 = gambar_peta(pkm["gambar_departemen"], "Peta Jalan PkM DTNTF 2026–2043", pkm["caption_departemen"])
     g2 = gambar_peta(pkm["gambar_program"], "Peta Jalan Program Unggulan PkM DTNTF 2026–2031", pkm["caption_program"])
 
-    # 5 Tema Program Unggulan dalam dropdown ringkas
+    # 5 Tema Program Unggulan dalam dropdown ringkas (1 paragraf singkat per tema)
     t_items = []
     t_panels = []
-    for t in pkm["tema_unggulan"]:
+    for no, judul, ringkas in TEMA_RINGKAS:
         iid = be.eid()[:7]
-        t_items.append({"item_title": f"{t['no']:02d}  {t['judul']}", "_id": iid, "element_css_id": ""})
+        t_items.append({"item_title": f"{no:02d}  {judul}", "_id": iid, "element_css_id": ""})
         panel = be.container(
-            [bp.teks("".join(f"<p>{esc(p)}</p>" for p in t["deskripsi"]), ABU_TEKS, 15, None)],
+            [bp.teks(f"<p>{esc(ringkas)}</p>", ABU_TEKS, 15, None)],
             content_width="full",
             flex_direction="column",
             padding=bp.ruang(16),
             padding_mobile=bp.ruang(12),
-            _title=f"Tema PkM {t['no']}",
+            _title=f"Tema PkM {no}",
         )
         t_panels.append(panel)
 
@@ -239,8 +262,8 @@ def seksi_peta_pkm(pkm):
 
     return bm.blok(
         "Peta Jalan Pengabdian kepada Masyarakat 2026–2031",
-        "Arah pengembangan dan program unggulan pengabdian kepada masyarakat DTNTF berdasarkan Buku Peta Jalan P2M DTNTF 2026–2031.",
-        [intro, g1, g2, sub_tema, acc_tema],
+        "PkM DTNTF 2026–2031 difokuskan pada pengabdian berbasis kebutuhan masyarakat melalui kepakaran dosen dan hilirisasi riset dalam lima tema unggulan.",
+        [g1, g2, sub_tema, acc_tema],
         LATAR_ABU,
     )
 
