@@ -121,7 +121,7 @@
  },
  "mitra-pengabdian": {
   "tf": 17246,
-  "v1": 0,
+  "v1": 2451,
   "slug_tf": "mitra-pengabdian",
   "slug_v1": "mitra-pengabdian"
  },
@@ -178,5 +178,23 @@
   "v1": 1733,
   "slug_tf": "galeri",
   "slug_v1": "galeri"
+ },
+ "home": {
+  "tf": 16487,
+  "v1": 265,
+  "slug_tf": "new",
+  "slug_v1": ""
+ },
+ "publikasi": {
+  "tf": 16916,
+  "v1": 451,
+  "slug_tf": "publikasi-v2",
+  "slug_v1": "publikasi"
+ },
+ "kbk-induk": {
+  "tf": 16768,
+  "v1": 1920,
+  "slug_tf": "kbk-v2",
+  "slug_v1": "kbk"
  }
 }

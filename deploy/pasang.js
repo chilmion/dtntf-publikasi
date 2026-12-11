@@ -38,7 +38,7 @@ window.DTNTF = (() => {
   // Untuk v1: tautan antarhalaman memakai slug v1, dan id gambar milik tf dikosongkan
   // supaya Elementor v1 tidak mengambil lampiran lain yang kebetulan ber-id sama.
   function untukV1(o, ganti) {
-    if (Array.isArray(o)) return o.map(x => untukV1(x, ganti));
+    if (Array.isArray(o)) return o.filter(x => !(x && x.id === 'd7f3a002')).map(x => untukV1(x, ganti));
     if (o && typeof o === 'object') {
       const h = {};
       for (const k in o) h[k] = untukV1(o[k], ganti);
@@ -52,8 +52,10 @@ window.DTNTF = (() => {
     }
     if (typeof o !== 'string') return o;
     for (const [a, b] of ganti) {
-      if (o === a || o === 'https://tf.ugm.ac.id' + a) return b;
-      o = o.split('href="' + a + '"').join('href="' + b + '"');
+      if (o === 'https://tf.ugm.ac.id' + a) return b;
+      if (a !== b && o === a) return b;
+      if (a !== b) o = o.split('href="' + a + '"').join('href="' + b + '"');
+      o = o.split('href="https://tf.ugm.ac.id' + a + '"').join('href="' + b + '"');
     }
     return o;
   }
@@ -147,9 +149,9 @@ window.DTNTF = (() => {
     const token = await ambil('token.json');
     const antrian = situs === 'tf' ? await ambil('antrian.json') : {};
     kunci = kunci || Object.keys(antrian);
-    const ganti = Object.values(peta).map(p => ['/' + p.slug_tf + '/', '/' + p.slug_v1 + '/'])
-      .concat([['/new/', '/'], ['/ferdiansjah-v2/', '/ferdiansjah/'], ['/nopriadi-v2/', '/nopriadi/']])
-      .filter(([a, b]) => a !== b);
+    const ganti = Object.values(peta).map(p => ['/' + p.slug_tf + '/', p.slug_v1 ? '/' + p.slug_v1 + '/' : '/'])
+      .concat([['/new/', '/'], ['/kbk/', '/kbk/'], ['/publikasi-dan-riset/', '/publikasi-dan-riset/'],
+        ['/ferdiansjah-v2/', '/ferdiansjah/'], ['/nopriadi-v2/', '/nopriadi/']]);
     const hasil = [];
     for (const k of kunci) {
       try {
