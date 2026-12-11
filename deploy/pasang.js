@@ -180,7 +180,7 @@ window.DTNTF = (() => {
         let isi = await ambil('halaman/' + k + '.json');
         if (situs === 'v1') isi = untukV1(isi, ganti);
         rapikan(isi.elements, token, situs === 'v1');
-        const data = JSON.stringify(isi.elements);
+        const data = JSON.stringify(isi.elements).split('@paket-deploy').join('@' + sha);
         if (coba) { hasil.push([k, 'siap']); continue; }
         if (lama.meta._elementor_data === data) { hasil.push([k, 'sudah sama', id]); continue; }
         // Cadangan di browser; kalau gagal disimpan, halaman tidak disentuh.
