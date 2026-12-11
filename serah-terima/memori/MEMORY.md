@@ -1,0 +1,2 @@
+- [Revisi dosen 18 Nov](revisi-dosen-18nov.md) — alur v1 dulu lalu tf.ugm; A dan B selesai di v1
+- [Deploy tf native 19 Nov](deploy-tf-native-19nov.md) — status halaman tf, jebakan flex/rgba, antrian lanjutan
