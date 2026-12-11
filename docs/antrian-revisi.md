@@ -11,9 +11,10 @@ Aturan kerja: dikerjakan per grup menu, lalu dicek user. Halaman baru/rombakan d
 - [ ] Publikasi dan Riset `/publikasi-dan-riset/` (16898) dan Publikasi `/publikasi-v2/` (16916): belum disentuh sejak 17 Nov.
 
 ### Perlu login v1.katur.online
-- [ ] Foto 15 dosen seragam (Catatan 65)
-- [ ] Tautan PDF dan SOP (Catatan 66)
-- [ ] 5 halaman laboratorium, Home, header (Catatan 63)
+- [x] Foto 15 dosen seragam (Catatan 65, 68 — terpasang di v1 & `deploy/halaman/`)
+- [x] Tautan PDF dan SOP (Catatan 66, 68 — terpasang di v1)
+- [x] 5 halaman laboratorium dan Home (Catatan 63, 68 — terpasang di v1; header v1 belum diubah)
+- [x] Publikasi, KBK induk native, dan 38 profil dosen hibrida (Catatan 68 — terpasang di v1, siap diantrekan ke tf)
 
 ### Perlu jawaban user
 - [ ] Revisi Home 9 poin (`catatan-revisi-home.md`): dicatat 16 Nov, ada pertanyaan terbuka

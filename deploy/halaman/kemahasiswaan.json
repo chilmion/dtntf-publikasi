@@ -1,0 +1,1001 @@
+{
+ "elements": [
+  {
+   "id": "e69794e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "14",
+     "row": "14",
+     "isLinked": true,
+     "size": 14
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "24",
+     "bottom": "56",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "24",
+     "bottom": "45",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "20",
+     "bottom": "36",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "gradient",
+    "background_color": "#073C64",
+    "background_color_b": "#1A2C43",
+    "background_gradient_angle": {
+     "unit": "deg",
+     "size": 135,
+     "sizes": []
+    }
+   },
+   "elements": [
+    {
+     "id": "200afc4",
+     "elType": "widget",
+     "settings": {
+      "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Kemahasiswaan dan Alumni",
+      "text_color": "rgba(255,255,255,0.8)",
+      "align": "left",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "custom_css": "selector a{color:#fff;text-decoration:underline;text-underline-offset:3px}selector a:hover{color:#C8E86D}"
+     },
+     "elements": [],
+     "widgetType": "text-editor",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Kemahasiswaan dan Alumni\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+    },
+    {
+     "id": "e150b55",
+     "elType": "widget",
+     "settings": {
+      "title": "Kemahasiswaan dan Alumni",
+      "header_size": "h1",
+      "align": "left",
+      "title_color": "#FFFFFF",
+      "typography_typography": "custom",
+      "typography_font_family": "Plus Jakarta Sans",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 48,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 32,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.12,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": -1.2,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "widgetType": "heading",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kemahasiswaan dan Alumni</h1>\t\t\t\t</div>\n\t\t"
+    },
+    {
+     "id": "99905d4",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "column": "0",
+       "row": "0",
+       "isLinked": true,
+       "size": 0
+      },
+      "background_background": "classic",
+      "background_color": "#C8E86D",
+      "width": {
+       "unit": "px",
+       "size": 64,
+       "sizes": []
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "2",
+       "right": "2",
+       "bottom": "2",
+       "left": "2",
+       "isLinked": true
+      },
+      "min_height": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "76b1d3b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "size": 32
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "24",
+     "bottom": "64",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "24",
+     "bottom": "51",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "20",
+     "bottom": "42",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "92cf994",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "size": 12
+      }
+     },
+     "elements": [
+      {
+       "id": "ff9778e",
+       "elType": "widget",
+       "settings": {
+        "title": "Prestasi dan Mahasiswa",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.72,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Prestasi dan Mahasiswa</h2>\t\t\t\t</div>\n\t\t"
+      },
+      {
+       "id": "c8416d6",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Prestasi dan kabar mahasiswa Departemen Teknik Nuklir dan Teknik Fisika.</p>",
+        "text_color": "#333333",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        },
+        "_element_width": "initial",
+        "_element_custom_width": {
+         "unit": "px",
+         "size": 720,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Prestasi dan kabar mahasiswa Departemen Teknik Nuklir dan Teknik Fisika.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "8f6692a",
+     "elType": "container",
+     "settings": {
+      "_title": "Hero video: Prestasi dan Mahasiswa",
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_justify_content": "flex-end",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      },
+      "min_height": {
+       "unit": "px",
+       "size": 420,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "32",
+       "right": "32",
+       "bottom": "32",
+       "left": "32",
+       "isLinked": true
+      },
+      "overflow": "hidden",
+      "background_background": "video",
+      "background_video_link": "https://www.youtube.com/watch?v=qNV4--PUexc",
+      "background_play_on_mobile": "yes",
+      "background_overlay_background": "gradient",
+      "background_overlay_color": "rgba(7,60,100,0.15)",
+      "background_overlay_color_b": "rgba(7,25,50,0.85)",
+      "background_overlay_gradient_angle": {
+       "unit": "deg",
+       "size": 180,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "26e35ac",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Cerita dan prestasi mahasiswa DTNTF UGM.</p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Cerita dan prestasi mahasiswa DTNTF UGM.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      },
+      {
+       "id": "5024529",
+       "elType": "widget",
+       "settings": {
+        "text": "Tonton di YouTube",
+        "link": {
+         "url": "https://www.youtube.com/watch?v=qNV4--PUexc",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "left",
+        "background_color": "#C8E86D",
+        "button_text_color": "#073C64",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://www.youtube.com/watch?v=qNV4--PUexc\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Tonton di YouTube</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "3e7e571",
+     "elType": "widget",
+     "settings": {
+      "ekit_blog_posts_layout_style": "elementskit-post-image-card",
+      "ekit_blog_posts_content": "",
+      "ekit_blog_posts_cats": [
+       "19",
+       "6"
+      ],
+      "ekit_blog_posts_meta_select": [
+       "date"
+      ],
+      "ekit_blog_posts_meta_date_icons": {
+       "value": "",
+       "library": ""
+      },
+      "ekit_blog_posts_btn_text": "Baca Selengkapnya",
+      "ekit_blog_posts_background_background": "classic",
+      "ekit_blog_posts_text_content_wraper_padding": {
+       "unit": "px",
+       "top": "24",
+       "right": "24",
+       "bottom": "24",
+       "left": "24",
+       "isLinked": true
+      },
+      "ekit_blog_posts_feature_img_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_feature_img_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_feature_img_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_btn_text_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_btn_bg_color_background": "classic",
+      "__globals__": [],
+      "ekit_blog_posts_content_box_shadow_box_shadow_type": "yes",
+      "ekit_blog_posts_content_box_shadow_box_shadow": {
+       "horizontal": 0,
+       "vertical": 0,
+       "blur": 0,
+       "spread": 0,
+       "color": "rgba(0,0,0,0.5)"
+      },
+      "ekit_blog_posts_num": 9,
+      "ekit_blog_posts_title_typography_typography": "custom",
+      "ekit_blog_posts_title_typography_font_family": "Plus Jakarta Sans",
+      "ekit_blog_posts_title_typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_weight": "400",
+      "ekit_blog_posts_title_typography_text_transform": "none",
+      "ekit_blog_posts_title_typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_letter_spacing": {
+       "unit": "px",
+       "size": -1.3,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_size_tablet": {
+       "unit": "px",
+       "size": 22,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_line_height_tablet": {
+       "unit": "em",
+       "size": 1.1,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_word_spacing": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      },
+      "ekit_blog_posts_background_color": "#1A2C43",
+      "ekit_blog_posts_btn_bg_color_color": "#02010100",
+      "ekit_blog_posts_btn_typography_typography": "custom",
+      "ekit_blog_posts_btn_typography_font_family": "Barlow",
+      "ekit_blog_posts_btn_typography_font_size": {
+       "unit": "px",
+       "size": 12,
+       "sizes": []
+      },
+      "ekit_blog_posts_btn_typography_font_weight": "600",
+      "ekit_blog_posts_btn_typography_text_transform": "uppercase",
+      "ekit_blog_posts_btn_typography_letter_spacing": {
+       "unit": "px",
+       "size": 0.8,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_typography_typography": "custom",
+      "ekit_blog_posts_meta_typography_font_family": "Barlow",
+      "ekit_blog_posts_meta_typography_font_size": {
+       "unit": "px",
+       "size": 13,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_typography_font_weight": "500",
+      "ekit_blog_posts_meta_typography_text_transform": "none",
+      "ekit_blog_posts_meta_typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_color_normal": "#FFFFFF",
+      "ekit_blog_posts_title_hover_color": "#C8E86D",
+      "ekit_blog_posts_btn_hover_color": "#C8E86D",
+      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#636363!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
+     },
+     "elements": [],
+     "widgetType": "elementskit-blog-posts",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"ekit-wid-con\" >        <div id=\"post-items--3e7e571\" class=\"ekit-row post-items ekit-blog-post-masonry-inactive\">\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/WhatsApp-Image-2026-10-10-at-20.02.511-1024x768.jpeg\" alt=\"Gemilang di Panggung Internasional, Flux Dynamics UGM Raih Juara 1 TEKNOFEST 2026 di Türkiye\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            12 Oktober 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\">\n                        Gemilang di Panggung Internasional, Flux Dynamics UGM Raih Juara 1 TEKNOFEST 2026 di Türkiye                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/07/Ai1.png\" alt=\"Mahasiswa DTNTF UGM Raih Juara 1 IOC Forum &amp; Hackathon AI/ML Hulu Migas 2026 Lewat Solusi AI untuk Deteksi Dini Anomali Kompresor\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            3 Juli 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\">\n                        Mahasiswa DTNTF UGM Raih Juara 1 IOC Forum &amp; Hackathon AI/ML Hulu Migas 2026 Lewat Solusi AI untuk Deteksi Dini Anomali Kompresor                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/06/bpbd3-1024x576.jpg\" alt=\"BPBD Jawa Timur Kunjungi Laboratorium SSTK DTNTF UGM, Bahas Inovasi Kebencanaan dan Peluang Kerja Sama\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            11 Juni 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\">\n                        BPBD Jawa Timur Kunjungi Laboratorium SSTK DTNTF UGM, Bahas Inovasi Kebencanaan dan Peluang Kerja Sama                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/06/cybercon1-1024x610.jpg\" alt=\"Dua Mahasiswa Teknik Nuklir UGM Presentasikan Riset Keamanan Siber Nuklir pada Konferensi IAEA di Austria\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            9 Juni 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\">\n                        Dua Mahasiswa Teknik Nuklir UGM Presentasikan Riset Keamanan Siber Nuklir pada Konferensi IAEA di Austria                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/04/Picture2-1024x820.jpg\" alt=\"Inspirasi Wisudawan Tercepat dan Tersenior Warnai Wisuda Pascasarjana Fakultas Teknik UGM Periode III TA 2025/2026\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            27 April 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\">\n                        Inspirasi Wisudawan Tercepat dan Tersenior Warnai Wisuda Pascasarjana Fakultas Teknik UGM Periode III TA 2025/2026                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/01/wormbi1.jpg\" alt=\"WormiBox: Inovasi Pengolahan Limbah Organik Berbasis Vermikompos, Tim PKM-K UGM Raih Prestasi di PIMNAS ke-38\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            8 Januari 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\">\n                        WormiBox: Inovasi Pengolahan Limbah Organik Berbasis Vermikompos, Tim PKM-K UGM Raih Prestasi di PIMNAS ke-38                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/Juara-1-HFC-Orva-Linnisa-H-1024x739.jpeg\" alt=\"Glucocare: Inovasi Monitoring Kadar Glukosa Berbasis Aplikasi Cerdas Terintegrasi Alat Continuous Glucose Monitoring\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            19 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\">\n                        Glucocare: Inovasi Monitoring Kadar Glukosa Berbasis Aplikasi Cerdas Terintegrasi Alat Continuous Glucose Monitoring                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/WhatsApp-Image-2025-11-10-at-14.55.28_263861d3-Maya-Rianda-Mardani-768x1024.jpg\" alt=\"Mengusung Ide Baterai Kendaraan Listrik Berbasis Tandan Kosong Kelapa Sawit (TKKS), Kedua Mahasiswa Teknik Fisika Meraih Juara Umum 2 dan Best Poster Diponegoro Internasional Essay Competition 2025\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            18 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\">\n                        Mengusung Ide Baterai Kendaraan Listrik Berbasis Tandan Kosong Kelapa Sawit (TKKS), Kedua Mahasiswa Teknik Fisika Meraih Juara Umum 2 dan Best Poster Diponegoro Internasional Essay Competition 2025                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/Foto-Penghargaan-Juara-2-Best-Paper-Gabriel-Sucitra-Ibrahim-982x1024.jpg\" alt=\"PROMAXION: Optimalisasi Sistem Kerja Sama KSO Guna Peningkatan Profit dan Portofolio Migas pada Pertamina Hulu Energi di Wilayah Regional 2 Jawa\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            17 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\">\n                        PROMAXION: Optimalisasi Sistem Kerja Sama KSO Guna Peningkatan Profit dan Portofolio Migas pada Pertamina Hulu Energi di Wilayah Regional 2 Jawa                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                    </div>\n    </div>\t\t\t\t</div>\n\t\t"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7676509",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "size": 32
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "24",
+     "bottom": "64",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "24",
+     "bottom": "51",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "20",
+     "bottom": "42",
+     "left": "20",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "8f54e52",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "unit": "px",
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "size": 12
+      }
+     },
+     "elements": [
+      {
+       "id": "f2fdcb7",
+       "elType": "widget",
+       "settings": {
+        "title": "Prestasi dan kabar alumni",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": -0.72,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "heading",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Prestasi dan kabar alumni</h2>\t\t\t\t</div>\n\t\t"
+      },
+      {
+       "id": "c4bb445",
+       "elType": "widget",
+       "settings": {
+        "editor": "Prestasi mahasiswa dan kabar alumni departemen.",
+        "text_color": "#333333",
+        "align": "left",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        },
+        "_element_width": "initial",
+        "_element_custom_width": {
+         "unit": "px",
+         "size": 720,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\tPrestasi mahasiswa dan kabar alumni departemen.\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "40329dd",
+     "elType": "container",
+     "settings": {
+      "_title": "Hero video: Prestasi dan Kabar Alumni",
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_justify_content": "flex-end",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      },
+      "min_height": {
+       "unit": "px",
+       "size": 420,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "32",
+       "right": "32",
+       "bottom": "32",
+       "left": "32",
+       "isLinked": true
+      },
+      "overflow": "hidden",
+      "background_background": "video",
+      "background_video_link": "https://www.youtube.com/watch?v=wG2DkdeWQGs",
+      "background_play_on_mobile": "yes",
+      "background_overlay_background": "gradient",
+      "background_overlay_color": "rgba(7,60,100,0.15)",
+      "background_overlay_color_b": "rgba(7,25,50,0.85)",
+      "background_overlay_gradient_angle": {
+       "unit": "deg",
+       "size": 180,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "65831d9",
+       "elType": "widget",
+       "settings": {
+        "editor": "<p>Kabar alumni dan prestasi DTNTF UGM.</p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "text-editor",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kabar alumni dan prestasi DTNTF UGM.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      },
+      {
+       "id": "4166bb4",
+       "elType": "widget",
+       "settings": {
+        "text": "Tonton di YouTube",
+        "link": {
+         "url": "https://www.youtube.com/watch?v=wG2DkdeWQGs",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "left",
+        "background_color": "#C8E86D",
+        "button_text_color": "#073C64",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "widgetType": "button",
+       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://www.youtube.com/watch?v=wG2DkdeWQGs\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Tonton di YouTube</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "07325f6",
+     "elType": "widget",
+     "settings": {
+      "ekit_blog_posts_layout_style": "elementskit-post-image-card",
+      "ekit_blog_posts_content": "",
+      "ekit_blog_posts_cats": [
+       "19",
+       "6"
+      ],
+      "ekit_blog_posts_meta_select": [
+       "date"
+      ],
+      "ekit_blog_posts_meta_date_icons": {
+       "value": "",
+       "library": ""
+      },
+      "ekit_blog_posts_btn_text": "Baca Selengkapnya",
+      "ekit_blog_posts_background_background": "classic",
+      "ekit_blog_posts_text_content_wraper_padding": {
+       "unit": "px",
+       "top": "24",
+       "right": "24",
+       "bottom": "24",
+       "left": "24",
+       "isLinked": true
+      },
+      "ekit_blog_posts_feature_img_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_feature_img_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_feature_img_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_btn_text_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "ekit_blog_posts_btn_bg_color_background": "classic",
+      "__globals__": [],
+      "ekit_blog_posts_content_box_shadow_box_shadow_type": "yes",
+      "ekit_blog_posts_content_box_shadow_box_shadow": {
+       "horizontal": 0,
+       "vertical": 0,
+       "blur": 0,
+       "spread": 0,
+       "color": "rgba(0,0,0,0.5)"
+      },
+      "ekit_blog_posts_num": 9,
+      "ekit_blog_posts_title_typography_typography": "custom",
+      "ekit_blog_posts_title_typography_font_family": "Plus Jakarta Sans",
+      "ekit_blog_posts_title_typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_weight": "400",
+      "ekit_blog_posts_title_typography_text_transform": "none",
+      "ekit_blog_posts_title_typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_letter_spacing": {
+       "unit": "px",
+       "size": -1.3,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_size_tablet": {
+       "unit": "px",
+       "size": 22,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_line_height_tablet": {
+       "unit": "em",
+       "size": 1.1,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "ekit_blog_posts_title_typography_word_spacing": {
+       "unit": "px",
+       "size": 4,
+       "sizes": []
+      },
+      "ekit_blog_posts_background_color": "#1A2C43",
+      "ekit_blog_posts_btn_bg_color_color": "#02010100",
+      "ekit_blog_posts_btn_typography_typography": "custom",
+      "ekit_blog_posts_btn_typography_font_family": "Barlow",
+      "ekit_blog_posts_btn_typography_font_size": {
+       "unit": "px",
+       "size": 12,
+       "sizes": []
+      },
+      "ekit_blog_posts_btn_typography_font_weight": "600",
+      "ekit_blog_posts_btn_typography_text_transform": "uppercase",
+      "ekit_blog_posts_btn_typography_letter_spacing": {
+       "unit": "px",
+       "size": 0.8,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_typography_typography": "custom",
+      "ekit_blog_posts_meta_typography_font_family": "Barlow",
+      "ekit_blog_posts_meta_typography_font_size": {
+       "unit": "px",
+       "size": 13,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_typography_font_weight": "500",
+      "ekit_blog_posts_meta_typography_text_transform": "none",
+      "ekit_blog_posts_meta_typography_line_height": {
+       "unit": "em",
+       "size": 1.6,
+       "sizes": []
+      },
+      "ekit_blog_posts_meta_color_normal": "#FFFFFF",
+      "ekit_blog_posts_title_hover_color": "#C8E86D",
+      "ekit_blog_posts_btn_hover_color": "#C8E86D",
+      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#636363!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
+     },
+     "elements": [],
+     "widgetType": "elementskit-blog-posts",
+     "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"ekit-wid-con\" >        <div id=\"post-items--07325f6\" class=\"ekit-row post-items ekit-blog-post-masonry-inactive\">\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/WhatsApp-Image-2026-10-10-at-20.02.511-1024x768.jpeg\" alt=\"Gemilang di Panggung Internasional, Flux Dynamics UGM Raih Juara 1 TEKNOFEST 2026 di Türkiye\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            12 Oktober 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\">\n                        Gemilang di Panggung Internasional, Flux Dynamics UGM Raih Juara 1 TEKNOFEST 2026 di Türkiye                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/10/12/gemilang-di-panggung-internasional-flux-dynamics-ugm-raih-juara-1-teknofest-2026-di-turkiye/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/07/Ai1.png\" alt=\"Mahasiswa DTNTF UGM Raih Juara 1 IOC Forum &amp; Hackathon AI/ML Hulu Migas 2026 Lewat Solusi AI untuk Deteksi Dini Anomali Kompresor\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            3 Juli 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\">\n                        Mahasiswa DTNTF UGM Raih Juara 1 IOC Forum &amp; Hackathon AI/ML Hulu Migas 2026 Lewat Solusi AI untuk Deteksi Dini Anomali Kompresor                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/07/03/mahasiswa-dtntf-ugm-raih-juara-1-ioc-forum-hackathon-ai-ml-hulu-migas-2026-lewat-solusi-ai-untuk-deteksi-dini-anomali-kompresor/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/06/bpbd3-1024x576.jpg\" alt=\"BPBD Jawa Timur Kunjungi Laboratorium SSTK DTNTF UGM, Bahas Inovasi Kebencanaan dan Peluang Kerja Sama\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            11 Juni 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\">\n                        BPBD Jawa Timur Kunjungi Laboratorium SSTK DTNTF UGM, Bahas Inovasi Kebencanaan dan Peluang Kerja Sama                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/06/11/bpbd-jawa-timur-kunjungi-laboratorium-sstk-dtntf-ugm-bahas-inovasi-kebencanaan-dan-peluang-kerja-sama/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/06/cybercon1-1024x610.jpg\" alt=\"Dua Mahasiswa Teknik Nuklir UGM Presentasikan Riset Keamanan Siber Nuklir pada Konferensi IAEA di Austria\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            9 Juni 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\">\n                        Dua Mahasiswa Teknik Nuklir UGM Presentasikan Riset Keamanan Siber Nuklir pada Konferensi IAEA di Austria                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/06/09/dua-mahasiswa-teknik-nuklir-ugm-presentasikan-riset-keamanan-siber-nuklir-pada-konferensi-iaea-di-austria/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/04/Picture2-1024x820.jpg\" alt=\"Inspirasi Wisudawan Tercepat dan Tersenior Warnai Wisuda Pascasarjana Fakultas Teknik UGM Periode III TA 2025/2026\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            27 April 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\">\n                        Inspirasi Wisudawan Tercepat dan Tersenior Warnai Wisuda Pascasarjana Fakultas Teknik UGM Periode III TA 2025/2026                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/01/wormbi1.jpg\" alt=\"WormiBox: Inovasi Pengolahan Limbah Organik Berbasis Vermikompos, Tim PKM-K UGM Raih Prestasi di PIMNAS ke-38\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            8 Januari 2026                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\">\n                        WormiBox: Inovasi Pengolahan Limbah Organik Berbasis Vermikompos, Tim PKM-K UGM Raih Prestasi di PIMNAS ke-38                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2026/01/08/wormibox-inovasi-pengolahan-limbah-organik-berbasis-vermikompos-tim-pkm-k-ugm-raih-prestasi-di-pimnas-ke-38/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/Juara-1-HFC-Orva-Linnisa-H-1024x739.jpeg\" alt=\"Glucocare: Inovasi Monitoring Kadar Glukosa Berbasis Aplikasi Cerdas Terintegrasi Alat Continuous Glucose Monitoring\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            19 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\">\n                        Glucocare: Inovasi Monitoring Kadar Glukosa Berbasis Aplikasi Cerdas Terintegrasi Alat Continuous Glucose Monitoring                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/19/glucocare-inovasi-monitoring-kadar-glukosa-berbasis-aplikasi-cerdas-terintegrasi-alat-continuous-glucose-monitoring/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/WhatsApp-Image-2025-11-10-at-14.55.28_263861d3-Maya-Rianda-Mardani-768x1024.jpg\" alt=\"Mengusung Ide Baterai Kendaraan Listrik Berbasis Tandan Kosong Kelapa Sawit (TKKS), Kedua Mahasiswa Teknik Fisika Meraih Juara Umum 2 dan Best Poster Diponegoro Internasional Essay Competition 2025\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            18 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\">\n                        Mengusung Ide Baterai Kendaraan Listrik Berbasis Tandan Kosong Kelapa Sawit (TKKS), Kedua Mahasiswa Teknik Fisika Meraih Juara Umum 2 dan Best Poster Diponegoro Internasional Essay Competition 2025                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/18/mengusung-ide-baterai-kendaraan-listrik-berbasis-tandan-kosong-kelapa-sawit-tkks-kedua-mahasiswa-teknik-fisika-meraih-juara-umum-2-dan-best-poster-diponegoro-internasional-essay-competition-2025/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                            <div class=\"post-item ekit-col-4\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/Foto-Penghargaan-Juara-2-Best-Paper-Gabriel-Sucitra-Ibrahim-982x1024.jpg\" alt=\"PROMAXION: Optimalisasi Sistem Kerja Sama KSO Guna Peningkatan Profit dan Portofolio Migas pada Pertamina Hulu Energi di Wilayah Regional 2 Jawa\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                        <div class=\"post-meta-list\">\n                                                                                                                                <span class=\"meta-date\">\n                                                                                <span class=\"meta-date-text\">\n                                            17 Desember 2025                                        </span>\n                                    </span>\n                                                                                                                                                    </div>\n                                                    \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\">\n                        PROMAXION: Optimalisasi Sistem Kerja Sama KSO Guna Peningkatan Profit dan Portofolio Migas pada Pertamina Hulu Energi di Wilayah Regional 2 Jawa                    </a>\n                </h2>\n                                                                                                                                                                                                                        <div class=\"btn-wraper\">\n                                        \n                                                                                    <a class=\"elementskit-btn whitespace--normal\" id=\"\" href=\"https://tf.ugm.ac.id/2025/12/17/promaxion/\">\n                                                                                                Baca Selengkapnya                                            </a>\n                                                                            </div>\n                                                            </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                    </div>\n    </div>\t\t\t\t</div>\n\t\t"
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "custom_css": ""
+}

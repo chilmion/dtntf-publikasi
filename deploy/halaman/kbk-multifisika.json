@@ -1,0 +1,1894 @@
+{
+ "elements": [
+  {
+   "id": "d7f70226",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "32",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "KBK Multifisika"
+   },
+   "elements": [
+    {
+     "id": "d7f01eef",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/kbk-v2/\" style=\"color:#073C64;text-decoration:none\">KBK</a> › Multifisika</p>",
+      "text_color": "#636363",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d7f13556",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px",
+       "size": 32
+      },
+      "flex_align_items": "center",
+      "background_background": "classic",
+      "background_color": "#073C64",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "40",
+       "bottom": "40",
+       "left": "40",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "24",
+       "right": "24",
+       "bottom": "24",
+       "left": "24",
+       "isLinked": true
+      },
+      "_title": "Hero KBK"
+     },
+     "elements": [
+      {
+       "id": "d7f0d889",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Teks hero",
+        "width": {
+         "unit": "%",
+         "size": 55,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "justify_content": "center"
+       },
+       "elements": [
+        {
+         "id": "d7f05ccd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Kelompok Bidang Keahlian · Departemen Teknik Nuklir dan Teknik Fisika",
+          "header_size": "span",
+          "title_color": "#C8E86D",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f03dde",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Multifisika",
+          "header_size": "h1",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 36,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.025,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 48,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f07bbc",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Ketua / koordinator: <a href=\"/sentagi-sesotya-utami/\" style=\"color:#C8E86D;text-decoration:none\">Sentagi Sesotya Utami, S.T., M.Sc., Ph.D.</a></p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f09aab",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sekilas",
+          "header_size": "span",
+          "title_color": "#C8E86D",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f0b99a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>KBK Multifisika melakukan studi, penelitian dan pengembangan teknologi yang melibatkan interaksi antara beberapa fenomena fisika yang beragam, baik itu mekanika, termodinamika, listrik, elektromagnetik, optika, akustik dan lain sebagainya. Bidang yang dikembangkan meliputi rekayasa fisika bangunan dan rekayasa multifisika multiskala dari bidang rekayasa material cerdas dan fisika konservasi.</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f11667",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Gambar hero",
+        "width": {
+         "unit": "%",
+         "size": 45,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "d7f0f778",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-kbk-multifisika.jpg",
+           "id": "",
+           "alt": "Multifisika"
+          },
+          "image_size": "full",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "_title": "Gambar hero",
+          "height": {
+           "unit": "px",
+           "size": 400,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 240,
+           "sizes": []
+          },
+          "object-fit": "cover"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f1eef0",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "18",
+       "row": "18",
+       "isLinked": true,
+       "unit": "px",
+       "size": 18
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "Bagian: Peta Jalan Penelitian"
+     },
+     "elements": [
+      {
+       "id": "d7f1d001",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Peta Jalan Penelitian 2026–2031",
+        "header_size": "h2",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f15445",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Multifisika 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap bidang keilmuan. Secara umum, penelitian KBK Multifisika bergerak dari kajian teoretis, simulasi, dan karakterisasi material, ke pengujian skala laboratorium dan fabrikasi, lalu ke pengembangan dan pengujian lapangan, hingga integrasi pada bangunan dan kebutuhan industri.</p><p>Penelitian pada Sub-KBK Material Maju diarahkan pada penguatan rekayasa dan karakterisasi material fungsional. Cakupannya meliputi fabrikasi dan karakterisasi metamaterial pada rentang gelombang mikro hingga terahertz beserta pengembangan teknik fabrikasi berbasis 3D printing, konversi dioda Schottky menjadi detektor radiasi hingga pengujian lapangan dan pemantauan kestabilan keluarannya, pengembangan kayu transparan termokromik untuk pendinginan pasif yang terintegrasi dengan sistem manajemen bangunan, sintesis material energi dan material optik, serta karakterisasi mekanik dan akustik material pelepah buluh bambu untuk konservasi dan industri instrumen musik.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f1b112",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px",
+         "size": 10
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "border_radius": {
+         "unit": "px",
+         "top": "12",
+         "right": "12",
+         "bottom": "12",
+         "left": "12",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "12",
+         "right": "12",
+         "bottom": "12",
+         "left": "12",
+         "isLinked": true
+        },
+        "_title": "Bingkai Peta Jalan KBK"
+       },
+       "elements": [
+        {
+         "id": "d7f17334",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-utama.jpg",
+           "id": "",
+           "alt": "Gambar 2.31. Peta Jalan Penelitian KBK Multifisika 2026–2031"
+          },
+          "image_size": "full",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "image_border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "_title": "Peta Jalan KBK",
+          "link_to": "custom",
+          "link": {
+           "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-utama.jpg",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f19223",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p style=\"text-align:center\">Gambar 2.31. Peta Jalan Penelitian KBK Multifisika 2026–2031 · <em>Klik gambar untuk memperbesar</em></p>",
+          "text_color": "#636363",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f38113",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+       "column": "18",
+       "row": "18",
+       "isLinked": true,
+       "unit": "px",
+       "size": 18
+      },
+      "flex_direction_mobile": "column",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "Statistik Ringkas",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "d7f26aac",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#C8E86D",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "width": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "_title": "Statistik: Dosen Anggota"
+       },
+       "elements": [
+        {
+         "id": "d7f20ddf",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Dosen Anggota",
+          "header_size": "span",
+          "title_color": "#073C64",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f22cce",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "7",
+          "header_size": "div",
+          "title_color": "#1A2C43",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "800",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 40,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24.0,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -1.2,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f24bbd",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Bidang keilmuan aktif</p>",
+          "text_color": "#636363",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f2e668",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "width": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "_title": "Statistik: Sub-KBK"
+       },
+       "elements": [
+        {
+         "id": "d7f2899b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sub-KBK",
+          "header_size": "span",
+          "title_color": "#073C64",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f2a88a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "2",
+          "header_size": "div",
+          "title_color": "#1A2C43",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "800",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 40,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24.0,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -1.2,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f2c779",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Material Maju, Fisika Bangunan</p>",
+          "text_color": "#636363",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f36224",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#073C64",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "width": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "_title": "Statistik: Riset Unggulan"
+       },
+       "elements": [
+        {
+         "id": "d7f30557",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Riset Unggulan",
+          "header_size": "span",
+          "title_color": "#C8E86D",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f32446",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "4",
+          "header_size": "div",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "800",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 40,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24.0,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -1.2,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f34335",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Peta jalan 2026–2031</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f6e337",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "18",
+       "row": "18",
+       "isLinked": true,
+       "unit": "px",
+       "size": 18
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "_title": "Bagian: Riset Unggulan"
+     },
+     "elements": [
+      {
+       "id": "d7f6c448",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Riset Unggulan",
+        "header_size": "h2",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f6a559",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Klik judul riset unggulan di bawah untuk melihat deskripsi, penanggung jawab, peta jalan penelitian, serta capaian riset.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f6866a",
+       "elType": "widget",
+       "widgetType": "nested-accordion",
+       "settings": {
+        "items": [
+         {
+          "item_title": "01  Bangunan dan Kawasan Nir Emisi Karbon",
+          "_id": "d7f3a00",
+          "element_css_id": ""
+         },
+         {
+          "item_title": "02  Rekayasa Akustika untuk Berbagai Terapan",
+          "_id": "d7f4599",
+          "element_css_id": ""
+         },
+         {
+          "item_title": "03  Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan",
+          "_id": "d7f5133",
+          "element_css_id": ""
+         },
+         {
+          "item_title": "04  Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia",
+          "_id": "d7f5ccd",
+          "element_css_id": ""
+         }
+        ],
+        "title_tag": "h3",
+        "default_state": "all_collapsed",
+        "max_items_expended": "one",
+        "accordion_item_title_position_horizontal": "stretch",
+        "accordion_item_title_icon_position": "end",
+        "accordion_item_title_icon": {
+         "value": "fas fa-chevron-down",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_icon_active": {
+         "value": "fas fa-chevron-up",
+         "library": "fa-solid"
+        },
+        "accordion_item_title_space_between": {
+         "unit": "px",
+         "size": 10,
+         "sizes": []
+        },
+        "accordion_border_normal_border": "solid",
+        "accordion_border_normal_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_normal_color": "#E3E3E3",
+        "accordion_border_hover_border": "solid",
+        "accordion_border_hover_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_hover_color": "#073C64",
+        "accordion_border_active_border": "solid",
+        "accordion_border_active_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "accordion_border_active_color": "#073C64",
+        "accordion_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "accordion_background_normal_background": "classic",
+        "accordion_background_normal_color": "#FFFFFF",
+        "accordion_background_hover_background": "classic",
+        "accordion_background_hover_color": "#073C64",
+        "accordion_background_active_background": "classic",
+        "accordion_background_active_color": "#073C64",
+        "content_background_background": "classic",
+        "content_background_color": "#FFFFFF",
+        "content_border_border": "solid",
+        "content_border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "content_border_color": "#E3E3E3",
+        "title_typography_typography": "custom",
+        "title_typography_font_family": "Plus Jakarta Sans",
+        "title_typography_font_weight": "600",
+        "title_typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "title_typography_line_height": {
+         "unit": "em",
+         "size": 1.35,
+         "sizes": []
+        },
+        "normal_title_color": "#161616",
+        "hover_title_color": "#FFFFFF",
+        "active_title_color": "#FFFFFF",
+        "normal_icon_color": "#073C64",
+        "hover_icon_color": "#C8E86D",
+        "active_icon_color": "#C8E86D",
+        "_title": "Daftar Riset Unggulan"
+       },
+       "elements": [
+        {
+         "id": "d7f43aad",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Rincian RU 01",
+          "padding_mobile": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF"
+         },
+         "elements": [
+          {
+           "id": "d7f3bef1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Sektor bangunan menyumbang konsumsi energi dan emisi gas rumah kaca yang besar, sehingga transisi menuju bangunan nir emisi karbon memerlukan pendekatan yang memadukan desain pasif, konservasi energi, dan pemanfaatan energi terbarukan. Penelitian ini dikembangkan melalui grup riset di lingkungan Fakultas Teknik, Integrated Smart and Green Building (Insgreeb), dan pusat kajian kolaborasi lintas fakultas, Center of Development of Smart and Green Building (CeDSGreeB), dengan rekam jejak pada pengembangan bangunan nir emisi karbon (ViriyaENB Grant) serta konservasi energi pada bangunan dan kawasan.</p><p>Pengembangannya diarahkan pada perhitungan kebutuhan energi dan siklus material bangunan, pemanfaatan dinding dan atap untuk mengurangi beban pendinginan dan menambang energi terbarukan, integrasi sistem interkoneksi dan stand-alone dengan penyimpanan dan energi hibrida pada bangunan dan kawasan, serta pengolahan dan pemanfaatan sampah pada kawasan hijau. Pada akhir periode, penelitian diarahkan pada integrasi bangunan dan kawasan nir emisi karbon serta uji komersialisasi perangkat bersama industri properti. Tahapan pengembangannya disajikan pada Gambar 2.32.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f3dde0",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peta Jalan Riset",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f3fccf",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru01-bangunan-nir-emisi.jpg",
+             "id": "",
+             "alt": "Gambar 2.32. Peta Jalan Penelitian Bangunan dan Kawasan Nir Emisi Karbon"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Gambar 2.32. Peta Jalan Penelitian Bangunan d",
+            "link_to": "custom",
+            "link": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru01-bangunan-nir-emisi.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f41bbe",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p style=\"text-align:center\">Gambar 2.32. Peta Jalan Penelitian Bangunan dan Kawasan Nir Emisi Karbon · <em>Klik gambar untuk memperbesar</em></p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 13,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4f447",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Rincian RU 02",
+          "padding_mobile": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF"
+         },
+         "elements": [
+          {
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Lingkungan akustik memengaruhi kenyamanan dan kesehatan manusia serta keberlangsungan ekosistem buatan. Penelitian ini mengembangkan platform bioakustik dan soundscape yang berawal dari pemantauan ekosistem buatan, antara lain pada perkebunan kelapa sawit (Katalis BIMA dan Riset BPPKS), dan kini dikembangkan bersama mitra startup PT Covwatch Karya Nusantara (PT. CKN) dengan produk recording device untuk outdoor measurement, Bioacoustic. Penerapan hingga saat ini dilakukan pada hutan buatan Wanagama serta mendukung konservasi hutan produksi di Kalimantan di bawah tata kelola Inhutani.</p><p>Pengembangannya diarahkan pada karakterisasi soundscape lingkungan urban di Indonesia, teknik uji kualitas akustik ruang dan lingkungan berbasis soundscape, serta penerapan bioakustik dan soundscape untuk lingkungan buatan melalui Konsorsium \"Nyanyian Alam\". Luaran yang ditargetkan meliputi metode uji, platform pemantauan, dan produk yang siap diterapkan bersama mitra.</p><p>Pada rumpun yang sama dikembangkan bilik wicara untuk self-check pasien TB dalam tahapan hilirisasi purwarupa dengan beberapa skema pendanaan DIKTI, serta Fit2Work untuk pemantauan kebugaran pekerja berbasis data wicara, yang dihilirisasi bersama Telkom melalui skema Kedaireka. Tahapan pengembangannya disajikan pada Gambar 2.33.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4977a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peta Jalan Riset",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4b669",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru02-rekayasa-akustika.jpg",
+             "id": "",
+             "alt": "Gambar 2.33. Peta Jalan Penelitian Rekayasa Akustika untuk Berbagai Terapan"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Gambar 2.33. Peta Jalan Penelitian Rekayasa A",
+            "link_to": "custom",
+            "link": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru02-rekayasa-akustika.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4d558",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p style=\"text-align:center\">Gambar 2.33. Peta Jalan Penelitian Rekayasa Akustika untuk Berbagai Terapan · <em>Klik gambar untuk memperbesar</em></p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 13,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f5ade1",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Rincian RU 03",
+          "padding_mobile": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF"
+         },
+         "elements": [
+          {
+           "id": "d7f53225",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Beban pendinginan merupakan porsi terbesar konsumsi energi bangunan di daerah tropis. Penelitian ini mengembangkan kayu transparan termokromik sebagai komponen pendinginan pasif yang mampu mengatur transmisi cahaya dan panas sesuai dengan suhu lingkungan, dengan rekam jejak pada karakterisasi termal dan akustik kayu transparan sebagai komponen bangunan.</p><p>Pengembangannya diarahkan pada pengujian pada bangunan uji disertai analisis life-cycle cost, fabrikasi bingkai dan komponen pendukung fasad, integrasi dengan sistem manajemen bangunan, hingga pengembangan sistem kayu transparan termokromik sebagai komponen bangunan pintar. Riset ini menjadi titik temu kedua Sub-KBK karena memadukan rekayasa material optik dengan kinerja termal dan energi bangunan. Tahapan pengembangannya disajikan pada Gambar 2.34.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f55114",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peta Jalan Riset",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f57003",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru03-kayu-transparan.jpg",
+             "id": "",
+             "alt": "Gambar 2.34. Peta Jalan Penelitian Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Gambar 2.34. Peta Jalan Penelitian Kayu Trans",
+            "link_to": "custom",
+            "link": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru03-kayu-transparan.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f58ef2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p style=\"text-align:center\">Gambar 2.34. Peta Jalan Penelitian Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan · <em>Klik gambar untuk memperbesar</em></p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 13,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f6677b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Rincian RU 04",
+          "padding_mobile": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF"
+         },
+         "elements": [
+          {
+           "id": "d7f5ebbf",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Banyak instrumen musik dan benda budaya tradisional Indonesia terancam punah karena makin sedikitnya pemain, perajin, dan pengetahuan tentang cara kerjanya. Penelitian ini mengkaji instrumen musik dan benda budaya sebagai sistem fisis melalui pengukuran dan pemodelan getaran serta gelombang, dengan fokus utama pada bundengan dari Wonosobo, yang dibuat dari anyaman bambu berlapis pelepah buluh bambu (slumpring) dan mampu meniru bunyi gamelan. Kajian sebelumnya menunjukkan bahwa kualitas bunyi bundengan sangat ditentukan oleh sifat higromorfik slumpring, sehingga bundengan berbunyi lebih baik ketika dibasahi.</p><p>Pengembangannya diarahkan pada karakterisasi mekanik dan akustik slumpring, kajian getaran senar dan anyaman kowangan, pemanfaatan teknologi 3D printing, serta pengembangan material instrumen musik untuk konservasi dan kebutuhan industri. Riset ini menghubungkan keilmuan material dengan pelestarian budaya melalui kolaborasi lintas disiplin antara rekayasa dan kajian seni. Tahapan pengembangannya disajikan pada Gambar 2.35.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f60aae",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peta Jalan Riset",
+            "header_size": "span",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6299d",
+           "elType": "widget",
+           "widgetType": "image",
+           "settings": {
+            "image": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru04-fisika-konservasi.jpg",
+             "id": "",
+             "alt": "Gambar 2.35. Peta Jalan Penelitian Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia"
+            },
+            "image_size": "full",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "_title": "Gambar 2.35. Peta Jalan Penelitian Fisika Kon",
+            "link_to": "custom",
+            "link": {
+             "url": "https://cdn.jsdelivr.net/gh/chilmion/dtntf-publikasi@paket-deploy/deploy/kbk-peta/multifisika-ru04-fisika-konservasi.jpg",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6488c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p style=\"text-align:center\">Gambar 2.35. Peta Jalan Penelitian Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia · <em>Klik gambar untuk memperbesar</em></p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 13,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ]
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "custom_css": ""
+}

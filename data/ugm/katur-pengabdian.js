@@ -82,6 +82,7 @@
     if (seri.length > 1) g.push('<div class="kt-tile navy pola s12"><h3 class="kt-h3">Kegiatan per tahun</h3>' + tahunan(seri) + '</div>');
     h.push('<div class="kt-grid">' + g.join('') + '</div>');
 
+    h.push('<div class="kt-blok kt-kgm"></div>');
     h.push('<div class="kt-blok"><h2 class="kt-h2">Daftar kegiatan</h2><div class="kt-filter">' +
       '<div class="baris"><input class="kt-cari" type="search" placeholder="Cari judul, skema, atau nama dosen…" aria-label="Cari kegiatan">' +
       '<select class="kt-pilih kt-fth" aria-label="Tahun"><option value="">Semua tahun</option>' + tahunUrut.slice().reverse().map(function (y) { return '<option value="' + y + '">' + y + ' (' + per[y] + ')</option>'; }).join('') + '</select>' +
@@ -94,6 +95,24 @@
       var v = this.value; clearTimeout(tunda); tunda = setTimeout(function () { kata = v.toLowerCase().trim(); tampil = 30; daftar(); }, 180);
     });
     daftar();
+    kegiatanMitra();
+  }
+
+  // kegiatan bersama mitra: artikel dari data/mitra/artikel.json (sama dengan halaman Mitra)
+  var BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+  var tglId = function (s) { var p = String(s || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + BULAN[+p[1] - 1] + ' ' + p[0] : ''; };
+  function kegiatanMitra() {
+    var el = akar.querySelector('.kt-kgm');
+    if (!el) return;
+    ambil(BASE + '/mitra/artikel.json').then(function (a) {
+      var l = a.artikel || [];
+      if (!l.length) { el.remove(); return; }
+      el.innerHTML = '<h2 class="kt-h2">Kegiatan bersama mitra</h2><p class="kt-lead">Pengabdian dan kerja sama DTNTF bersama industri, lembaga, dan masyarakat.</p><div class="kt-kabar">' +
+        l.map(function (x) {
+          return '<a class="kt-kb" href="' + esc(x.url) + '" target="_blank" rel="noopener"><div class="kt-kb-foto"><img src="' + esc(BASE + '/' + x.gambar) + '" alt="" loading="lazy"></div>' +
+            '<div class="kt-kb-isi"><time datetime="' + esc(x.tanggal) + '">' + tglId(x.tanggal) + '</time><h3>' + esc(x.judul) + '</h3><span class="kt-baca">Baca selengkapnya</span></div></a>';
+        }).join('') + '</div>';
+    }).catch(function () { el.remove(); });
   }
 
   function daftar() {

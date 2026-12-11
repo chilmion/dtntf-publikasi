@@ -1,0 +1,428 @@
+{
+ "sejarah": {
+  "tf": 16872,
+  "v1": 779,
+  "slug_tf": "sejarah-v2",
+  "slug_v1": "sejarah"
+ },
+ "visi-misi": {
+  "tf": 16875,
+  "v1": 325,
+  "slug_tf": "visi-dan-misi-v2",
+  "slug_v1": "visi-dan-misi"
+ },
+ "struktur": {
+  "tf": 16890,
+  "v1": 1620,
+  "slug_tf": "struktur-organisasi",
+  "slug_v1": "struktur-organisasi"
+ },
+ "akreditasi": {
+  "tf": 16893,
+  "v1": 727,
+  "slug_tf": "akreditasi",
+  "slug_v1": "akreditasi"
+ },
+ "pengurus": {
+  "tf": 16793,
+  "v1": 368,
+  "slug_tf": "pengurus-departemen-v2",
+  "slug_v1": "pengurus-departemen"
+ },
+ "dosen-tetap": {
+  "tf": 16763,
+  "v1": 1195,
+  "slug_tf": "daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm",
+  "slug_v1": "daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm"
+ },
+ "tendik": {
+  "tf": 16884,
+  "v1": 1632,
+  "slug_tf": "tenaga-kependidikan-v3",
+  "slug_v1": "tenaga-kependidikan"
+ },
+ "fasilitas": {
+  "tf": 16901,
+  "v1": 1693,
+  "slug_tf": "fasilitas-umum",
+  "slug_v1": "fasilitas-umum"
+ },
+ "kalender": {
+  "tf": 16887,
+  "v1": 1707,
+  "slug_tf": "kalender-akademik-v2",
+  "slug_v1": "kalender-akademik"
+ },
+ "panduan": {
+  "tf": 16913,
+  "v1": 538,
+  "slug_tf": "panduan-akademik-prodi-s1-teknik-nuklir",
+  "slug_v1": "panduan-akademik-prodi-s1-teknik-nuklir"
+ },
+ "prodi-tn": {
+  "tf": 16919,
+  "v1": 688,
+  "slug_tf": "prodi",
+  "slug_v1": "prodi"
+ },
+ "prodi-tf": {
+  "tf": 16922,
+  "v1": 1763,
+  "slug_tf": "prodi-s1-teknik-fisika",
+  "slug_v1": "prodi-s1-teknik-fisika"
+ },
+ "prodi-iup": {
+  "tf": 16944,
+  "v1": 2345,
+  "slug_tf": "iup-teknik-nuklir",
+  "slug_v1": "iup-teknik-nuklir"
+ },
+ "prodi-magister": {
+  "tf": 16947,
+  "v1": 2346,
+  "slug_tf": "program-studi-magister-teknik-fisika",
+  "slug_v1": "program-studi-magister-teknik-fisika"
+ },
+ "kbk-enet": {
+  "tf": 16773,
+  "v1": 1921,
+  "slug_tf": "kbk-enet",
+  "slug_v1": "kbk-enet"
+ },
+ "kbk-proses-nuklir": {
+  "tf": 16778,
+  "v1": 1924,
+  "slug_tf": "kbk-proses-nuklir-v2",
+  "slug_v1": "kbk-proses-nuklir"
+ },
+ "kbk-multifisika": {
+  "tf": 16783,
+  "v1": 1925,
+  "slug_tf": "kbk-multifisika-v2",
+  "slug_v1": "kbk-multifisika"
+ },
+ "kbk-instrumentasi": {
+  "tf": 16788,
+  "v1": 1928,
+  "slug_tf": "kbk-instrumentasi-v2",
+  "slug_v1": "kbk-instrumentasi"
+ },
+ "pengabdian": {
+  "tf": 16798,
+  "v1": 1917,
+  "slug_tf": "pengabdian",
+  "slug_v1": "pengabdian"
+ },
+ "mitra-penelitian": {
+  "tf": 16907,
+  "v1": 1750,
+  "slug_tf": "mitra",
+  "slug_v1": "mitra"
+ },
+ "mitra-pengabdian": {
+  "tf": 17246,
+  "v1": 2451,
+  "slug_tf": "mitra-pengabdian",
+  "slug_v1": "mitra-pengabdian"
+ },
+ "kemahasiswaan": {
+  "tf": 16910,
+  "v1": 1721,
+  "slug_tf": "kemahasiswaan",
+  "slug_v1": "kemahasiswaan"
+ },
+ "layanan": {
+  "tf": 16896,
+  "v1": 1818,
+  "slug_tf": "layanan-akademik",
+  "slug_v1": "layanan-akademik"
+ },
+ "laboratorium": {
+  "tf": 16881,
+  "v1": 514,
+  "slug_tf": "laboratorium-v2",
+  "slug_v1": "laboratorium"
+ },
+ "lab-eter": {
+  "tf": 17754,
+  "v1": 747,
+  "slug_tf": "lab-energi-terbarukan",
+  "slug_v1": "lab-energi-terbarukan-eter"
+ },
+ "lab-sstk": {
+  "tf": 17757,
+  "v1": 2428,
+  "slug_tf": "lab-sensor-dan-sistem-telekontrol",
+  "slug_v1": "lab-sensor-dan-sistem-telekontrol"
+ },
+ "lab-ten": {
+  "tf": 17760,
+  "v1": 2429,
+  "slug_tf": "lab-teknologi-energi-nuklir",
+  "slug_v1": "lab-teknologi-energi-nuklir"
+ },
+ "lab-tpkn": {
+  "tf": 17763,
+  "v1": 2430,
+  "slug_tf": "lab-teknologi-proses-dan-kimia-nuklir",
+  "slug_v1": "lab-teknologi-proses-dan-kimia-nuklir"
+ },
+ "lab-kmf": {
+  "tf": 17766,
+  "v1": 2431,
+  "slug_tf": "lab-komputasi-multifisika",
+  "slug_v1": "lab-komputasi-multifisika"
+ },
+ "galeri": {
+  "tf": 16904,
+  "v1": 1733,
+  "slug_tf": "galeri",
+  "slug_v1": "galeri"
+ },
+ "home": {
+  "tf": 16487,
+  "v1": 265,
+  "slug_tf": "new",
+  "slug_v1": ""
+ },
+ "publikasi": {
+  "tf": 16916,
+  "v1": 451,
+  "slug_tf": "publikasi-v2",
+  "slug_v1": "publikasi"
+ },
+ "kbk-induk": {
+  "tf": 16768,
+  "v1": 1920,
+  "slug_tf": "kbk-v2",
+  "slug_v1": "kbk"
+ },
+ "profil-agus-arif": {
+  "tf": 16574,
+  "v1": 1338,
+  "slug_tf": "agus-arif",
+  "slug_v1": "agus-arif"
+ },
+ "profil-agus-budhie-wijatna": {
+  "tf": 16579,
+  "v1": 1346,
+  "slug_tf": "agus-budhie-wijatna",
+  "slug_v1": "agus-budhie-wijatna"
+ },
+ "profil-ahmad-agus-setiawan": {
+  "tf": 16584,
+  "v1": 1354,
+  "slug_tf": "ahmad-agus-setiawan",
+  "slug_v1": "ahmad-agus-setiawan"
+ },
+ "profil-alexander-agung": {
+  "tf": 16589,
+  "v1": 1361,
+  "slug_tf": "alexander-agung",
+  "slug_v1": "alexander-agung"
+ },
+ "profil-andang-widi-harto": {
+  "tf": 16511,
+  "v1": 1368,
+  "slug_tf": "andang-widi-harto",
+  "slug_v1": "andang-widi-harto"
+ },
+ "profil-andhika-yudha-prawira": {
+  "tf": 16594,
+  "v1": 1375,
+  "slug_tf": "andhika-yudha-prawira",
+  "slug_v1": "andhika-yudha-prawira"
+ },
+ "profil-anung-muharini": {
+  "tf": 16599,
+  "v1": 1382,
+  "slug_tf": "anung-muharini",
+  "slug_v1": "anung-muharini"
+ },
+ "profil-ari-bimo-prakoso": {
+  "tf": 16604,
+  "v1": 1390,
+  "slug_tf": "ari-bimo-prakoso",
+  "slug_v1": "ari-bimo-prakoso"
+ },
+ "profil-awang-n-i-wardana": {
+  "tf": 16609,
+  "v1": 1394,
+  "slug_tf": "awang-n-i-wardana",
+  "slug_v1": "awang-n-i-wardana"
+ },
+ "profil-dwi-joko-suroso": {
+  "tf": 16614,
+  "v1": 1405,
+  "slug_tf": "dwi-joko-suroso",
+  "slug_v1": "dwi-joko-suroso"
+ },
+ "profil-ester-wijayanti": {
+  "tf": 16619,
+  "v1": 1407,
+  "slug_tf": "ester-wijayanti",
+  "slug_v1": "ester-wijayanti"
+ },
+ "profil-fadli-kasim": {
+  "tf": 16624,
+  "v1": 1409,
+  "slug_tf": "fadli-kasim",
+  "slug_v1": "fadli-kasim"
+ },
+ "profil-faridah": {
+  "tf": 16629,
+  "v1": 1427,
+  "slug_tf": "faridah",
+  "slug_v1": "faridah"
+ },
+ "profil-ferdiansjah": {
+  "tf": 16634,
+  "v1": 1428,
+  "slug_tf": "ferdiansjah-v2",
+  "slug_v1": "ferdiansjah"
+ },
+ "profil-fitrotun-aliyah": {
+  "tf": 16640,
+  "v1": 1429,
+  "slug_tf": "fitrotun-aliyah",
+  "slug_v1": "fitrotun-aliyah"
+ },
+ "profil-gandha-satria-adi": {
+  "tf": 16645,
+  "v1": 1459,
+  "slug_tf": "gandha-satria-adi",
+  "slug_v1": "gandha-satria-adi"
+ },
+ "profil-gea-oswah-fatah-parikesit": {
+  "tf": 16650,
+  "v1": 1462,
+  "slug_tf": "gea-oswah-fatah-parikesit",
+  "slug_v1": "gea-oswah-fatah-parikesit"
+ },
+ "profil-haryono-budi-santosa": {
+  "tf": 16655,
+  "v1": 1463,
+  "slug_tf": "haryono-budi-santosa",
+  "slug_v1": "haryono-budi-santosa"
+ },
+ "profil-kusnanto": {
+  "tf": 16660,
+  "v1": 1449,
+  "slug_tf": "kusnanto",
+  "slug_v1": "kusnanto"
+ },
+ "profil-kutut-suryopratomo": {
+  "tf": 16665,
+  "v1": 1482,
+  "slug_tf": "kutut-suryopratomo",
+  "slug_v1": "kutut-suryopratomo"
+ },
+ "profil-lucyana-dwi-larasati": {
+  "tf": 16670,
+  "v1": 1489,
+  "slug_tf": "lucyana-dwi-larasati",
+  "slug_v1": "lucyana-dwi-larasati"
+ },
+ "profil-m-arif-efendi": {
+  "tf": 16675,
+  "v1": 1496,
+  "slug_tf": "m-arif-efendi",
+  "slug_v1": "m-arif-efendi"
+ },
+ "profil-m-kholid-ridwan": {
+  "tf": 16680,
+  "v1": 1503,
+  "slug_tf": "m-kholid-ridwan",
+  "slug_v1": "m-kholid-ridwan"
+ },
+ "profil-nazrul-effendy": {
+  "tf": 16687,
+  "v1": 1510,
+  "slug_tf": "nazrul-effendy",
+  "slug_v1": "nazrul-effendy"
+ },
+ "profil-nopriadi": {
+  "tf": 16692,
+  "v1": 1517,
+  "slug_tf": "nopriadi-v2",
+  "slug_v1": "nopriadi"
+ },
+ "profil-nunung-prabaningrum": {
+  "tf": 16698,
+  "v1": 1524,
+  "slug_tf": "nunung-prabaningrum",
+  "slug_v1": "nunung-prabaningrum"
+ },
+ "profil-nur-abdillah-siddiq": {
+  "tf": 16703,
+  "v1": 1531,
+  "slug_tf": "nur-abdillah-siddiq",
+  "slug_v1": "nur-abdillah-siddiq"
+ },
+ "profil-rachmawan-budiarto": {
+  "tf": 16708,
+  "v1": 1538,
+  "slug_tf": "rachmawan-budiarto",
+  "slug_v1": "rachmawan-budiarto"
+ },
+ "profil-sentagi-sesotya-utami": {
+  "tf": 16758,
+  "v1": 1545,
+  "slug_tf": "sentagi-sesotya-utami",
+  "slug_v1": "sentagi-sesotya-utami"
+ },
+ "profil-sihana": {
+  "tf": 16713,
+  "v1": 1552,
+  "slug_tf": "sihana",
+  "slug_v1": "sihana"
+ },
+ "profil-sita-gandes-pinasti": {
+  "tf": 16718,
+  "v1": 1559,
+  "slug_tf": "sita-gandes-pinasti",
+  "slug_v1": "sita-gandes-pinasti"
+ },
+ "profil-sunarno": {
+  "tf": 16723,
+  "v1": 1566,
+  "slug_tf": "sunarno",
+  "slug_v1": "sunarno"
+ },
+ "profil-susetyo-hario-putero": {
+  "tf": 16728,
+  "v1": 1573,
+  "slug_tf": "susetyo-hario-putero",
+  "slug_v1": "susetyo-hario-putero"
+ },
+ "profil-thomas-oka-pratama": {
+  "tf": 16733,
+  "v1": 1580,
+  "slug_tf": "thomas-oka-pratama",
+  "slug_v1": "thomas-oka-pratama"
+ },
+ "profil-widya-rosita": {
+  "tf": 16738,
+  "v1": 1588,
+  "slug_tf": "widya-rosita",
+  "slug_v1": "widya-rosita"
+ },
+ "profil-yakub-fahim-luckyarno": {
+  "tf": 16743,
+  "v1": 1596,
+  "slug_tf": "yakub-fahim-luckyarno",
+  "slug_v1": "yakub-fahim-luckyarno"
+ },
+ "profil-yanuar-ady-setiawan": {
+  "tf": 16748,
+  "v1": 1603,
+  "slug_tf": "yanuar-ady-setiawan",
+  "slug_v1": "yanuar-ady-setiawan"
+ },
+ "profil-yudi-utomo-imardjoko": {
+  "tf": 16753,
+  "v1": 1611,
+  "slug_tf": "yudi-utomo-imardjoko",
+  "slug_v1": "yudi-utomo-imardjoko"
+ }
+}
