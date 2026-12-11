@@ -35,6 +35,11 @@ window.DTNTF = (() => {
     if (o && typeof o === 'object') {
       const h = {};
       for (const k in o) h[k] = untukV1(o[k], ganti);
+      // Bawaan padding kontainer: tf 10px, v1 30px.
+      if (h.elType === 'container') {
+        if (Array.isArray(h.settings)) h.settings = {};
+        if (!h.settings.padding) h.settings.padding = { unit: 'px', top: '10', right: '10', bottom: '10', left: '10', isLinked: true };
+      }
       if (typeof h.url === 'string' && h.url.includes('tf.ugm.ac.id/wp-content') && 'id' in h) h.id = '';
       return h;
     }
@@ -89,7 +94,8 @@ window.DTNTF = (() => {
         const data = JSON.stringify(isi.elements);
         if (coba) { hasil.push([k, 'siap']); continue; }
         // Cadangan di browser; kalau gagal disimpan, halaman tidak disentuh.
-        localStorage.setItem('__dtntf_cad_' + id, JSON.stringify(lama.meta));
+        // Dijalankan ulang dengan isi sama: cadangan asli jangan tertimpa.
+        if (lama.meta._elementor_data !== data) localStorage.setItem('__dtntf_cad_' + id, JSON.stringify(lama.meta));
         const meta = { _elementor_data: data, _elementor_edit_mode: 'builder' };
         if (isi.custom_css) meta._elementor_page_settings = Object.assign({}, Array.isArray(lama.meta._elementor_page_settings) ? {} : lama.meta._elementor_page_settings, { custom_css: isi.custom_css });
         await api('pages/' + id, { meta, template: 'elementor_header_footer' });
