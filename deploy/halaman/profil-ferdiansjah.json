@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7f8d227",
+   "id": "d7f6e337",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -76,7 +76,7 @@
      "elements": []
     },
     {
-     "id": "d7f8b338",
+     "id": "d7f6c448",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -359,7 +359,7 @@
        "isInner": false
       },
       {
-       "id": "d7f89449",
+       "id": "d7f6a559",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -768,7 +768,7 @@
            },
            "elements": [
             {
-             "id": "d7f26aac",
+             "id": "d7f24bbd",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -803,7 +803,7 @@
              },
              "elements": [
               {
-               "id": "d7f24bbd",
+               "id": "d7f22cce",
                "elType": "widget",
                "widgetType": "heading",
                "settings": {
@@ -898,7 +898,7 @@
              "isInner": false
             },
             {
-             "id": "d7f22cce",
+             "id": "d7f26aac",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -924,7 +924,7 @@
              },
              "elements": [
               {
-               "id": "d7f1d001",
+               "id": "d7f1b112",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -959,7 +959,7 @@
                },
                "elements": [
                 {
-                 "id": "d7f1b112",
+                 "id": "d7f19223",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -1127,7 +1127,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f19223",
+                 "id": "d7f1d001",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2187,657 +2187,11 @@
          "isInner": false
         },
         {
-         "id": "d7f75ef3",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "14",
-           "row": "14",
-           "isLinked": true,
-           "unit": "px",
-           "size": 14
-          },
-          "padding": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": true
-          },
-          "_title": "4. Organisasi profesi"
-         },
-         "elements": [
-          {
-           "id": "d7f72115",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "row",
-            "flex_align_items": "center",
-            "flex_gap": {
-             "column": "14",
-             "row": "14",
-             "isLinked": true,
-             "unit": "px",
-             "size": 14
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_title": "Judul: Organisasi profesi"
-           },
-           "elements": [
-            {
-             "id": "d7f6e337",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "width": {
-               "unit": "px",
-               "size": 44,
-               "sizes": []
-              },
-              "min_height": {
-               "unit": "px",
-               "size": 44,
-               "sizes": []
-              },
-              "flex_direction": "column",
-              "flex_justify_content": "center",
-              "flex_align_items": "center",
-              "background_background": "classic",
-              "background_color": "#C8E86D",
-              "border_radius": {
-               "unit": "px",
-               "top": "999",
-               "right": "999",
-               "bottom": "999",
-               "left": "999",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "0",
-               "right": "0",
-               "bottom": "0",
-               "left": "0",
-               "isLinked": true
-              },
-              "_flex_size": "none",
-              "_title": "Nomor 4"
-             },
-             "elements": [
-              {
-               "id": "d7f6c448",
-               "elType": "widget",
-               "widgetType": "heading",
-               "settings": {
-                "title": "4",
-                "header_size": "div",
-                "align": "center",
-                "title_color": "#073C64",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.0,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_text_transform": "none"
-               },
-               "elements": []
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f70226",
-             "elType": "widget",
-             "widgetType": "heading",
-             "settings": {
-              "title": "Organisasi profesi",
-              "header_size": "h2",
-              "align": "left",
-              "title_color": "#161616",
-              "typography_typography": "custom",
-              "typography_font_family": "Plus Jakarta Sans",
-              "typography_font_weight": "400",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 36,
-               "sizes": []
-              },
-              "typography_font_size_tablet": {
-               "unit": "px",
-               "size": 30,
-               "sizes": []
-              },
-              "typography_font_size_mobile": {
-               "unit": "px",
-               "size": 28,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.2,
-               "sizes": []
-              },
-              "typography_word_spacing": {
-               "unit": "px",
-               "size": 0,
-               "sizes": []
-              },
-              "typography_letter_spacing": {
-               "unit": "em",
-               "size": -0.02,
-               "sizes": []
-              },
-              "typography_text_transform": "none"
-             },
-             "elements": []
-            }
-           ],
-           "isInner": false
-          },
-          {
-           "id": "d7f74004",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "12",
-             "row": "12",
-             "isLinked": true,
-             "unit": "px",
-             "size": 12
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
-            "padding": {
-             "unit": "px",
-             "top": "24",
-             "right": "24",
-             "bottom": "24",
-             "left": "24",
-             "isLinked": true
-            },
-            "padding_mobile": {
-             "unit": "px",
-             "top": "20",
-             "right": "20",
-             "bottom": "20",
-             "left": "20",
-             "isLinked": true
-            },
-            "_title": "Kartu: Organisasi profesi"
-           },
-           "elements": [
-            {
-             "id": "d7f6a559",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "background_background": "classic",
-              "background_color": "#FFF6D6",
-              "border_border": "dashed",
-              "border_width": {
-               "unit": "px",
-               "top": "1",
-               "right": "1",
-               "bottom": "1",
-               "left": "1",
-               "isLinked": true
-              },
-              "border_color": "#D9B84A",
-              "border_radius": {
-               "unit": "px",
-               "top": "10",
-               "right": "10",
-               "bottom": "10",
-               "left": "10",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "10",
-               "right": "14",
-               "bottom": "10",
-               "left": "14",
-               "isLinked": false
-              },
-              "_title": "Placeholder (belum diisi)"
-             },
-             "elements": [
-              {
-               "id": "d7f6866a",
-               "elType": "widget",
-               "widgetType": "text-editor",
-               "settings": {
-                "editor": "<p><em>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</em></p>",
-                "text_color": "#7A5D00",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.55,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
-               },
-               "elements": []
-              }
-             ],
-             "isInner": false
-            }
-           ],
-           "isInner": false
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7f8566b",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "flex_direction": "column",
-          "flex_gap": {
-           "column": "14",
-           "row": "14",
-           "isLinked": true,
-           "unit": "px",
-           "size": 14
-          },
-          "padding": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": true
-          },
-          "_title": "5. Pengalaman kerjasama"
-         },
-         "elements": [
-          {
-           "id": "d7f8188d",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "row",
-            "flex_align_items": "center",
-            "flex_gap": {
-             "column": "14",
-             "row": "14",
-             "isLinked": true,
-             "unit": "px",
-             "size": 14
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_title": "Judul: Pengalaman kerjasama"
-           },
-           "elements": [
-            {
-             "id": "d7f7daaf",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "width": {
-               "unit": "px",
-               "size": 44,
-               "sizes": []
-              },
-              "min_height": {
-               "unit": "px",
-               "size": 44,
-               "sizes": []
-              },
-              "flex_direction": "column",
-              "flex_justify_content": "center",
-              "flex_align_items": "center",
-              "background_background": "classic",
-              "background_color": "#C8E86D",
-              "border_radius": {
-               "unit": "px",
-               "top": "999",
-               "right": "999",
-               "bottom": "999",
-               "left": "999",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "0",
-               "right": "0",
-               "bottom": "0",
-               "left": "0",
-               "isLinked": true
-              },
-              "_flex_size": "none",
-              "_title": "Nomor 5"
-             },
-             "elements": [
-              {
-               "id": "d7f7bbc0",
-               "elType": "widget",
-               "widgetType": "heading",
-               "settings": {
-                "title": "5",
-                "header_size": "div",
-                "align": "center",
-                "title_color": "#073C64",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 22,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 20,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.0,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": 0,
-                 "sizes": []
-                },
-                "typography_text_transform": "none"
-               },
-               "elements": []
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f7f99e",
-             "elType": "widget",
-             "widgetType": "heading",
-             "settings": {
-              "title": "Pengalaman kerjasama",
-              "header_size": "h2",
-              "align": "left",
-              "title_color": "#161616",
-              "typography_typography": "custom",
-              "typography_font_family": "Plus Jakarta Sans",
-              "typography_font_weight": "400",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 36,
-               "sizes": []
-              },
-              "typography_font_size_tablet": {
-               "unit": "px",
-               "size": 30,
-               "sizes": []
-              },
-              "typography_font_size_mobile": {
-               "unit": "px",
-               "size": 28,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.2,
-               "sizes": []
-              },
-              "typography_word_spacing": {
-               "unit": "px",
-               "size": 0,
-               "sizes": []
-              },
-              "typography_letter_spacing": {
-               "unit": "em",
-               "size": -0.02,
-               "sizes": []
-              },
-              "typography_text_transform": "none"
-             },
-             "elements": []
-            }
-           ],
-           "isInner": false
-          },
-          {
-           "id": "d7f8377c",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "12",
-             "row": "12",
-             "isLinked": true,
-             "unit": "px",
-             "size": 12
-            },
-            "background_background": "classic",
-            "background_color": "#FFFFFF",
-            "border_border": "solid",
-            "border_width": {
-             "unit": "px",
-             "top": "1",
-             "right": "1",
-             "bottom": "1",
-             "left": "1",
-             "isLinked": true
-            },
-            "border_color": "#E3E3E3",
-            "border_radius": {
-             "unit": "px",
-             "top": "16",
-             "right": "16",
-             "bottom": "16",
-             "left": "16",
-             "isLinked": true
-            },
-            "padding": {
-             "unit": "px",
-             "top": "24",
-             "right": "24",
-             "bottom": "24",
-             "left": "24",
-             "isLinked": true
-            },
-            "padding_mobile": {
-             "unit": "px",
-             "top": "20",
-             "right": "20",
-             "bottom": "20",
-             "left": "20",
-             "isLinked": true
-            },
-            "_title": "Kartu: Pengalaman kerjasama"
-           },
-           "elements": [
-            {
-             "id": "d7f79cd1",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "background_background": "classic",
-              "background_color": "#FFF6D6",
-              "border_border": "dashed",
-              "border_width": {
-               "unit": "px",
-               "top": "1",
-               "right": "1",
-               "bottom": "1",
-               "left": "1",
-               "isLinked": true
-              },
-              "border_color": "#D9B84A",
-              "border_radius": {
-               "unit": "px",
-               "top": "10",
-               "right": "10",
-               "bottom": "10",
-               "left": "10",
-               "isLinked": true
-              },
-              "padding": {
-               "unit": "px",
-               "top": "10",
-               "right": "14",
-               "bottom": "10",
-               "left": "14",
-               "isLinked": false
-              },
-              "_title": "Placeholder (belum diisi)"
-             },
-             "elements": [
-              {
-               "id": "d7f77de2",
-               "elType": "widget",
-               "widgetType": "text-editor",
-               "settings": {
-                "editor": "<p><em>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</em></p>",
-                "text_color": "#7A5D00",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 14,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.55,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                }
-               },
-               "elements": []
-              }
-             ],
-             "isInner": false
-            }
-           ],
-           "isInner": false
-          }
-         ],
-         "isInner": false
-        },
-        {
-         "id": "d7f8755a",
+         "id": "d7f6866a",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
-          "html": "<div class=\"dtntf-kt kt-data\" data-mode=\"luaran\" data-base=\"https://chilmion.github.io/dtntf-publikasi/data\" data-slug=\"ferdiansjah\" data-tampil=\"statistik,grafik,metrik\">\n  <div class=\"kt-memuat\">Memuat daftar publikasi…</div>\n</div>",
+          "html": "<div class=\"dtntf-kt kt-data\" data-mode=\"luaran\" data-start=\"4\" data-base=\"https://chilmion.github.io/dtntf-publikasi/data\" data-slug=\"ferdiansjah\" data-tampil=\"statistik,grafik,metrik\">\n  <div class=\"kt-memuat\">Memuat daftar publikasi…</div>\n</div>",
           "_title": "Daftar Publikasi Otomatis (SINTA)"
          },
          "elements": []

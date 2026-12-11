@@ -341,7 +341,7 @@
      },
      "elements": [
       {
-       "id": "d63b66d",
+       "id": "38de8d3",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -403,11 +403,615 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "_title": "SOP Kerja Praktik (2026)"
        },
        "elements": [
         {
-         "id": "7f532b6",
+         "id": "e60c8f0",
+         "elType": "widget",
+         "settings": {
+          "title": "SOP Kerja Praktik (2026)",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.22,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "heading"
+        },
+        {
+         "id": "5b0028e",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Prosedur pelaksanaan kegiatan kerja praktik mahasiswa DTNTF, mulai dari pengajuan hingga laporan.</p>",
+          "text_color": "#636363",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "b11a103",
+         "elType": "widget",
+         "settings": {
+          "text": "Lihat SOP",
+          "link": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/08/POS-Kegiatan-Kerja-Praktik-DTNTF-2026-Final.pdf",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "rgba(0,0,0,0)",
+          "button_text_color": "#073C64",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "2",
+           "bottom": "2",
+           "left": "2",
+           "isLinked": true
+          },
+          "border_color": "#073C64",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "600"
+         },
+         "elements": [],
+         "widgetType": "button"
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "fb36b34",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_title": "SOP Magang Industri (4 SKS)"
+       },
+       "elements": [
+        {
+         "id": "6da7083",
+         "elType": "widget",
+         "settings": {
+          "title": "SOP Magang Industri (4 SKS)",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.22,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "heading"
+        },
+        {
+         "id": "8a77104",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Prosedur pelaksanaan program magang industri berbobot 4 SKS bagi mahasiswa DTNTF.</p>",
+          "text_color": "#636363",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "10083f2",
+         "elType": "widget",
+         "settings": {
+          "text": "Lihat SOP",
+          "link": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Pelaksanaan-Magang-Industri-DTNTF-Final.pdf",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "rgba(0,0,0,0)",
+          "button_text_color": "#073C64",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "2",
+           "bottom": "2",
+           "left": "2",
+           "isLinked": true
+          },
+          "border_color": "#073C64",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "600"
+         },
+         "elements": [],
+         "widgetType": "button"
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "8fa509b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_title": "SOP Magang Non SKS"
+       },
+       "elements": [
+        {
+         "id": "7c393fa",
+         "elType": "widget",
+         "settings": {
+          "title": "SOP Magang Non SKS",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.22,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "heading"
+        },
+        {
+         "id": "f1e6218",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Prosedur pengajuan dan pelaksanaan kegiatan magang non-SKS mahasiswa DTNTF.</p>",
+          "text_color": "#636363",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "30ede03",
+         "elType": "widget",
+         "settings": {
+          "text": "Lihat SOP",
+          "link": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Pelaksanaan-Magang-Non-SKS-DTNTF-Final.pdf",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "rgba(0,0,0,0)",
+          "button_text_color": "#073C64",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "2",
+           "bottom": "2",
+           "left": "2",
+           "isLinked": true
+          },
+          "border_color": "#073C64",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "600"
+         },
+         "elements": [],
+         "widgetType": "button"
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "a0d6803",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_title": "SOP Tugas Akhir"
+       },
+       "elements": [
+        {
+         "id": "0db8370",
          "elType": "widget",
          "settings": {
           "title": "SOP Tugas Akhir",
@@ -444,14 +1048,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP Tugas Akhir</h3>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
-         "id": "8aab460",
+         "id": "36c4c7a",
          "elType": "widget",
          "settings": {
-          "editor": "<p>Prosedur pelaksanaan tugas akhir mahasiswa, dari pengajuan topik sampai ujian.</p>",
+          "editor": "<p>Prosedur pelaksanaan tugas akhir mahasiswa, dari pengajuan topik hingga ujian pendadaran.</p>",
           "text_color": "#636363",
           "align": "left",
           "typography_typography": "custom",
@@ -484,17 +1087,16 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Prosedur pelaksanaan tugas akhir mahasiswa, dari pengajuan topik sampai ujian.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
-         "id": "d8ddeba",
+         "id": "0051fc8",
          "elType": "widget",
          "settings": {
           "text": "Lihat SOP",
           "link": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/07/SOP-2022-07-15-Tugas-Akhir-Final.pdf",
-           "is_external": "",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           },
@@ -537,14 +1139,13 @@
           "typography_font_weight": "600"
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
         }
        ],
        "isInner": false
       },
       {
-       "id": "f8ba066",
+       "id": "cdc531f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -606,214 +1207,12 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "_title": "SOP Penulisan Skripsi"
        },
        "elements": [
         {
-         "id": "d848fae",
-         "elType": "widget",
-         "settings": {
-          "title": "SOP Kerja Praktek",
-          "header_size": "h3",
-          "align": "left",
-          "title_color": "#161616",
-          "typography_typography": "custom",
-          "typography_font_family": "Plus Jakarta Sans",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 22,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 22,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 20,
-           "sizes": []
-          },
-          "typography_font_weight": "500",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "px",
-           "size": -0.22,
-           "sizes": []
-          }
-         },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP Kerja Praktek</h3>\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "5dabc95",
-         "elType": "widget",
-         "settings": {
-          "editor": "<p>Prosedur pelaksanaan kerja praktek mahasiswa, dari pengajuan sampai laporan.</p>",
-          "text_color": "#636363",
-          "align": "left",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.6,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Prosedur pelaksanaan kerja praktek mahasiswa, dari pengajuan sampai laporan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "075305d",
-         "elType": "widget",
-         "settings": {
-          "text": "Lihat SOP",
-          "link": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/07/SOP-KP-2022.pdf",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "align": "left",
-          "background_color": "rgba(0,0,0,0)",
-          "button_text_color": "#073C64",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "2",
-           "right": "2",
-           "bottom": "2",
-           "left": "2",
-           "isLinked": true
-          },
-          "border_color": "#073C64",
-          "border_radius": {
-           "unit": "px",
-           "top": "999",
-           "right": "999",
-           "bottom": "999",
-           "left": "999",
-           "isLinked": true
-          },
-          "text_padding": {
-           "unit": "px",
-           "top": "14",
-           "right": "28",
-           "bottom": "14",
-           "left": "28",
-           "isLinked": false
-          },
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_weight": "600"
-         },
-         "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-        }
-       ],
-       "isInner": false
-      },
-      {
-       "id": "b24e040",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "flex_gap": {
-         "unit": "px",
-         "column": "12",
-         "row": "12",
-         "isLinked": true,
-         "size": 12
-        },
-        "padding": {
-         "unit": "px",
-         "top": "28",
-         "right": "28",
-         "bottom": "28",
-         "left": "28",
-         "isLinked": false
-        },
-        "padding_mobile": {
-         "unit": "px",
-         "top": "22",
-         "right": "20",
-         "bottom": "22",
-         "left": "20",
-         "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-         "unit": "px",
-         "top": "16",
-         "right": "16",
-         "bottom": "16",
-         "left": "16",
-         "isLinked": true
-        },
-        "border_border": "solid",
-        "border_width": {
-         "unit": "px",
-         "top": "1",
-         "right": "1",
-         "bottom": "1",
-         "left": "1",
-         "isLinked": true
-        },
-        "border_color": "#E3E3E3",
-        "width": {
-         "unit": "%",
-         "size": 31.17,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 48.18,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
-       },
-       "elements": [
-        {
-         "id": "d90ec00",
+         "id": "2ed463c",
          "elType": "widget",
          "settings": {
           "title": "SOP Penulisan Skripsi",
@@ -850,14 +1249,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP …</h3>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
-         "id": "55e8a4f",
+         "id": "508cb9a",
          "elType": "widget",
          "settings": {
-          "editor": "<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Prosedur penulisan skripsi mahasiswa.</p>\t\t\t\t\t\t\t\t</div>",
+          "editor": "<p>Prosedur dan ketentuan tata tulis penyusunan naskah skripsi mahasiswa DTNTF.</p>",
           "text_color": "#636363",
           "align": "left",
           "typography_typography": "custom",
@@ -890,17 +1288,16 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Deskripsi SOP akan ditambahkan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
-         "id": "85de363",
+         "id": "8639fbc",
          "elType": "widget",
          "settings": {
           "text": "Lihat SOP",
           "link": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/07/SOP-penulisan-skripsi-2022.pdf",
-           "is_external": "",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           },
@@ -943,14 +1340,13 @@
           "typography_font_weight": "600"
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
         }
        ],
        "isInner": false
       },
       {
-       "id": "1c62a72",
+       "id": "27b031f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1012,11 +1408,12 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "_title": "SOP Yudisium"
        },
        "elements": [
         {
-         "id": "8d92e03",
+         "id": "719a45a",
          "elType": "widget",
          "settings": {
           "title": "SOP Yudisium",
@@ -1053,14 +1450,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP …</h3>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
-         "id": "67b3576",
+         "id": "6b76221",
          "elType": "widget",
          "settings": {
-          "editor": "<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Prosedur pelaksanaan yudisium mahasiswa DTNTF.</p>\t\t\t\t\t\t\t\t</div>",
+          "editor": "<p>Prosedur pendaftaran dan pelaksanaan yudisium kelulusan mahasiswa DTNTF.</p>",
           "text_color": "#636363",
           "align": "left",
           "typography_typography": "custom",
@@ -1093,17 +1489,16 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Deskripsi SOP akan ditambahkan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
-         "id": "bc120f3",
+         "id": "9aa5dc0",
          "elType": "widget",
          "settings": {
           "text": "Lihat SOP",
           "link": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/07/SOP-yudisium-DTNTF-2022.pdf",
-           "is_external": "",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           },
@@ -1146,14 +1541,13 @@
           "typography_font_weight": "600"
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
         }
        ],
        "isInner": false
       },
       {
-       "id": "8509f1e",
+       "id": "7058829",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1215,11 +1609,12 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "_title": "SOP Pengecekan IPK dan CPL"
        },
        "elements": [
         {
-         "id": "73a0526",
+         "id": "aa610fa",
          "elType": "widget",
          "settings": {
           "title": "SOP Pengecekan IPK dan CPL",
@@ -1256,14 +1651,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP …</h3>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
-         "id": "cea03a5",
+         "id": "49b8374",
          "elType": "widget",
          "settings": {
-          "editor": "<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Prosedur pengecekan IPK dan capaian pembelajaran lulusan (CPL).</p>\t\t\t\t\t\t\t\t</div>",
+          "editor": "<p>Prosedur pengecekan pemenuhan persyaratan IPK dan capaian pembelajaran lulusan (CPL).</p>",
           "text_color": "#636363",
           "align": "left",
           "typography_typography": "custom",
@@ -1296,17 +1690,16 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Deskripsi SOP akan ditambahkan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
-         "id": "835d1a6",
+         "id": "6a16129",
          "elType": "widget",
          "settings": {
           "text": "Lihat SOP",
           "link": {
            "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/09/SOP-2020-05-Pengecekan-IPK-dan-CPL-2020-11-27-V4.pdf",
-           "is_external": "",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           },
@@ -1349,14 +1742,13 @@
           "typography_font_weight": "600"
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
         }
        ],
        "isInner": false
       },
       {
-       "id": "31dfdf0",
+       "id": "69df5d5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1418,14 +1810,15 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "_title": "SOP Surat Bebas Laboratorium DTNTF"
        },
        "elements": [
         {
-         "id": "ca4b588",
+         "id": "33284b5",
          "elType": "widget",
          "settings": {
-          "title": "SOP Bebas Fasilitas Laboratorium TEN",
+          "title": "SOP Surat Bebas Laboratorium DTNTF",
           "header_size": "h3",
           "align": "left",
           "title_color": "#161616",
@@ -1459,14 +1852,13 @@
           }
          },
          "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">SOP …</h3>\t\t\t\t</div>\n\t\t"
+         "widgetType": "heading"
         },
         {
-         "id": "41fbce9",
+         "id": "5e69fdc",
          "elType": "widget",
          "settings": {
-          "editor": "<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<p>Prosedur bebas fasilitas Laboratorium Teknologi Energi Nuklir.</p>\t\t\t\t\t\t\t\t</div>",
+          "editor": "<p>Prosedur pengajuan surat bebas fasilitas laboratorium di lingkungan DTNTF.</p>",
           "text_color": "#636363",
           "align": "left",
           "typography_typography": "custom",
@@ -1499,17 +1891,16 @@
           }
          },
          "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Deskripsi SOP akan ditambahkan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "text-editor"
         },
         {
-         "id": "26cd4a9",
+         "id": "247cce3",
          "elType": "widget",
          "settings": {
           "text": "Lihat SOP",
           "link": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/12/Rev5_SOP-Bebas-Fasilitas-lab-TEN-2025-Final.pdf",
-           "is_external": "",
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Surat-Bebas-Fasilitas-Laboratorium-DTNTF-Final.pdf",
+           "is_external": "on",
            "nofollow": "",
            "custom_attributes": ""
           },
@@ -1552,8 +1943,208 @@
           "typography_font_weight": "600"
          },
          "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-size-sm\" role=\"button\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lihat SOP</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "widgetType": "button"
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "71d54af",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": false
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "20",
+         "bottom": "22",
+         "left": "20",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "border_color": "#E3E3E3",
+        "width": {
+         "unit": "%",
+         "size": 31.17,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.18,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_title": "SOP Ujian (UTS/UAS) Susulan"
+       },
+       "elements": [
+        {
+         "id": "c16761f",
+         "elType": "widget",
+         "settings": {
+          "title": "SOP Ujian (UTS/UAS) Susulan",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "500",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -0.22,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "heading"
+        },
+        {
+         "id": "bbabecf",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Prosedur pengajuan dan pelaksanaan ujian tengah/akhir semester (UTS/UAS) susulan mahasiswa.</p>",
+          "text_color": "#636363",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "d4c9f0f",
+         "elType": "widget",
+         "settings": {
+          "text": "Lihat SOP",
+          "link": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Pelaksanaan-Ujian-Susulan-DTNTF-Final.pdf",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "rgba(0,0,0,0)",
+          "button_text_color": "#073C64",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "2",
+           "bottom": "2",
+           "left": "2",
+           "isLinked": true
+          },
+          "border_color": "#073C64",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "28",
+           "bottom": "14",
+           "left": "28",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "600"
+         },
+         "elements": [],
+         "widgetType": "button"
         }
        ],
        "isInner": false
