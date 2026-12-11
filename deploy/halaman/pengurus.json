@@ -1445,7 +1445,7 @@
            "elType": "widget",
            "settings": {
             "image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/01/Formal-LatarPutih-1024x1018.jpg",
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dosen-gea-oswah-fatah-parikesit-seragam.jpg",
              "id": "",
              "alt": "Dr. Gea Oswah Fatah Parikesit, S.T., M.Sc."
             },
@@ -1491,8 +1491,7 @@
             "object-position": "center 12%"
            },
            "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2022/01/Formal-LatarPutih-1024x1018.jpg\" title=\"\" alt=\"Dr. Gea Oswah Fatah Parikesit, S.T., M.Sc.\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "widgetType": "image"
           },
           {
            "id": "d7f41bbe",
