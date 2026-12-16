@@ -264,7 +264,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Perjalanan jurusan dari kerja sama UGM dan BATAN pada 1974 hingga pengembangan program sarjana, magister, dan kerja sama global saat ini.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -567,7 +567,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Kerja sama UGM dan BATAN</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -705,7 +705,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Kurikulum dan gedung baru</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -843,7 +843,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Alih jalur dan kurikulum baru</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -981,7 +981,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Lahirnya Teknik Fisika</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1210,7 +1210,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Departemen dan akreditasi</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1348,7 +1348,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Kerja sama yang makin luas</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1740,7 +1740,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>UGM dan Badan Tenaga Atom Nasional (BATAN) menjalin Kerjasama Induk pada tanggal 5 Desember 1974 yang kemudian diperpanjang pada 22 Februari 1978.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1945,7 +1945,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Soetojo Tjokrodihardjo selaku Dekan Fakultas Teknik UGM bersama Prof. A. Baiquni, M.Sc., Ph.D selaku Direktur Jenderal BATAN secara resmi membuka Jurusan Teknik Nuklir.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2150,7 +2150,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Fakultas Teknik UGM memutuskan untuk menyelenggarakan Program Pendidikan S-1 Teknik Nuklir melalui proyek PERINTIS I.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2539,7 +2539,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Kurikulum 1981 berjalan sekitar 2 tahun hingga 1983. Setelah itu diterapkan Kurikulum 1983 yang ditetapkan oleh Konsorium Ilmu Pengetahuan dan Teknologi.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2744,7 +2744,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Kerjasama yang dimaksud adalah dalam bentuk hibah alat lab dan pembiayaan studi lanjut dan riset.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2949,7 +2949,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Pada tahun 1993, semua kegiatan dipindahkan dari Sekip ke gedung baru yang terletak di Jalan Grafika 2. Mulai saat itu, laboratorium dilengkapi dengan mendirikan Lab. Radiokimia dan Lab. Kimia Terapan, Lab. Komputasi, dan Lab. Elektronika Nuklir.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3338,7 +3338,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Setelah diterapkan selama 12 tahun sejak 1983, kurikulum diperbarui dan diterapkan mulai Tahun Akademik 1996/1997. Diharapkan kurikulum baru tersebut dapat menyesuaikan perkembangan teknologi nuklir pada skala nasional dan internasional.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3543,7 +3543,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Jurusan Teknik Nuklir Fakultas Teknik UGM menyelenggarakan pendidikan program alih jalur D3 Pendidikan Ahli Teknik Nuklir (PATN - S1 Teknik Nuklir) dengan penekanan minat Teknik Akselerator Nuklir. Program ini merupakan peningkatan program kerjasama dengan BATAN.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3748,7 +3748,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Jurusan Teknik Nuklir bekerjasama dengan Departemen Kesehatan RI melaksanakan program alih jalur D3 Teknik Elektro Medik - S1 Teknik Nuklir dengan penekanan minat Instrumentasi Medik.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4137,7 +4137,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Memasuki tahun akademik 1998/1999, Jurusan Teknik Nuklir memiliki 2 (dua) program studi, yakni Program Studi Teknik Nuklir dan Program Studi Fisika Teknik. Sementara itu nama Jurusan telah diproses untuk diubah menjadi Jurusan Teknik Fisika, dan mulai diberlakukan sejak tanggal 25 Juni 2001.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4342,7 +4342,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Jurusan Teknik Fisika Fakultas Teknik UGM mulai menyelenggarakan program pendidikan Magister Rekayasa Keselamatan Industri (MRKI). Dalam tahun akademik yang sama, dilakukan perubahan kurikulum yang mendasar dengan beban mahasiswa dari 154 SKS menjadi 144 SKS dalam 8 (delapan) semester.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4547,7 +4547,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Pada tahun 2014, Program Studi Teknik Nuklir resmi termasuk dalam International Nuclear Security Education Network (INSEN) yang digagas oleh International Atomic Energy Agency (IAEA). Selain itu, diselenggarakan Konferensi Internasional ASTECHNOVA yang meningkatkan kerjasama dengan NAMCSSTC.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4936,7 +4936,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Pada tahun 2016, UGM melakukan perubahan struktur organisasi dan tata kelola fakultas berdasar Peraturan Rektor No. 809/P/SK/HT/2015. Seiring dengan perubahan tersebut, nama Jurusan Teknik Fisika berubah menjadi Departemen Teknik Nuklir dan Teknik Fisika.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -5141,7 +5141,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Surat Keputusan Rektor Universitas Gadjah Mada No. 515/UN1.P.1/SK/HUKOR/2016 tertanggal 15 Februari 2016 tentang ijin operasional Program Studi Magister Teknik Fisika di Universitas Gadjah Mada.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -5346,7 +5346,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Pada 2021, DTNTF mendapatkan visitasi dari IABEE dan berdasarkan hasil evaluasi, status Prodi Teknik Nuklir dan Teknik Fisika terakreditasi IABEE secara penuh.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -5735,7 +5735,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Melebarkan kerja sama dengan perusahaan dan universitas di tingkat nasional maupun global.</p>",
-            "text_color": "#4A4A4A",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

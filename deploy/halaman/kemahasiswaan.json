@@ -57,7 +57,7 @@
      "elType": "widget",
      "settings": {
       "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Kemahasiswaan dan Alumni",
-      "text_color": "rgba(255,255,255,0.8)",
+      "text_color": "#FFFFFF",
       "align": "left",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -279,7 +279,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Prestasi dan kabar mahasiswa Departemen Teknik Nuklir dan Teknik Fisika.</p>",
-        "text_color": "#333333",
+        "text_color": "#161616",
         "align": "left",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -576,7 +576,7 @@
       "ekit_blog_posts_meta_color_normal": "#FFFFFF",
       "ekit_blog_posts_title_hover_color": "#C8E86D",
       "ekit_blog_posts_btn_hover_color": "#C8E86D",
-      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#636363!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
+      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#161616!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
      },
      "elements": [],
      "widgetType": "elementskit-blog-posts",
@@ -690,7 +690,7 @@
        "elType": "widget",
        "settings": {
         "editor": "Prestasi mahasiswa dan kabar alumni departemen.",
-        "text_color": "#333333",
+        "text_color": "#161616",
         "align": "left",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -987,7 +987,7 @@
       "ekit_blog_posts_meta_color_normal": "#FFFFFF",
       "ekit_blog_posts_title_hover_color": "#C8E86D",
       "ekit_blog_posts_btn_hover_color": "#C8E86D",
-      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#636363!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
+      "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#161616!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
      },
      "elements": [],
      "widgetType": "elementskit-blog-posts",

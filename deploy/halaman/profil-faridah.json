@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm/\" style=\"color:#073C64;text-decoration:none\">Dosen Tetap</a> › Faridah</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -496,7 +496,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Prof., Ir., S.T., M.Sc., Dr.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -810,7 +810,7 @@
                 "title": "Nama lengkap",
                 "header_size": "span",
                 "align": "left",
-                "title_color": "#636363",
+                "title_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "600",
@@ -966,7 +966,7 @@
                   "title": "Bidang kepakaran",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -1088,7 +1088,7 @@
                   "title": "Email",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -3730,7 +3730,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2025 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -3948,7 +3948,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2025 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4166,7 +4166,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2024–sekarang · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4384,7 +4384,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2023–2024 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4602,7 +4602,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2021–2023 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4820,7 +4820,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2020–2021 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5038,7 +5038,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2020–2022 · Pengalaman Profesional</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5256,7 +5256,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2025–2027 · Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5474,7 +5474,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2025 · Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5692,7 +5692,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2024 · Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5989,7 +5989,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2023–2024 · Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -6207,7 +6207,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2021–2022 · Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -6425,7 +6425,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2018–2020 · Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",

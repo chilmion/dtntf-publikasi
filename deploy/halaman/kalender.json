@@ -530,7 +530,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>Jadwal kegiatan akademik semester gasal dan genap.</p>",
-              "text_color": "#5B6670",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",

@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/kbk-v2/\" style=\"color:#073C64;text-decoration:none\">KBK</a> › Instrumentasi</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -455,7 +455,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Instrumentasi 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap bidang keilmuan.</p><p>Penelitian pada Sub-KBK Sistem Cerdas dan Tertanam diarahkan pada penguatan teknologi dasar instrumentasi, khususnya sensor, sistem tertanam, komunikasi nirkabel, dan kecerdasan artifisial, serta integrasi teknologi tersebut dalam sistem cerdas pada berbagai bidang aplikasi.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -575,7 +575,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p style=\"text-align:center\">Gambar 2.21. Peta Jalan Penelitian KBK Instrumentasi 2026–2031 · <em>Klik gambar untuk memperbesar</em></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -739,7 +739,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Bidang keilmuan aktif</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -883,7 +883,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Sistem Instrumentasi, Otomasi Proses, Sistem Cerdas dan Tertanam</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1114,7 +1114,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Klik judul riset unggulan di bawah untuk melihat deskripsi, penanggung jawab, peta jalan penelitian, serta capaian riset.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1357,7 +1357,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Berbagai permasalahan lingkungan, seperti pencemaran udara dan air, pengelolaan sampah, ketidakpastian cuaca, banjir, dan paparan radiasi, memerlukan dukungan teknologi instrumentasi untuk pemantauan, deteksi dini, dan pengambilan keputusan. Karena itu, instrumentasi yang andal, terjangkau, dan mudah dioperasikan menjadi penting. Sejak 2018, berbagai prototipe instrumentasi lingkungan telah dikembangkan, antara lain sistem pemantauan cuaca, kualitas udara dan air, pengelolaan sampah, emisi gas, kebencanaan, dan kondisi lingkungan binaan, serta deteksi kebocoran jaringan perpipaan.</p><p>Peta jalan penelitian (Gambar 2.22) diawali pada periode 2018–2025 dengan pengembangan berbagai prototipe instrumentasi lingkungan. Periode 2026–2027 difokuskan pada penyempurnaan prototipe, peningkatan keandalan perangkat, dan pengembangan teknologi siap terap sesuai kebutuhan masyarakat dan industri. Periode 2028–2029 diarahkan pada integrasi sistem, implementasi teknologi, validasi kinerja pada lingkungan operasional, serta evaluasi manfaat dan dampak penerapan. Periode 2030–2031 berfokus pada standardisasi produk, efisiensi biaya produksi, dan pengembangan model bisnis, serta perluasan hilirisasi dan komersialisasi melalui kemitraan dengan masyarakat, pemerintah, dan industri.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1450,7 +1450,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.22. Peta Jalan Penelitian Instrumentasi Lingkungan · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1533,7 +1533,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Bangunan merupakan salah satu penyumbang emisi gas rumah kaca yang signifikan, terutama akibat konsumsi energi untuk memenuhi kenyamanan termal dan visual penghuni. Upaya menuju Zero Energy Building memerlukan Building Energy Management System (BEMS) yang mampu memantau, memprediksi, dan mengoptimalkan konsumsi energi secara real-time. Namun, penerapan BEMS masih menghadapi tantangan berupa banyaknya sensor yang dibutuhkan, tingginya biaya instalasi, dan terbatasnya kemampuan prediktif.</p><p>Untuk menjawab tantangan tersebut, penelitian ini mengembangkan BEMS berbasis soft sensor dan Artificial Intelligence (AI) dengan mengintegrasikan tiga aspek utama, yaitu kondisi lingkungan dalam ruang, kenyamanan penghuni, dan konsumsi energi. Inovasi yang dikembangkan meliputi soft sensor untuk mengurangi kebutuhan sensor fisik, sensor kenyamanan berbasis sinyal fisiologis untuk pemantauan kenyamanan secara real-time, AI untuk pemodelan prediktif dan optimalisasi energi, serta Virtual Reality (VR) untuk visualisasi dan pemantauan bangunan secara interaktif. Tahapan pengembangannya disajikan pada Gambar 2.23.</p><p>Peta jalan penelitian BEMS diawali pada periode 2018–2022 dengan pengembangan perangkat dan metode pengukuran, optimalisasi penempatan sensor, dan komunikasi data untuk BEMS tropis. Periode 2023–2025 berfokus pada pengembangan soft sensor termal dan visual, AI, smart switch, smart controller, dan sensor kenyamanan berbasis sinyal fisiologis. Periode 2026–2027 diarahkan pada pengembangan BEMS berbasis soft sensor–AI, sistem manajemen energi cerdas, BEMS berbasis VR, dan hilirisasi teknologi. Periode 2028–2029 berfokus pada optimalisasi BEMS yang adaptif terhadap okupansi dan fleksibilitas fungsi ruang, serta integrasi sistem manajemen energi bangunan menuju Zero Energy Building (ZEB). Periode 2030–2031 diarahkan pada validasi dan standardisasi BEMS, peningkatan keandalan, interoperabilitas, dan skalabilitas, serta penguatan hilirisasi melalui perluasan penerapan, penyempurnaan produk, dan kemitraan industri.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1626,7 +1626,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.23. Peta Jalan Penelitian BEMS Berbasis Soft Sensor dan AI · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1674,7 +1674,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Pengembangan Sistem Manajemen Energi Bangunan Near Zero-Energy Berbasis Teknologi Digital Twin-Virtual Reality dan Artificial Intelligence</strong><br>2025 – 2027 · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</li><li><strong>Pengembangan Prototipe Kontrol Cerdas Pencahayaan Ruang berbasis Teknologi Soft Sensor untuk Sistem Managemen Energi Bangunan</strong><br>2025 · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</li><li><strong>Prototipe Sistem Monitoring dan Kontrol Multi-Parameter untuk Bangunan Hijau Berbasis Teknologi Cerdas</strong><br>2024 · Kementerian Pendidikan Tinggi, Sains, dan Teknologi</li><li><strong>Penerapan Teknologi Soft Sensor Pada Sistem Manajemen Performansi Indoor Environment Quality (IEQ) dan Hemat Energi Untuk Bangunan Tropis</strong><br>2023 – 2024 · Kementerian Riset Teknologi Dan Pendidikan Tinggi</li><li><strong>Sistem Pendukung Tata Kelola Lingkungan Sehat dalam Bangunan Hemat Energi di Iklim Tropis</strong><br>2021 – 2022 · Kementerian Riset Teknologi Dan Pendidikan Tinggi</li><li><strong>Pola Persebaran Kuantitatif Kenyamanan Huni Bangunan di Indonesia sebagai Respon Kondisi Geografis Wilayah</strong><br>2018 – 2020 · Kementerian Riset Teknologi Dan Pendidikan Tinggi</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1722,7 +1722,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Sistem Evaluasi Kenyamanan Termal Lingkungan Ruang Huni Berbasis Kontrol Hierarkis dan Sinkronisasi Data</strong><br>Paten P00202003280 · 2026</li><li><strong>Sistem Monitor Bangunan Sehat Berbasis Kualitas Udara Dalam Ruangan, Kadar Karbon Dioksida, Volume Dan Arah Aliran Udara</strong><br>Paten IDP000101727 · 2026</li><li><strong>Antenna Omnidirectional Frekuensi Uhv 915-923 Mhz Gain Tinggi Sebagai Gerbang Komunikasi Data Darurat Kebencanaan Non-Provider Seluler</strong><br>Paten Sederhana IDS000012039 · 2026</li><li><strong>Antenna Directional Frekuensi Uhv 920 Mhz Gain Tinggi Sebagai Gerbang Komunikasi Data Darurat Kebencanaan Daerah Remote</strong><br>Paten Sederhana IDS000013234 · 2026</li><li><strong>Timbangan Sampah Digital IoT dengan Algoritma Cerdas untuk Pelacakan dan Pemilahan Limbah</strong><br>Paten Sederhana IDS000013246 · 2026</li><li><strong>Sistem Uji Kualitas Serat Alami Berbasis Uji Tarik dengan Rangkaian Strain Gauge</strong><br>Paten IDP000097695 · 2025</li><li><strong>Sistem Pemantau dan Pemetaan Intensitas Sumber Cahaya Natural untuk Tata Cahaya di Dalam Ruangan</strong><br>Paten Sederhana IDS000007336 · 2023</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1770,7 +1770,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Faridah, F., Wijaya, D., Hadi, A. N., Pratama, T. O., Irhab, M. F., Ridwan, M. K., &amp; Putra, S. S. Data-driven indoor thermal comfort monitoring system based on soft sensors in the tropics. Science and Technology for the Built Environment, 32(10), 1417–1435, 2026. <a href=\"https://doi.org/10.1080/23744731.2026.2707451\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Faridah, F., Wijaya, D.D., Hadi, A.N., Alexander, M.I., Pratama, T.O., Luckyarno, Y.F., Budiarto, R., Sunarno, S., Azvi, M.K., &amp; Prakasa, D.F. Adaptive daylight-linked lighting control system: Integrating spatial daylight factor and real-time sensing. Building Services Engineering Research &amp; Technology, 47, 795 – 819, 2026. DOI:10.1177/01436244261463526 <a href=\"https://doi.org/10.1177/01436244261463526\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Sari H.K., Faridah, Wibirama S., Sunarno, Suroso D.J. PPG-ECG Validation of a 25 Hz Board-Level Photoplethysmography Sensor for Future Thermal Comfort Experiments Under Resting Low-Motion Conditions, Journal Europeen des Systemes Automatises, 59 (6), pp. 1811 - 1821, 2026.DOI: 10.18280/jesa.590625 <a href=\"https://doi.org/10.18280/jesa.590625\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Setiawan, F., Faridah, Budiarto, R., Pratama, T.O., Wijaya, R., Prakoso, A.B. (2026). Enhancing Zero-Energy Building Performance Through IoT-Based Renewable Energy Monitoring: A Quantitative Analysis. In: Mendonça, P., Wang, Y. (eds) Innovation in Green Building and Infrastructure. ICoGB 2024. Sustainable Civil Infrastructures. Springer, Cham. <a href=\"https://doi.org/10.1007/978-3-032-14648-9_36\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Sobirin, I. et al. (2026). Design and Construction of Measurement Device for Ventilation Rate and Airflow Direction in Living Space. In: Mendonça, P., Wang, Y. (eds) Innovation in Green Building and Infrastructure. ICoGB 2024. Sustainable Civil Infrastructures. Springer, Cham. <a href=\"https://doi.org/10.1007/978-3-032-14648-9_35\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Faridah, Utami S.S., Wijaya D.D.A., Yanti R.J., Putra W.S., Adrian B.. \"An indoor airflow distribution predictor using machine learning for a real-time healthy Building monitoring system in the tropics\", Building Services Engineering Research and Technology, 45(3), pp. 293 – 315, 2024. DOI: 10.1177/01436244241231354. <a href=\"https://doi.org/10.1177/01436244241231354\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Faridah, Utami S.S., Yanti R.J., Sunarno, Nurjani E., Wijaya R.. \"Optimal thermal sensors placement based on indoor thermal environment characterization by using CFD model\", Journal of Applied Engineering Science, 19(3), pp. 628 – 641, 2021. DOI: 10.5937/jaes0-28985. <a href=\"https://doi.org/10.5937/jaes0-28985\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Faridah, Waruwu M.M., Wijayanto T., Budiarto R., Pratama R.C., Prayogi S.E., Nadiya N.M., Yanti R.J.. \"Feasibility study to detect occupant thermal sensation using a low-cost thermal camera for indoor environments in Indonesia\", Building Services Engineering Research and Technology, 42(4), pp. 389 – 404, 2021. DOI: 10.1177/0143624421994015. <a href=\"https://doi.org/10.1177/0143624421994015\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Pratama R., Faridah, Achmad B., Avoressi D.D., Waruwu M.M., Luckyarno Y.F.. \"Personal thermal comfort prediction based on EEG signal\", Journal of Engineering Science and Technology, 16(6), pp. 4582 – 4599, 2021.</li><li>Faridah, Sunarno, Utami S.S., Nurjani E., Hanif M.I., Waruwu M.M., Wijaya R.. \"Optimisation of the data point configurations in a Building environmental monitoring system\", International Journal of Communication Networks and Distributed Systems, 27(3), pp. 259 – 281, 2021. DOI: 10.1504/IJCNDS.2021.118121. <a href=\"https://doi.org/10.1504/IJCNDS.2021.118121\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Yanti R.J., Faridah, Mustika I.W., Ariananda D.D., Utami S.S.. \"Analysis of Gaussian process to predict thermal sensor placement for controlling energy consumption on the educational Building\", AIP Conference Proceedings, 2020. DOI: 10.1063/5.0000923. <a href=\"https://doi.org/10.1063/5.0000923\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Kurniawan I., Faridah, Utami S.S.. \"Characterizing of climate chamber thermal environment using the CFD simulation method using IES VE\", AIP Conference Proceedings, 2020. DOI: 10.1063/5.0000924. <a href=\"https://doi.org/10.1063/5.0000924\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Hidayat I., Faridah, Utami S.S.. \"Activity Based Smart Lighting Control for Energy Efficient Building by Neural Network Model\", E3S Web of Conferences, 2018. DOI: 10.1051/e3sconf/20184301017. <a href=\"https://doi.org/10.1051/e3sconf/20184301017\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Utami S.S.., Faridah, Azizi N.A., Kencanawati E., Tanjung M.A., Achmad B.. \"Energy Monitoring System for Existing Buildings in Indonesia\", E3S Web of Conferences, 2018. DOI: 10.1051/e3sconf/20184201003. <a href=\"https://doi.org/10.1051/e3sconf/20184201003\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1853,7 +1853,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Indonesia berada pada pertemuan tiga lempeng tektonik utama, yaitu Eurasia, Indo-Australia, dan Pasifik, sehingga gempa bumi merusak terjadi berulang di banyak wilayah. Sistem peringatan dini gempa bumi (Earthquake Early Warning System, EEWS) seismik konvensional bekerja setelah gempa terjadi sehingga waktu peringatan hanya beberapa detik hingga puluhan detik. Pendekatan prekursor berbasis pemantauan fluktuasi gas radon (Rn-222) dan perubahan muka air tanah (groundwater level, GWL) menawarkan jendela peringatan jauh lebih awal.</p><p>Sejak 2014, KBK Instrumentasi telah mengembangkan sistem telemonitoring GWL dan radon berbasis Internet of Things (IoT) yang kini terpasang di 20 lokasi di Indonesia. Hasil penelitian menunjukkan anomali radon muncul rata-rata 2–3 hari sebelum gempa M &gt; 4,5 dengan galat prediksi magnitudo sekitar 0,3. Pada studi kasus gempa Mw 7,7 Flores (2026), stasiun Kupang menghasilkan presisi 97%, sensitivitas 74%, dan rerata lead time 2,62 hari.</p><p>Pengembangan 2026–2031 diarahkan pada penguatan stasiun telemonitoring multi-parameter (sensor radon, GWL, dan meteorologi dengan jalur komunikasi cadangan), perluasan jaringan di zona sesar aktif dan megathrust, pengembangan algoritma terpadu multi-stasiun berbasis machine learning untuk prediksi waktu, magnitudo, dan episentrum, serta integrasi dasbor dan SOP ke BPBD dan BNPB menuju hilirisasi jaringan nasional (rencana 76 titik BNPB).</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1946,7 +1946,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.24. Peta Jalan Penelitian Sistem Peringatan Dini Gempa Bumi Berbasis Gas Radon dan Muka Air Tanah · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1994,7 +1994,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Monte Carlo Aggregating Method for Radon Precursor-Based Earthquake Parameter Prediction in Java, Indonesia</li><li>Grindulu fault cloud radon data for earthquake magnitude prediction using machine learning</li><li>Application of continuous radon gas concentration telemonitoring for predictive seismic hazard assessment in Manado, Indonesia</li><li>Earthquake magnitude prediction in Indonesia using a supervised method based on cloud radon data</li><li>Earthquake magnitude prediction based on radon cloud data near Grindulu fault, Indonesia using the statistical method</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2077,7 +2077,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Teknologi penginderaan modern semakin menitikberatkan pada sensor yang tidak merusak, tidak bersentuhan (non-kontak), serta tahan lama dan stabil. Salah satu cabangnya adalah penginderaan berbasis teknologi nirkabel (wireless sensing). Dalam KBK Instrumentasi, Wi-Fi sensing menjadi salah satu topik penelitian yang berkembang dan diarahkan pada penerapan dalam sistem bangunan cerdas. Penelitian saat ini dan beberapa tahun ke depan berfokus pada Wi-Fi sensing untuk deteksi, lokalisasi, dan pengenalan aktivitas penghuni di dalam gedung. Tahapan pengembangannya disajikan pada Gambar 2.25.</p><p>Riset diawali pada 2023 dengan pengembangan wireless sensing, khususnya Wi-Fi sensing, basis data fingerprint kecil dengan deep generative model, dan penyempurnaan algoritma min-max untuk lokalisasi multitarget. Pada 2024–2025 penelitian beralih ke device-free localization berbasis ensemble, kemudian ke multi-sensing, deep learning, dan optimasi, dengan luaran berupa publikasi bereputasi. Periode 2026–2027 diarahkan pada deep fusion network untuk pemantauan lansia di rumah serta multi-sensing dan bio-inspired algorithm. Pada 2028–2029 penelitian bergerak ke integrated sensing and communication dan implementasi lokalisasi langsung (live localization) pada smart building, dengan studi kasus di DTNTF UGM. Periode 2030–2031 difokuskan pada validasi lintas gedung dan lingkungan multilantai, peningkatan ketahanan terhadap interferensi, serta hilirisasi berupa paket sistem lokalisasi, perluasan kemitraan internasional dan industri, dan pedoman penerapan serta HKI.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2170,7 +2170,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.25. Peta Jalan Penelitian Sistem Sensor Berbasis Teknologi Nirkabel · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2253,7 +2253,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Perkembangan kendaraan listrik dan sistem penyimpanan energi memerlukan sistem manajemen baterai (Battery Management System, BMS) yang mampu menjamin keandalan, keselamatan, dan kinerja baterai selama pengoperasian. Penelitian ini diarahkan pada pengembangan metode karakterisasi, pemodelan, dan estimasi kondisi baterai, khususnya State of Charge (SoC) dan State of Health (SoH), serta integrasinya dengan sistem pemantauan baterai. Pengembangan penelitian telah dirintis sejak 2023 melalui penguatan kompetensi dosen dan penelitian mahasiswa pada jenjang sarjana dan magister, dengan memanfaatkan data eksperimental sel dan paket baterai serta dataset baterai NASA. Penelitian ini ditargetkan menghasilkan purwarupa BMS yang andal dan mendukung penerapan teknologi kendaraan listrik, sekaligus membangun kelompok riset BMS yang berkelanjutan.</p><p>Peta jalan penelitian sebagaimana disajikan pada Gambar 2.26 diawali pada periode 2023–2025 dengan perintisan bidang keilmuan dan pengembangan fondasi penelitian BMS. Periode 2026–2027 difokuskan pada karakterisasi sel baterai, pemodelan berbasis fisika dan rangkaian ekuivalen, pengembangan algoritma estimasi kondisi baterai, serta perangkat pengujian dan pengukuran. Periode 2028–2029 diarahkan pada integrasi sistem estimasi kondisi baterai, pemantauan suhu, dan akuisisi data, pengembangan purwarupa BMS, serta validasi dan demonstrasi pada paket baterai di lingkungan yang relevan. Periode 2030–2031 berfokus pada peningkatan keandalan dan keselamatan sistem, standardisasi dan penyempurnaan purwarupa, penerapan awal pada platform kendaraan listrik skala laboratorium, serta penguatan kemitraan dan kesiapan komersialisasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2346,7 +2346,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.26. Peta Jalan Penelitian Sistem Manajemen Baterai · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2429,7 +2429,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Konvergensi antara Information Technology (IT) dan Operational Technology (OT) pada era Industri 4.0 memperluas permukaan serangan siber pada Sistem Otomasi Proses. Pengujian keamanan siber secara langsung pada fasilitas industri riil sangat berisiko memicu bahaya keselamatan proses, kerusakan peralatan, serta penghentian darurat (emergency shutdown). Untuk mengatasinya, dikembangkan kerangka kerja strategis terpadu berbasis tiga pilar utama: pengembangan platform pengujian Hardware-in-the-Loop (HIL) yang menghubungkan simulasi proses dengan kontroler fisik secara deterministik, kuantifikasi dampak serangan siber terhadap erosi batas aman operasi, serta pemodelan machine learning yang process-aware untuk mendeteksi anomali variabel proses fisik secara real-time.</p><p>Peta jalan penelitian (Gambar 2.27) terbagi dalam empat tahap dari 2022 hingga 2031. Tahap pertama (2022–2025) membangun fondasi testbed dan emulasi sistem, yaitu arsitektur HIL, emulasi kontroler OT dan proses fisik terdistribusi, serta baseline latensi komunikasi OT. Tahap kedua (2026–2027) mengevaluasi dampak serangan siber terhadap dinamika proses fisik dan mengkuantifikasi risiko siber, termasuk integritas sinyal sensor/aktuator, margin keselamatan operasi, serta ketahanan jaringan dan buffer kontroler. Tahap ketiga (2028–2029) mengembangkan fitur dan algoritma deteksi anomali secara real-time yang berujung pada model AI process-aware terintegrasi dengan dasbor pemantauan. Tahap keempat (2030–2031) mengembangkan mekanisme mitigasi otomatis, memvalidasinya pada Digital Twin industri, lalu menghilirkannya melalui standardisasi produk keamanan OT, lisensi teknologi, dan adopsi pada infrastruktur kritis.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2522,7 +2522,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.27. Peta Jalan Penelitian Pengembangan Sistem Otomasi Proses · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2605,7 +2605,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Instrumentasi dan komponen pendukung di industri, misalnya pada pembangkit listrik serta pengolahan minyak dan gas, perlu dirawat agar instalasi industri dapat beroperasi dengan baik. Salah satu riset yang sedang dikembangkan adalah perancangan sistem cerdas untuk mendukung predictive maintenance dan deteksi anomali pada sensor, instrumen, dan komponen pendukung industri tersebut. Tahapan pengembangannya disajikan pada Gambar 2.28.</p><p>Riset diawali pada 2024–2025 dengan akuisisi data sensor boiler, turbin, dan pipa industri, pengembangan soft sensor untuk memprediksi kadar oksigen dan emisi, serta deteksi anomali awal berbasis machine learning untuk klasifikasi cacat dan kondisi bearing. Pada 2026 dilakukan optimasi model cerdas melalui integrasi algoritma WGA-LSTM-Attention dan XGBoost, dengan pembangkit listrik dan manufaktur sebagai target aplikasi. Pada 2027 penelitian beralih ke pengujian inspeksi industri berbasis NDT radiasi gamma, disusul diagnostik katup kontrol pada 2028 melalui deteksi stiction berbasis standar IEC 61489. Pada 2029 kendali PI-Fuzzy diintegrasikan untuk meningkatkan keandalan PLTU dan memperluas otonomi pada ekosistem plant-wide. Dua tahun terakhir difokuskan pada hilirisasi, yaitu pengajuan paten dan sertifikasi perangkat cerdas industri pada 2030, lalu standardisasi alur kualifikasi fungsi pemeliharaan prediktif pada 2031.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2698,7 +2698,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.28. Peta Jalan Penelitian Sistem Cerdas untuk Predictive Maintenance Instrumentasi dan Komponen Industri · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2781,7 +2781,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penyakit dapat muncul pada setiap tahap kehidupan, mulai dari masa kandungan, anak-anak, remaja, dewasa, hingga lansia. Pertambahan jumlah penduduk, keterbatasan tenaga paramedis, dan tersebarnya penduduk di berbagai negara, terutama negara kepulauan seperti Indonesia, menjadikan pelayanan diagnosis penyakit sebagai tantangan tersendiri. Grup riset ini dibentuk untuk mendukung pengembangan sistem kecerdasan artifisial sebagai alat bantu diagnosis penyakit. Penelitian yang telah dilakukan mencakup sistem cerdas untuk diagnosis tumor otak, penyakit paru-paru, kanker payudara, dan penyakit mata, hasil kerja sama tim ahli Fakultas Teknik UGM dengan para ahli dari Fakultas Kedokteran, Kesehatan Masyarakat, dan Keperawatan (FK-KMK) UGM. Tahapan pengembangannya disajikan pada Gambar 2.29.</p><p>Pada 2024–2025 penelitian berfokus pada klasifikasi medis spesifik, yaitu tumor otak pada citra MRI (ResNet101V2 dan VGG-16), skrining sel leukemia ALL (Mask R-CNN), dan deteksi COVID-19 pada citra CT-scan dada (DenseNet-121). Pada 2026–2027 penelitian beralih ke optimasi klasifikasi glaukoma serta pemodelan tumor lanjutan dan analisis biomarker suara untuk pemantauan kesehatan. Pada 2028–2029 model dipadatkan agar dapat dijalankan pada perangkat mikro (edge AI), kemudian digabungkan dalam diagnosis multipenyakit dengan pemantauan kesehatan real-time. Pada 2030–2031 sistem diwujudkan dalam aplikasi mobile asisten klinis yang diuji kebergunaannya bersama tenaga kesehatan, divalidasi secara klinis, dan disiapkan untuk hilirisasi dan standardisasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2874,7 +2874,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.29. Peta Jalan Penelitian Sistem Cerdas sebagai Alat Bantu Diagnosis Penyakit · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2957,7 +2957,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Pemanfaatan teknologi realitas virtual (Virtual Reality, VR) untuk pelatihan, visualisasi data, dan pemantauan sistem, termasuk BEMS berbasis VR, memerlukan perancangan tampilan yang efisien secara komputasi tanpa mengurangi kualitas persepsi visual dan tanpa meningkatkan beban kognitif pengguna. Penelitian ini mengkaji hubungan dua arah antara persepsi visual dan beban kognitif melalui pendekatan psikofisika, yaitu pengaruh beban kognitif terhadap toleransi degradasi tampilan perifer dan jendela visual efektif, serta pengaruh karakteristik tampilan terhadap beban kognitif pengguna. Pengukuran dilakukan menggunakan stimulus terkalibrasi secara fotometrik, metode pengukuran ambang persepsi visual, dan pengukuran respons fisiologis melalui pupilometri. Penelitian ini memadukan kompetensi sistem imersif dan eye-tracking pada Sub-KBK Sistem Cerdas dan Tertanam dengan keilmuan akustika dan psikoakustika dari KBK Multifisika, serta bekerja sama dengan riset unggulan BEMS Berbasis Soft Sensor dan AI sebagai lingkungan validasi. Penelitian ini ditargetkan menghasilkan model psikofisik dua arah dalam besaran fisis yang terukur serta pedoman perancangan tampilan imersif.</p><p>Peta jalan penelitian (Gambar 2.30) diawali pada periode 2018–2022 dengan pengembangan teknologi VR untuk studi soundscape, media pelatihan, dan komputasi berbasis edge. Periode 2023–2025 berfokus pada pengembangan foveated rendering adaptif, prediksi arah pandang dan gerak kepala, serta pemodelan tiga dimensi gedung DTNTF dalam VR. Periode 2026–2027 diarahkan pada integrasi pendekatan visual dan audial, evaluasi foveated rendering pada BEMS berbasis VR, serta pengembangan fondasi pengukuran psikofisik. Periode 2028–2029 berfokus pada pemodelan pengaruh beban kognitif terhadap toleransi degradasi tampilan perifer dan jendela visual efektif, serta validasi silang menggunakan sinyal fisiologis. Periode 2030–2031 diarahkan pada pemodelan pengaruh karakteristik tampilan terhadap beban kognitif, pengembangan model psikofisik dua arah yang terpadu, validasi pada tugas nyata dalam BEMS berbasis VR, serta penyusunan pedoman desain tampilan imersif.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3050,7 +3050,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.30. Peta Jalan Penelitian Psikofisika Persepsi Visual dan Beban Kognitif di Lingkungan Imersif · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3098,7 +3098,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Simultaneous Overfill and Foveated Rendering in VR Streaming: Metric Modeling and Joint Optimization Using Deep Reinforcement Learning</li><li>Adaptive Foveated Rendering and Offloading in an Edge-Assisted Virtual Reality System</li><li>Velocity- and Error-Aware Switching of Motion Prediction Models for Cloud Virtual Reality</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

@@ -182,7 +182,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Fundamental Teknik Fisika terletak pada perannya sebagai jembatan esensial antara sains dasar (fisika) dan beragam aplikasi rekayasa yang secara kokoh membentuk ciri khasnya sebagai bidang General Engineering. Disiplin ini secara sadar tidak mengkotak-kotakkan keilmuan; sebaliknya, disiplin tersebut bertujuan mencetak insinyur yang memiliki kemampuan analisis fundamental yang tajam dengan cakupan keahlian yang sangat luas. Lulusan Program Sarjana Program Studi Teknik Fisika dibekali kerangka berpikir yang integral, berbasis pada dua pilar utama: fenomena multifisika dan teknik sistem.</p>",
-          "text_color": "rgba(255,255,255,.88)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -643,7 +643,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>SKS, sesuai persyaratan IABEE</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -913,7 +913,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Instrumentasi &amp; kontrol, lingkungan terbangun &amp; sistem energi, material, energi terbarukan</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -942,7 +942,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Pilar pertama, fenomena multifisika, membekali lulusan dengan kemampuan untuk menganalisis dan merekayasa sistem di mana berbagai domain fisika, seperti mekanika, termodinamika, optika, akustika, dan elektromagnetika berinteraksi secara simultan. Hal tersebut adalah kunci untuk inovasi. Oleh karena itu, program ini harus mempersiapkan lulusan untuk terlibat langsung dalam pengembangan teknologi terdepan (forefront of technology), seperti pada bidang instrumentasi &amp; kontrol, lingkungan terbangun dan sistem energi, desain dan pemrosesan material, serta energi terbarukan seperti yang dicantumkan dalam Discipline Criteria for Engineering Physics dari IABEE.</p><p>Pilar kedua, teknik sistem, melatih lulusan untuk mengatasi permasalahan rekayasa yang kompleks dengan pendekatan yang terstruktur dan sistemik. Proses ini mencakup seluruh siklus rekayasa: mulai dari pemodelan, simulasi, perancangan sistem kendali, hingga pengembangan antarmuka pengguna. Untuk memastikan keberhasilan di dunia profesional, kurikulum harus menyediakan fondasi yang kuat dalam matematika, fisika, ilmu rekayasa, dan desain keteknikan. Kurikulum juga wajib mencakup kemampuan untuk berkembang di sektor industri, seperti ekonomi rekayasa, manajemen proyek, serta kompetensi inti lainnya yang relevan dengan perkembangan teknologi. Kombinasi dari dua pilar inilah yang menjadikan lulusan Teknik Fisika sebagai pemecah masalah yang andal dan adaptif di berbagai sektor industri.</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -1343,7 +1343,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Struktur keilmuan kurikulum Teknik Fisika digambarkan sebagai pohon: akar ilmu dasar, batang dasar keteknikan, dua cabang (teknologi proses dan integrasi sistem), dan buah berupa perancangan sistem teknik fisika.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1404,7 +1404,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Komposisi beban studi (144–150 SKS) dan kesesuaiannya dengan persyaratan IABEE:</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1703,7 +1703,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah dan komposisi beban studi Program Sarjana Teknik Fisika.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -1819,7 +1819,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1889,7 +1889,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1959,7 +1959,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Fisika UGM secara berkala menyusun dan mempublikasikan Laporan Kinerja Akademik sebagai bentuk transparansi, akuntabilitas, serta evaluasi mutu pendidikan berbasis Outcome-Based Education (OBE). Dokumen laporan kinerja memuat ringkasan capaian akademik, perkembangan kurikulum, sumber daya, serta kegiatan penelitian dan pengabdian program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2235,7 +2235,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2025/2026.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -2533,7 +2533,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2024/2025.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -2831,7 +2831,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2023/2024.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -3129,7 +3129,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2022/2023.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -3427,7 +3427,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2021/2022.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",

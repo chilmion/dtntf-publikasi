@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/kbk-v2/\" style=\"color:#073C64;text-decoration:none\">KBK</a> › Multifisika</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -455,7 +455,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Multifisika 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap bidang keilmuan. Secara umum, penelitian KBK Multifisika bergerak dari kajian teoretis, simulasi, dan karakterisasi material, ke pengujian skala laboratorium dan fabrikasi, lalu ke pengembangan dan pengujian lapangan, hingga integrasi pada bangunan dan kebutuhan industri.</p><p>Penelitian pada Sub-KBK Material Maju diarahkan pada penguatan rekayasa dan karakterisasi material fungsional. Cakupannya meliputi fabrikasi dan karakterisasi metamaterial pada rentang gelombang mikro hingga terahertz beserta pengembangan teknik fabrikasi berbasis 3D printing, konversi dioda Schottky menjadi detektor radiasi hingga pengujian lapangan dan pemantauan kestabilan keluarannya, pengembangan kayu transparan termokromik untuk pendinginan pasif yang terintegrasi dengan sistem manajemen bangunan, sintesis material energi dan material optik, serta karakterisasi mekanik dan akustik material pelepah buluh bambu untuk konservasi dan industri instrumen musik.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -575,7 +575,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p style=\"text-align:center\">Gambar 2.31. Peta Jalan Penelitian KBK Multifisika 2026–2031 · <em>Klik gambar untuk memperbesar</em></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -739,7 +739,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Bidang keilmuan aktif</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -883,7 +883,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Material Maju, Fisika Bangunan</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1114,7 +1114,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Klik judul riset unggulan di bawah untuk melihat deskripsi, penanggung jawab, peta jalan penelitian, serta capaian riset.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1309,7 +1309,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Sektor bangunan menyumbang konsumsi energi dan emisi gas rumah kaca yang besar, sehingga transisi menuju bangunan nir emisi karbon memerlukan pendekatan yang memadukan desain pasif, konservasi energi, dan pemanfaatan energi terbarukan. Penelitian ini dikembangkan melalui grup riset di lingkungan Fakultas Teknik, Integrated Smart and Green Building (Insgreeb), dan pusat kajian kolaborasi lintas fakultas, Center of Development of Smart and Green Building (CeDSGreeB), dengan rekam jejak pada pengembangan bangunan nir emisi karbon (ViriyaENB Grant) serta konservasi energi pada bangunan dan kawasan.</p><p>Pengembangannya diarahkan pada perhitungan kebutuhan energi dan siklus material bangunan, pemanfaatan dinding dan atap untuk mengurangi beban pendinginan dan menambang energi terbarukan, integrasi sistem interkoneksi dan stand-alone dengan penyimpanan dan energi hibrida pada bangunan dan kawasan, serta pengolahan dan pemanfaatan sampah pada kawasan hijau. Pada akhir periode, penelitian diarahkan pada integrasi bangunan dan kawasan nir emisi karbon serta uji komersialisasi perangkat bersama industri properti. Tahapan pengembangannya disajikan pada Gambar 2.32.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1402,7 +1402,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.32. Peta Jalan Penelitian Bangunan dan Kawasan Nir Emisi Karbon · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1462,7 +1462,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Lingkungan akustik memengaruhi kenyamanan dan kesehatan manusia serta keberlangsungan ekosistem buatan. Penelitian ini mengembangkan platform bioakustik dan soundscape yang berawal dari pemantauan ekosistem buatan, antara lain pada perkebunan kelapa sawit (Katalis BIMA dan Riset BPPKS), dan kini dikembangkan bersama mitra startup PT Covwatch Karya Nusantara (PT. CKN) dengan produk recording device untuk outdoor measurement, Bioacoustic. Penerapan hingga saat ini dilakukan pada hutan buatan Wanagama serta mendukung konservasi hutan produksi di Kalimantan di bawah tata kelola Inhutani.</p><p>Pengembangannya diarahkan pada karakterisasi soundscape lingkungan urban di Indonesia, teknik uji kualitas akustik ruang dan lingkungan berbasis soundscape, serta penerapan bioakustik dan soundscape untuk lingkungan buatan melalui Konsorsium \"Nyanyian Alam\". Luaran yang ditargetkan meliputi metode uji, platform pemantauan, dan produk yang siap diterapkan bersama mitra.</p><p>Pada rumpun yang sama dikembangkan bilik wicara untuk self-check pasien TB dalam tahapan hilirisasi purwarupa dengan beberapa skema pendanaan DIKTI, serta Fit2Work untuk pemantauan kebugaran pekerja berbasis data wicara, yang dihilirisasi bersama Telkom melalui skema Kedaireka. Tahapan pengembangannya disajikan pada Gambar 2.33.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1555,7 +1555,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.33. Peta Jalan Penelitian Rekayasa Akustika untuk Berbagai Terapan · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1615,7 +1615,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Beban pendinginan merupakan porsi terbesar konsumsi energi bangunan di daerah tropis. Penelitian ini mengembangkan kayu transparan termokromik sebagai komponen pendinginan pasif yang mampu mengatur transmisi cahaya dan panas sesuai dengan suhu lingkungan, dengan rekam jejak pada karakterisasi termal dan akustik kayu transparan sebagai komponen bangunan.</p><p>Pengembangannya diarahkan pada pengujian pada bangunan uji disertai analisis life-cycle cost, fabrikasi bingkai dan komponen pendukung fasad, integrasi dengan sistem manajemen bangunan, hingga pengembangan sistem kayu transparan termokromik sebagai komponen bangunan pintar. Riset ini menjadi titik temu kedua Sub-KBK karena memadukan rekayasa material optik dengan kinerja termal dan energi bangunan. Tahapan pengembangannya disajikan pada Gambar 2.34.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1708,7 +1708,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.34. Peta Jalan Penelitian Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1768,7 +1768,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Banyak instrumen musik dan benda budaya tradisional Indonesia terancam punah karena makin sedikitnya pemain, perajin, dan pengetahuan tentang cara kerjanya. Penelitian ini mengkaji instrumen musik dan benda budaya sebagai sistem fisis melalui pengukuran dan pemodelan getaran serta gelombang, dengan fokus utama pada bundengan dari Wonosobo, yang dibuat dari anyaman bambu berlapis pelepah buluh bambu (slumpring) dan mampu meniru bunyi gamelan. Kajian sebelumnya menunjukkan bahwa kualitas bunyi bundengan sangat ditentukan oleh sifat higromorfik slumpring, sehingga bundengan berbunyi lebih baik ketika dibasahi.</p><p>Pengembangannya diarahkan pada karakterisasi mekanik dan akustik slumpring, kajian getaran senar dan anyaman kowangan, pemanfaatan teknologi 3D printing, serta pengembangan material instrumen musik untuk konservasi dan kebutuhan industri. Riset ini menghubungkan keilmuan material dengan pelestarian budaya melalui kolaborasi lintas disiplin antara rekayasa dan kajian seni. Tahapan pengembangannya disajikan pada Gambar 2.35.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1861,7 +1861,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.35. Peta Jalan Penelitian Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

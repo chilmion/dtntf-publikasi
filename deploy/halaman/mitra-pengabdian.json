@@ -282,7 +282,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Industri, lembaga pemerintah, dan perguruan tinggi yang bekerja sama dengan DTNTF dalam pendidikan, penelitian, dan pengabdian.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1758,7 +1758,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Kerja sama yang sedang berjalan dan hasil yang sudah terlihat.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -3241,7 +3241,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>18 Juni 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3469,7 +3469,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>11 Juni 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3697,7 +3697,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>9 Juni 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3955,7 +3955,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>7 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4183,7 +4183,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>7 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4411,7 +4411,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>6 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4669,7 +4669,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>6 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -4897,7 +4897,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>5 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -5125,7 +5125,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>5 Mei 2026</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

@@ -282,7 +282,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Fasilitas yang melayani tamu, mahasiswa, dan dosen Departemen Teknik Nuklir dan Teknik Fisika.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1173,7 +1173,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Fasilitas bersama di tingkat fakultas. Klik judul kartu untuk membuka halaman di situs Fakultas Teknik.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -2761,7 +2761,7 @@
        "elType": "widget",
        "settings": {
         "editor": "<p>Layanan dan fasilitas di tingkat universitas.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",

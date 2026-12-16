@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm/\" style=\"color:#073C64;text-decoration:none\">Dosen Tetap</a> › Alexander Agung</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -496,7 +496,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>S.T., M.Sc., Dr., PostDoc</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -810,7 +810,7 @@
                 "title": "Nama lengkap",
                 "header_size": "span",
                 "align": "left",
-                "title_color": "#636363",
+                "title_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "600",
@@ -966,7 +966,7 @@
                   "title": "Bidang kepakaran",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -1088,7 +1088,7 @@
                   "title": "Email",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -4630,7 +4630,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2022 · PT Thorcon Power Indonesia</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4848,7 +4848,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2019 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5066,7 +5066,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2019 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5284,7 +5284,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2018 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5502,7 +5502,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2018 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5720,7 +5720,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2018 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5938,7 +5938,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2017 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -6156,7 +6156,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2016 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -6374,7 +6374,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2015 · BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",

@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/daftar-dosen-departemen-teknik-nuklir-dan-teknik-fisika-ft-ugm/\" style=\"color:#073C64;text-decoration:none\">Dosen Tetap</a> › Andang Widi Harto</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -496,7 +496,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Prof., Ir., M.T., Dr.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -810,7 +810,7 @@
                 "title": "Nama lengkap",
                 "header_size": "span",
                 "align": "left",
-                "title_color": "#636363",
+                "title_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "600",
@@ -966,7 +966,7 @@
                   "title": "Bidang kepakaran",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -1088,7 +1088,7 @@
                   "title": "Email",
                   "header_size": "span",
                   "align": "left",
-                  "title_color": "#636363",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "600",
@@ -3910,7 +3910,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2014 - 2017 · Bekerjasama dengan BATAN (sekarang ORTN BRIN)</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4128,7 +4128,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2015 - 2016 · Bersama PT INUKI</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4346,7 +4346,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2016 · DTNTF dan BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4564,7 +4564,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2017 · Bersama PT Ensterna Indonesia</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -4782,7 +4782,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2017 · Pusat Kajian LKFT-UGM dan Balitbang Kemenhan RI</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5000,7 +5000,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2018 · Pusat Kajian LKFT-UGM dan Balitbang Kemenhan RI</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5218,7 +5218,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2018 · DTNTF dan BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5436,7 +5436,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2019 · Pusat Kajian LKFT-UGM dan PT PLN (Persero)</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5654,7 +5654,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2019 · Pusat Kajian LKFT-UGM dan PT PLN (Persero)</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -5872,7 +5872,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>2019 · DTNTF (Departemen Teknik Nuklir dan Teknik Fisika) dan BAPETEN</p>",
-                  "text_color": "#636363",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -6169,7 +6169,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2020 · Pusat Kajian LKFT-UGM dan PT PLN (Persero)</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -6387,7 +6387,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2020 · DTNTF- UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -6605,7 +6605,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2021 · DTNTF- UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -6823,7 +6823,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2021 · Matching Fund 2021 DIKTI dan PT Syahir Engineering Utama</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -7041,7 +7041,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2022 · Pusat Kajian LKFT UGM dan PT PLN (Persero)</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -7259,7 +7259,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2022 · Matching Fund 2022 DIKTI dan PT PLN (Persero)</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -7477,7 +7477,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2022 · Matching Fund 2022 DIKTI dan PT Adil Makmur Sentosa</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -7695,7 +7695,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2022 · Pusat Studi Energi UGM dan PT PLN (Persero)</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -7913,7 +7913,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2023 · Matching Fund 2023 DIKTI dan PT Sahabat Satu Jawanis</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -8131,7 +8131,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2023 · Matching Fund 2023 DIKTI dan PT Adil Makmur Sentosa</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -8349,7 +8349,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Engineering Riset and Innovation Center (ERIC) UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -8567,7 +8567,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Engineering Riset and Innovation Center (ERIC) UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -8785,7 +8785,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Engineering Riset and Innovation Center (ERIC) UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -9003,7 +9003,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Program Dana Padanan 2024 DIKTI</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -9221,7 +9221,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Program Bantuan Biaya Luaran Prototipe DIKTI</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -9439,7 +9439,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Program Hibah Penelitian Fakultas Teknik UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -9657,7 +9657,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Program Hibah Penelitian Prototipe Fakultas Teknik UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -9875,7 +9875,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · Program Hibah Penelitian Prototipe Fakultas Teknik UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -10093,7 +10093,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · PT Thorcon Power Indonesia dan Pusat Kajian LKFT UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -10311,7 +10311,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · PT Thorcon Power Indonesia dan Pusat Kajian LKFT UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -10529,7 +10529,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · MIND ID dan Pusat Studi Energi UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -10747,7 +10747,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2024 · PLNE dan LKFT UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",
@@ -10965,7 +10965,7 @@
                      "widgetType": "text-editor",
                      "settings": {
                       "editor": "<p>2025 · PLN dan LKFT UGM</p>",
-                      "text_color": "#636363",
+                      "text_color": "#161616",
                       "typography_typography": "custom",
                       "typography_font_family": "Barlow",
                       "typography_font_weight": "400",

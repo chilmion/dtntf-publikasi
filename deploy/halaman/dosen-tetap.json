@@ -501,7 +501,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.T.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -805,7 +805,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1109,7 +1109,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Dr., PostDoc</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1413,7 +1413,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Prof., Ir., M.T., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1717,7 +1717,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., MS.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1998,7 +1998,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.T.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2302,7 +2302,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2606,7 +2606,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.T., M.Sc., Dr.-Ing.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2910,7 +2910,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., S.T., M.Eng., Dr. Eng.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3214,7 +3214,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.T.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3518,7 +3518,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3822,7 +3822,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Prof., Ir., S.T., M.Sc., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4126,7 +4126,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Eng.Sc.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4430,7 +4430,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Eng., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4734,7 +4734,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Eng.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5038,7 +5038,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5342,7 +5342,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.Sc., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5646,7 +5646,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., Dr-Ing.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5950,7 +5950,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.T., M.Sc.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -6254,7 +6254,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.S.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -6558,7 +6558,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.Si., M.Sc., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -6862,7 +6862,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -7166,7 +7166,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Prof., Ir., S.T., M.Eng., PhD.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -7470,7 +7470,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -7774,7 +7774,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.T., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -8078,7 +8078,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., S.T., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -8382,7 +8382,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.T., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -8686,7 +8686,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -8990,7 +8990,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., Dr-Ing.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -9294,7 +9294,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Sc.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -9598,7 +9598,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.Eng.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -9902,7 +9902,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Eng., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -10206,7 +10206,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.T., Dr.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -10510,7 +10510,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.Eng., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -10814,7 +10814,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>S.T., M.S., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -11118,7 +11118,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Ir., M.Sc., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -11542,7 +11542,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Prof., Dr., Ir., M.Si.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -11846,7 +11846,7 @@
              "widgetType": "text-editor",
              "settings": {
               "editor": "<p>Prof., Ir., M.Eng., Ph.D.</p>",
-              "text_color": "#7a7a7a",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",

@@ -57,7 +57,7 @@
      "elType": "widget",
      "settings": {
       "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Tentang Kami &nbsp;/&nbsp; Laboratorium",
-      "text_color": "rgba(255,255,255,0.8)",
+      "text_color": "#FFFFFF",
       "align": "left",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -279,7 +279,7 @@
        "elType": "widget",
        "settings": {
         "editor": "Laboratorium di lingkungan departemen untuk praktikum, penelitian, dan pengabdian kepada masyarakat.",
-        "text_color": "#333333",
+        "text_color": "#161616",
         "align": "left",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -510,7 +510,7 @@
            "elType": "widget",
            "settings": {
             "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian dasar maupun terapan seputar Energi Baru dan Terbarukan (Air, Surya, Bayu) berserta efisiensi dan konservasi energi untuk mewujudkan green and sustainable life.",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "align": "left",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -774,7 +774,7 @@
            "elType": "widget",
            "settings": {
             "editor": "Merupakan wadah untuk melakukan praktikum, eksperimen penelitian dan technopreneurship seputar sensor dan perangkat kendali jarak jauh untuk aplikasi instrumentasi industri dan mitigasi kebencanaan.",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "align": "left",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1038,7 +1038,7 @@
            "elType": "widget",
            "settings": {
             "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen seputar deteksi dan pengukuran radiasi serta analisis kandungan unsur dalam suatu material menggunakan Analisis Aktivasi Neutron (AAN).",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "align": "left",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1302,7 +1302,7 @@
            "elType": "widget",
            "settings": {
             "editor": "Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian seputar proses kimia secara umum dan kimia nuklir seperti pengelolaan limbah radioaktif dan penerapan zat radioaktif di berbagai bidang (termasuk radiotracer).",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "align": "left",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1566,7 +1566,7 @@
            "elType": "widget",
            "settings": {
             "editor": "Merupakan wadah untuk melakukan Praktikum Dasar Informatika (PDI), Praktikum Pemrograman Komputer (PPK) dan penelitian-penelitian lainnya yang berhubungan dengan simulasi sistem fisik, simulasi energi bangunan (IESEV) dan kecerdasan buatan.",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "align": "left",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",

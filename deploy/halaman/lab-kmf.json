@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/laboratorium-v2/\" style=\"color:#073C64;text-decoration:none\">Laboratorium</a> › Lab Komputasi Multifisika (KMF)</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -109,7 +109,7 @@
        "settings": {
         "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
         "header_size": "span",
-        "title_color": "#C8E86D",
+        "title_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "600",
@@ -388,7 +388,7 @@
            "settings": {
             "title": "Kepala Laboratorium",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -501,7 +501,7 @@
            "settings": {
             "title": "Laboran",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -575,7 +575,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Email: <a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#C8E86D\">lab-komputasidtntf.ft@ugm.ac.id</a></p>",
+        "editor": "<p>Email: <a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#FFFFFF\">lab-komputasidtntf.ft@ugm.ac.id</a></p>",
         "text_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -689,7 +689,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<ul><li>Praktikum Pemrograman Komputer.</li><li>Praktikum Dasar Informatika.</li><li>Perancangan Sistem Otomasi.</li><li>Simulasi Instrumentasi Nuklir.</li></ul>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1080,7 +1080,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<ul><li>Dosimetri radioterapi dan efektivitas biologis relatif (RBE) berbasis simulasi Monte Carlo.</li><li>Simulasi CFD untuk aliran dua fasa, akustik nosel, dan penukar kalor.</li><li>Sistem energi: fotovoltaik atap, siklus Rankine organik, dan ventilasi windcatcher-solar chimney.</li></ul>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1471,7 +1471,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1790,7 +1790,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Ruang di lantai 2 untuk praktikum, belajar, dan mengerjakan tugas.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1984,7 +1984,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Dapat digunakan oleh mahasiswa dan dosen.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2146,7 +2146,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Simulasi operasi Integral Pressurized Water Reactor, salah satu desain reaktor modular kecil.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2277,7 +2277,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Membuat prototipe dan komponen dari berkas desain 3D.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2408,7 +2408,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Simulasi aliran fluida, perpindahan panas, dan reaksi kimia.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2539,7 +2539,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Komputasi numerik, pengembangan algoritma, dan simulasi sistem kendali.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2670,7 +2670,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Perangkat lunak simulasi reaktor modular kecil.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2801,7 +2801,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Perancangan perisai radiasi dan perkiraan dosis gamma.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2932,7 +2932,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Pemodelan sistem konversi energi, pembangkit, dan siklus refrigerasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3063,7 +3063,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Analisis statistik dan pengendalian kualitas.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3194,7 +3194,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Pemodelan 3D arsitektur dan purwarupa produk.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3325,7 +3325,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Perangkat lunak perhitungan instrumentasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3456,7 +3456,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Peminjaman komputer untuk mahasiswa.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3575,7 +3575,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Prosedur Operasional Standar laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -3700,7 +3700,7 @@
             "title": "POS Surat Bebas Laboratorium",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -3858,7 +3858,7 @@
             "title": "POS Peminjaman Fasilitas dan Ruangan",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -4016,7 +4016,7 @@
             "title": "POS Pendaftaran Asisten Praktikum",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -4174,7 +4174,7 @@
             "title": "POS Pengajuan Izin Lembur",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",

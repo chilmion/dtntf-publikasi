@@ -1,1 +1,35 @@
-{}
+{
+ "lab-eter": {
+  "dasar": "2026-12-16T10:14:38"
+ },
+ "lab-kmf": {
+  "dasar": "2026-12-16T10:14:45"
+ },
+ "lab-sstk": {
+  "dasar": "2026-12-16T10:14:51"
+ },
+ "lab-ten": {
+  "dasar": "2026-12-16T10:14:58"
+ },
+ "lab-tpkn": {
+  "dasar": "2026-12-16T10:15:05"
+ },
+ "tema-pengabdian": {
+  "dasar": "2026-12-16T10:39:00"
+ },
+ "tema-nuklir": {
+  "dasar": "2026-12-16T10:39:15"
+ },
+ "tema-bencana": {
+  "dasar": "2026-12-16T10:39:25"
+ },
+ "tema-energi": {
+  "dasar": "2026-12-16T10:39:33"
+ },
+ "tema-lingkungan": {
+  "dasar": "2026-12-16T10:39:57"
+ },
+ "tema-literasi": {
+  "dasar": "2026-12-16T10:40:06"
+ }
+}

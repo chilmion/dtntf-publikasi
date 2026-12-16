@@ -182,7 +182,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Program IUP (International Undergraduate Program) Teknik Nuklir diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada — dirancang sebagai jembatan menuju karier nuklir internasional untuk menjawab kebutuhan dunia akan energi bersih (“Your Bridge to an International Nuclear Career — Fulfilling the World's Need for Clean Energy”).</p>",
-          "text_color": "rgba(255,255,255,.88)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -643,7 +643,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>4 blok kompetensi berbasis Outcome-Based Education</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -913,7 +913,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Eksposur internasional pertama direncanakan 2029</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -942,7 +942,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Seiring percepatan transisi energi global, lebih dari 38 negara telah menandatangani deklarasi untuk melipattigakan kapasitas energi nuklir pada tahun 2050. Kebutuhan akan pembangkit daya rendah karbon skala besar, daya beban dasar (baseload power) yang andal, dekarbonisasi multisektor, pendanaan proyek energi bersih, serta inovasi teknologi nuklir mendorong meningkatnya kebutuhan talenta teknik nuklir di pasar kerja internasional.</p><p>Program IUP Teknik Nuklir UGM dirancang khusus bagi calon mahasiswa yang bercita-cita melanjutkan studi maupun berkarier di sektor nuklir internasional. Program ini terbuka bagi lulusan SMA internasional di Indonesia, SMA swasta unggulan di Indonesia, serta lulusan SMA dari negara-negara ASEAN. Pembukaan program direncanakan mulai tahun 2027, dengan program eksposur internasional pertama direncanakan berlangsung pada tahun 2029.</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -1364,7 +1364,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program Sarjana Teknik Nuklir UGM telah memperoleh akreditasi nasional dengan peringkat <strong>Unggul</strong> dari Lembaga Akreditasi Mandiri (LAM) Teknik berdasarkan SK No. 0009/SK/LAM Teknik/AS/IV/2025, berlaku <strong>21 April 2025–20 April 2030</strong>. Program studi juga memperoleh akreditasi internasional <strong>Accredited</strong> dari Indonesian Accreditation Board for Engineering Education (<strong>IABEE</strong>) (No. 000286.A.I) dalam disiplin Nuclear and Similarly-named Engineering Programs.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1397,7 +1397,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Lulusan Program IUP Teknik Nuklir memperoleh gelar <strong>Sarjana Teknik (S.T.)</strong>.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1474,7 +1474,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Technical Competence &amp; Safety</strong> — Mampu bekerja dan berkontribusi memenuhi kebutuhan masyarakat berdasarkan kompetensi teknik nuklir dan fondasi keteknikan yang kuat, dengan menerapkan prinsip keamanan dan keselamatan untuk mencapai kesejahteraan berkelanjutan.</li><li><strong>Communication &amp; Professional Ethics</strong> — Mampu berkomunikasi secara efektif dalam lingkungan yang beragam dan multidisipliner, serta menerapkan nilai inti, etika, dan standar profesional.</li><li><strong>Continuous Development &amp; Leadership</strong> — Mampu mengembangkan kompetensi diri secara berkelanjutan dalam inovasi, kapasitas intelektual, kepemimpinan, serta integritas dan karakter untuk beradaptasi menghadapi berbagai tantangan.</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1544,7 +1544,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program IUP Teknik Nuklir mengacu pada <strong>Kurikulum 2026 Program Sarjana Teknik Nuklir</strong> yang disusun secara bertahap (Building Competence Block by Block) berbasis pendekatan Outcome-Based Education (OBE). Struktur kurikulum membangun kompetensi mahasiswa secara berjenjang mulai dari sains dasar, keteknikan dasar, ketekniknukliran dasar, hingga teknologi energi nuklir lanjut.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1843,7 +1843,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program IUP Teknik Nuklir.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -1959,7 +1959,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program IUP Teknik Nuklir direncanakan dibuka mulai tahun <strong>2027</strong>, dengan program eksposur internasional pertama direncanakan mulai tahun <strong>2029</strong>. Berbagai skema mobilitas mahasiswa dan jalur studi lanjut sedang disiapkan bersama universitas mitra di Eropa, Amerika Serikat, Australia, dan Asia.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2036,7 +2036,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Student Semester(s) Exchange</strong> — pertukaran mahasiswa selama satu atau lebih semester di universitas mitra luar negeri.</li><li><strong>Summer / Winter Short Course</strong> — program kursus singkat internasional musim panas atau musim dingin (seperti HTGR Summer School dan WNU-THU Week).</li><li><strong>Student Research Internship</strong> — magang penelitian mahasiswa di universitas atau lembaga riset mitra internasional.</li><li><strong>Graduate Study Pathway</strong> — jalur studi lanjut magister, termasuk skema Double Degree, Dual Degree, dan Fast Track.</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2113,7 +2113,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Kolaborasi dengan universitas mitra berikut sedang berjalan pada berbagai tahap (MoU, penyusunan MoA, dan penjajakan bersama):</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2206,7 +2206,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Lulusan Program IUP Teknik Nuklir dipersiapkan untuk berkarier di ekosistem energi nuklir, riset, dan teknologi radiasi internasional, baik di organisasi antarpemerintah maupun industri teknologi nuklir global.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2283,7 +2283,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>International Atomic Energy Agency (<strong>IAEA</strong>)</li><li>Nuclear Energy Agency (<strong>NEA</strong>)</li><li><strong>ASEAN Centre for Energy (ACE)</strong></li><li>Paul Scherrer Institut (<strong>PSI</strong>) dan lembaga riset internasional lainnya</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2360,7 +2360,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Perusahaan energi dan rekayasa nuklir global</strong> — Westinghouse, GE Vernova Hitachi, EDF, NUVIA</li><li><strong>Inovator dan startup teknologi nuklir maju</strong> — TerraPower, X-energy, NuScale, Kairos Power, Copenhagen Atomics, Saltfoss, dan lainnya</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2430,7 +2430,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penyelenggaraan perkuliahan dan praktikum Program IUP Teknik Nuklir didukung oleh infrastruktur pembelajaran terpadu di DTNTF, Fakultas Teknik, FMIPA UGM, serta fasilitas reaktor penelitian nasional:</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2463,7 +2463,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li><strong>Ruang Kelas</strong> — Smart Green Learning Center (SGLC) Fakultas Teknik UGM dan 5 ruang kelas di DTNTF.</li><li><strong>Laboratorium DTNTF</strong> — Laboratorium Teknologi Energi Nuklir (Nuclear Engineering Technology Lab), Laboratorium Teknologi Proses dan Kimia Nuklir (Nuclear Chemical and Process Technology Lab), dan Laboratorium Komputasi (Computation Lab).</li><li><strong>Laboratorium FMIPA UGM</strong> — Laboratorium Kimia Dasar (General Chemistry Lab) dan Laboratorium Fisika Dasar (General Physics Lab).</li><li><strong>Fasilitas Eksternal</strong> — Laboratorium Reaktor Nuklir di BRIN.</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2533,7 +2533,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Program IUP Teknik Nuklir UGM direncanakan mulai menerima mahasiswa pada tahun <strong>2027</strong>. Data statistik mahasiswa dan alumni, karya tugas akhir (Student Final Project), serta dokumen Laporan Kinerja Akademik akan dipublikasikan secara berkala setelah program berjalan.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2815,7 +2815,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program IUP Teknik Nuklir.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",

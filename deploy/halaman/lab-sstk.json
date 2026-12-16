@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/laboratorium-v2/\" style=\"color:#073C64;text-decoration:none\">Laboratorium</a> › Lab Sensor dan Sistem Telekontrol (SSTK)</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -109,7 +109,7 @@
        "settings": {
         "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
         "header_size": "span",
-        "title_color": "#C8E86D",
+        "title_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "600",
@@ -388,7 +388,7 @@
            "settings": {
             "title": "Kepala Laboratorium",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -501,7 +501,7 @@
            "settings": {
             "title": "Laboran",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -575,7 +575,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Email: <a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#C8E86D\">lab-sstk.ft@ugm.ac.id</a></p>",
+        "editor": "<p>Email: <a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#FFFFFF\">lab-sstk.ft@ugm.ac.id</a></p>",
         "text_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -689,7 +689,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -812,7 +812,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -935,7 +935,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1058,7 +1058,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Daftar layanan pengujian dan peralatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1181,7 +1181,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Prosedur Operasional Standar laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1306,7 +1306,7 @@
             "title": "POS Surat Bebas Laboratorium",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",

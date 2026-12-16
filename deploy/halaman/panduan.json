@@ -414,7 +414,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Dokumen panduan kurikulum Program Studi S1 Teknik Nuklir (Reguler dan IUP).</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -671,7 +671,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Dokumen kurikulum Program Studi S1 Teknik Fisika.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -879,7 +879,7 @@
            "elType": "widget",
            "settings": {
             "editor": "<p>Dokumen kurikulum Program Studi Magister Teknik Fisika.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1089,7 +1089,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Dokumen panduan akademik umum di lingkungan Departemen Teknik Nuklir dan Teknik Fisika (studi, skripsi, kerja praktik, magang, publikasi ilmiah, dan perancangan sistem).</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1901,7 +1901,7 @@
                  "elType": "widget",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2024/2025.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -2199,7 +2199,7 @@
                  "elType": "widget",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2023/2024.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -2497,7 +2497,7 @@
                  "elType": "widget",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2022/2023.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -2795,7 +2795,7 @@
                  "elType": "widget",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Nuklir tahun akademik 2021/2022.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -3116,7 +3116,7 @@
                  "elType": "widget",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Sarjana Teknik Fisika tahun akademik 2025/2026.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -3293,7 +3293,7 @@
                "widgetType": "text-editor",
                "settings": {
                 "editor": "<p>Dokumen Laporan Kinerja Akademik Program Studi Magister Teknik Fisika sedang dalam proses pemutakhiran dan akan segera tersedia di sini.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",

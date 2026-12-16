@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/kbk-v2/\" style=\"color:#073C64;text-decoration:none\">KBK</a> › Proses Nuklir</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -455,7 +455,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Proses Nuklir 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen serta pengembangan teknologi proses nuklir dan sistem nuklir medis. Penyusunannya didasarkan pada sintesis rekam jejak penelitian, kegiatan penelitian yang sedang berjalan, rencana pengembangan teknologi, serta target capaian setiap bidang keilmuan, dengan tahapan penguatan fondasi, pengembangan teknologi, integrasi sistem, validasi dan demonstrasi, hingga kesiapan hilirisasi dan penerapan awal.</p><p>Penelitian pada Sub-KBK Proses Nuklir diarahkan pada penguatan teknologi proses material nuklir, meliputi pemisahan, pemurnian, sintesis, serta pengolahan bahan bakar dan limbah radioaktif. Pada tahap awal, penelitian difokuskan pada penguatan proses fisika dan kimia nuklir. Pengembangan selanjutnya mencakup ekstraksi valuable logam dan unsur radioaktif dari limbah industri, kajian awal ekstraksi valuable logam dan unsur radioaktif dari mineral ikutan radioaktif, kajian sintesis dan karakterisasi MOF, ekstraksi molibdenum dari off-gas, pengolahan limbah radioaktif, serta pengembangan proses bahan bakar nuklir yang mempertimbangkan aspek keselamatan, keamanan, dan safeguards. Arah penelitian ini ditujukan untuk mendukung penguasaan teknologi proses nuklir dan penerapan awal hasil penelitian bersama mitra.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -575,7 +575,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p style=\"text-align:center\">Gambar 2.14. Peta Jalan Penelitian KBK Proses Nuklir 2026–2031 · <em>Klik gambar untuk memperbesar</em></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -739,7 +739,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Bidang keilmuan aktif</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -883,7 +883,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Proses Nuklir, Rekayasa Sistem Nuklir Medis</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1114,7 +1114,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Klik judul riset unggulan di bawah untuk melihat deskripsi, penanggung jawab, peta jalan penelitian, serta capaian riset.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1342,7 +1342,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian ini diarahkan pada pengembangan teknologi pemisahan dan pemurnian, khususnya ekstraksi LTJ dan valuable logam dari hasil samping pengolahan mineral ikutan radioaktif dan limbah industri. Pada periode 2026–2027, penelitian difokuskan pada karakterisasi bahan baku, evaluasi dan optimasi proses ekstraksi serta pemurnian LTJ dan valuable logam, dan pengembangan awal material berbasis circular economy.</p><p>Pada periode 2028–2029, penelitian diarahkan pada pemanfaatan limbah industri dan mineral ikutan radioaktif sebagai sumber potensial LTJ dan valuable logam, serta integrasi proses ekstraksi, pemurnian, dan sintesis material dengan mempertimbangkan efisiensi, keselamatan, dan keberlanjutan. Selanjutnya, pada tahun 2030–2031, penelitian difokuskan pada pengembangan purwarupa, validasi proses, dan penerapan awal teknologi produksi LTJ dan valuable logam serta material maju (advanced materials) bersama mitra industri. Pengembangan ini diharapkan dapat meningkatkan nilai tambah sumber daya mineral dan mendukung penerapan prinsip ekonomi sirkular.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1435,7 +1435,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.15. Peta Jalan Penelitian Pengembangan Teknologi Pemisahan dan Pemurnian Mineral Ikutan Radioaktif · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1483,7 +1483,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Pengembangan Potensi Pemanfaatan Mineral Radioaktif dan Mineral Ikutan Radioaktif untuk Pembangkit Listrik Tenaga Nuklir guna Kepentingan Smelter, MIND ID dan Pusat Studi Energi UGM, 2024</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1531,7 +1531,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Rosita, W., Perdana, I.; Bendiyasa, I.M.; Anggara, F.; Petrus, H.T.B.M.; Prasetya, A.; Rodliyah, I. “Sequential alkaline-organic acid leaching process to enhance the recovery of rare earth elements from Indonesian coal fly ash”. Journal of Rare Earths, Volume 42(7), pp1366-1374 (2024). DOI: https://doi.org/10.1016/j.jre.2023.09.001 <a href=\"https://doi.org/10.1016/j.jre.2023.09.001\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Dea Anisa Ayu Besari, Ferian Anggara, Widya Rosita, Himawan TBM Petrus, “Characterization and Mode of Occurrence of Rare Earth Elements and Yttrium in Fly and Bottom ash from Coal-fired Power Plants in Java, Indonesia”, International Journal of Coal Science &amp; Technology, 9 (1), pp.  1-16, 2022. http://dx.doi.org/10.1007/s40789-022-00476-2 <a href=\"https://doi.org/10.1007/s40789-022-00476-2\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Estelita Togatorop, Tomo Suzuki-Muresan, Andang Widi Harto, “A Review on the Solubility of Crystalline Zirconium Dioxide and Thorium Dioxide”, AIP Conference Proceedings, 2501 (1), pp. 030002, 2022. https://doi.org/10.1063/5.0093941 <a href=\"https://doi.org/10.1063/5.0093941\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Widya Rosita, I. Made Bendiyasa, Indra Perdana and Ferian Anggara, “Recovery of rare earth elements and Yttrium from Indonesia coal fly ash using sulphuric acid leaching”, AIP Conference Proceedings, Vol. 2223, 050004 (2020), https://doi.org/10.1063/5.0000836. <a href=\"https://doi.org/10.1063/5.0000836\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Widya Rosita, I Made Bendiyasa, Indra Perdana, Ferian Anggara, “Sequential particle-size and magnetic separation for enrichment of rare-earth elements and yttrium in Indonesia coal fly ash”, Journal of Environmental Chemical Engineering, Vol. 8, issue 1, February 2020, Article number 103575. DOI: 10.1016/j.jece.2019.103575 <a href=\"https://doi.org/10.1016/j.jece.2019.103575\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1614,7 +1614,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian pengolahan limbah radioaktif dan pengembangan material alternatif untuk proteksi radiasi diarahkan pada pemanfaatan limbah industri, khususnya fly ash, steel slag, dan geopolimer, sebagai bahan perisai radiasi, serta pengembangan teknologi ekstraksi logam bernilai ekonomi dan unsur radioaktif dari mineral ikutan radioaktif. Pada periode 2026–2027, penelitian difokuskan pada karakterisasi bahan baku, kajian awal proses ekstraksi dan pemisahan unsur radioaktif, serta pengembangan komposisi awal beton dan geopolimer untuk aplikasi proteksi radiasi.</p><p>Pada periode 2028–2029, penelitian diarahkan pada pengujian kemampuan atenuasi radiasi dan sifat mekanik material alternatif, serta evaluasi dan optimasi proses ekstraksi logam bernilai ekonomi dan unsur radioaktif. Kegiatan penelitian juga mencakup optimasi komposisi beton berbasis fly ash, steel slag, dan geopolimer, serta evaluasi efisiensi proses, pengelolaan residu, dan aspek keselamatan untuk mendukung pengembangan teknologi yang berkelanjutan.</p><p>Pada periode 2030–2031, penelitian difokuskan pada validasi kinerja material perisai radiasi melalui simulasi dan pengujian eksperimental, pengembangan purwarupa, serta integrasi proses ekstraksi dan pengolahan limbah radioaktif. Tahap akhir diarahkan pada demonstrasi dan penerapan awal material alternatif untuk proteksi radiasi di fasilitas medis maupun nuklir, serta penguatan kerja sama dengan mitra industri dan institusi terkait. Capaian yang ditargetkan meliputi purwarupa material perisai radiasi tervalidasi, proses ekstraksi yang teroptimasi, serta publikasi ilmiah dan potensi hak kekayaan intelektual.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1707,7 +1707,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.16. Peta Jalan Penelitian Pengolahan Limbah Radioaktif dan Material Alternatif untuk Proteksi Radiasi · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1790,7 +1790,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian material Metal–Organic Framework (MOF) untuk adsorpsi limbah radioaktif diarahkan pada pengembangan material adsorben yang memiliki kapasitas dan selektivitas tinggi dalam mengikat radionuklida dari limbah radioaktif. Pada periode 2022–2026, penelitian difokuskan pada kajian sintesis dan karakterisasi berbagai jenis MOF, meliputi pengembangan metode sintesis, optimasi parameter sintesis, serta karakterisasi struktur, morfologi, luas permukaan, dan sifat fisikokimia material. Tahap ini ditujukan untuk memperoleh kandidat MOF yang potensial untuk aplikasi pengolahan limbah radioaktif.</p><p>Pada periode 2026–2029, penelitian diarahkan pada pengujian kemampuan adsorpsi material MOF melalui tahapan cold test menggunakan larutan simulasi nonradioaktif dan hot test menggunakan radioisotop atau limbah radioaktif aktual. Pengujian mencakup evaluasi kapasitas dan selektivitas adsorpsi, optimasi kondisi operasi, kinetika adsorpsi, serta stabilitas dan ketahanan material terhadap radiasi. Hasil pengujian digunakan untuk menentukan formulasi dan kondisi operasi yang optimum sebagai dasar pengembangan teknologi adsorpsi limbah radioaktif.</p><p>Pada periode 2029–2031, penelitian difokuskan pada hilirisasi awal material MOF melalui pengembangan purwarupa adsorben, peningkatan skala proses, serta validasi kinerja pada kondisi yang relevan dengan pengolahan limbah radioaktif. Kegiatan ini mencakup kajian kelayakan teknis, aspek keselamatan, keekonomian, serta peluang penerapan bersama mitra. Capaian yang ditargetkan pada tahun 2031 adalah tersedianya purwarupa material MOF yang tervalidasi dan memiliki potensi untuk diterapkan dalam sistem pengolahan limbah radioaktif, disertai publikasi ilmiah dan pengembangan hak kekayaan intelektual. Tahapan pengembangannya disajikan pada Gambar 2.17.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1883,7 +1883,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.17. Peta Jalan Penelitian Material MOF untuk Adsorpsi Limbah Radioaktif · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1966,7 +1966,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian unggulan teknologi produksi radioisotop medis menggunakan reaktor Aqueous Homogeneous Reactor (AHR) diarahkan pada pengembangan sistem produksi radioisotop dan radiofarmaka yang selamat, aman, dan mendukung kemandirian teknologi nuklir medis. Pada periode 2026–2028, penelitian difokuskan pada pengembangan desain sistem neutronik dan keselamatan reaktor AHR, perancangan sistem ekstraksi molibdenum (Mo) dan pengelolaan off-gas, serta pembuatan purwarupa nonradioaktif (cold prototype). Tahap ini juga mencakup simulasi sistem reaktor AHR untuk mengevaluasi karakteristik operasi dan potensi produksi radioisotop sebagai dasar pengembangan sistem yang terintegrasi.</p><p>Pada periode 2029–2031, penelitian diarahkan pada pengujian sistem ekstraksi menggunakan material nonradioaktif (cold test), pengembangan purwarupa reaktor berdaya nol (zero-power prototype), serta pengujian sistem secara terintegrasi menuju operasi daya penuh (full-power operation) untuk produksi radioisotop dan radiofarmaka. Pengembangan dilakukan secara bertahap dengan mempertimbangkan aspek keselamatan, keamanan, persyaratan regulasi, dan kesiapan teknologi. Capaian yang ditargetkan pada tahun 2031 adalah terwujudnya sistem produksi radioisotop medis berbasis reaktor AHR yang telah melalui tahapan pengujian dan validasi, serta memiliki kesiapan untuk dikembangkan menuju penerapan dan produksi radioisotop medis. Tahapan pengembangannya disajikan pada Gambar 2.18.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2059,7 +2059,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.18. Peta Jalan Penelitian Teknologi Produksi Radioisotop Medis Menggunakan Reaktor AHR · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2107,7 +2107,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Criticality Analysis of Subcritical Aqueous Homogeneous Assembly for Mo-99 production, PT INUKI, 2015–2016</li><li>Neutronic Analysis of Aqueous Homogeneous Reactor for Mo-99 Production, PT Ensterna Indonesia, 2017</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2155,7 +2155,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Andang Widi Harto, Kusnanto, Alexander Agung, Diva Jati Kanaya, M. Yayan Adi Putra, Dynamic modeling and simulation of the GAMA-AHR, Nuclear Engineering and Design, Volume 438, July 2025, 114085, https://doi.org/10.1016/j.nucengdes.2025.114085 <a href=\"https://doi.org/10.1016/j.nucengdes.2025.114085\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Andang Widi Harto, Alexander Agung, M. Yayan Adi Putra, Rayhan Alghiffari Azizi, R. Andika Putra Dwijayanto, 2024, Neutronic characteristics of the GAMA aqueous homogeneous reactor (GAMA-AHR, Nuclear Engineering and Design, 424. 113311, https://doi.org/10.1016/j.nucengdes.2024.113311 <a href=\"https://doi.org/10.1016/j.nucengdes.2024.113311\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Andang Widi Harto, Agus Budhie Wijatnaa, Nunung Prabaningrum, Alexander Agung, Kusnanto, M. Yayan Adi Putra, Nuha Amiratul Afifah, Qosam Imaduddin, Estimation of the 99Mo production capacity and radioactive waste of the GAMA-AHR conceptual design, Annals of Nuclear Energy, Vol. 239, 112603, 2026, https://doi.org/10.1016/j.anucene.2026.112603 <a href=\"https://doi.org/10.1016/j.anucene.2026.112603\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>Kusnanto , Andang Widi Harto, Nuha Amiratul Afifah, M. Yayan Adi Putra, Gaseous radioactive wastes treatment system of GAMA-AHR, Applied Radiation and Isotopes, Vol. 234, 112644, 2026, https://doi.org/10.1016/j.apradiso.2026.112644 <a href=\"https://doi.org/10.1016/j.apradiso.2026.112644\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2238,7 +2238,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian unggulan Mikrodosimetri untuk Terapi Partikel diarahkan pada pengembangan teknologi pengukuran distribusi energi radiasi pada skala mikroskopis untuk mendukung peningkatan akurasi dosimetri dan efektivitas terapi partikel, khususnya terapi proton dan ion berat. Pada tahun 2026, penelitian difokuskan pada pengembangan model dan simulasi mikrodosimeter menggunakan metode Monte Carlo untuk mengevaluasi karakteristik respons detektor terhadap berbagai jenis radiasi. Selanjutnya, pada tahun 2027, dilakukan pengujian eksperimental mikrodosimeter di fasilitas Heavy Ion Medical Accelerator in Chiba (HIMAC), QST Jepang, untuk memperoleh data pengukuran dan memvalidasi hasil simulasi. Pada tahun 2028, penelitian diarahkan pada penyiapan laboratorium spektroskopi di Departemen Teknik Nuklir dan Teknik Fisika UGM, termasuk pengembangan infrastruktur pengukuran dan analisis mikrodosimetri.</p><p>Pada periode 2029–2030, penelitian difokuskan pada implementasi mikrodosimeter di UGM, integrasi perangkat pengukuran, serta pengujian dan evaluasi kinerja sistem mikrodosimetri. Pengembangan selanjutnya diarahkan pada penguatan kapasitas penelitian dan layanan Quality Assurance (QA) serta commissioning dalam bidang Relative Biological Effectiveness (RBE) untuk aplikasi terapi proton dan partikel berat. Capaian yang ditargetkan pada tahun 2030 adalah tersedianya sistem mikrodosimetri yang telah diuji dan dapat menjadi landasan pengembangan pusat penelitian dan layanan QA serta commissioning berbasis RBE untuk mendukung pengembangan fasilitas terapi partikel di Indonesia dan kawasan Asia Tenggara. Tahapan pengembangannya disajikan pada Gambar 2.19.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2331,7 +2331,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.19. Peta Jalan Penelitian Mikrodosimetri untuk Terapi Partikel · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2414,7 +2414,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penelitian unggulan Dosimetri dan Proteksi Radiasi di Radiodiagnostik, Radioterapi, dan Kedokteran Nuklir dikembangkan melalui dua fokus penelitian utama, yaitu dosimetri dan proteksi radiasi. Pada periode 2026–2028, penelitian dosimetri diarahkan pada pengembangan dan optimasi metode perhitungan dosis internal maupun eksternal menggunakan pendekatan analitis dan simulasi berbasis Monte Carlo serta Open3D Dose. Sementara itu, penelitian proteksi radiasi difokuskan pada simulasi dan optimasi desain perisai radiasi (shielding) untuk fasilitas radiodiagnostik, radioterapi, dan kedokteran nuklir menggunakan berbagai material alternatif, seperti beton berbasis fly ash, steel slag, geopolimer, serta konfigurasi multilayer shielding. Tahap ini diakhiri dengan validasi hasil simulasi melalui data klinis, pengukuran lapangan, dan pengujian eksperimental material.</p><p>Pada periode 2029–2031, penelitian dosimetri diarahkan pada pengembangan metodologi lanjutan, khususnya pemodelan biokinetik, dosimetri organ, serta evaluasi distribusi dosis pada radioterapi konvensional dan terapi partikel. Secara paralel, penelitian proteksi radiasi difokuskan pada pengembangan dan optimasi desain shielding untuk teknologi radioterapi lanjutan, termasuk proton therapy, carbon-ion therapy, dan Boron Neutron Capture Therapy (BNCT), dengan mempertimbangkan karakteristik radiasi sekunder dan efektivitas sistem multilayer shielding. Pengembangan selanjutnya mencakup integrasi metode, uji penerapan bersama fasilitas mitra, serta penyusunan panduan teknis dan perangkat lunak bantu dosimetri maupun optimasi desain proteksi radiasi. Capaian yang ditargetkan pada tahun 2031 adalah tersedianya metode dosimetri dan rekomendasi desain perisai radiasi yang tervalidasi untuk mendukung keselamatan dan pengembangan fasilitas pelayanan kesehatan. Tahapan pengembangannya disajikan pada Gambar 2.20.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2507,7 +2507,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.20. Peta Jalan Penelitian Dosimetri dan Proteksi Radiasi di Radiodiagnostik, Radioterapi, dan Kedokteran Nuklir · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

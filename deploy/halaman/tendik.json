@@ -779,7 +779,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>S.Sos.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1043,7 +1043,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>S.Sos.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1428,7 +1428,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>S.S.T.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2168,7 +2168,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>S.Pd.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2553,7 +2553,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>S.Kom.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3055,7 +3055,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p>A.Md.</p>",
-              "text_color": "#636363",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",

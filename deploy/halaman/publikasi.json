@@ -57,7 +57,7 @@
      "elType": "widget",
      "settings": {
       "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Penelitian &nbsp;/&nbsp; Publikasi",
-      "text_color": "rgba(255,255,255,0.8)",
+      "text_color": "#FFFFFF",
       "align": "left",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -242,7 +242,7 @@
         "_id": "34533e6"
        }
       ],
-      "text_color": "#333333",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_size": {
@@ -508,7 +508,7 @@
               "_id": "f0abb00"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -636,7 +636,7 @@
               "_id": "d857c82"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -764,7 +764,7 @@
               "_id": "a556aed"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -892,7 +892,7 @@
               "_id": "8dc172e"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1020,7 +1020,7 @@
               "_id": "c5b3510"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1148,7 +1148,7 @@
               "_id": "ea959f4"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1276,7 +1276,7 @@
               "_id": "9861571"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1404,7 +1404,7 @@
               "_id": "0bf2f0d"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1532,7 +1532,7 @@
               "_id": "851d254"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1660,7 +1660,7 @@
               "_id": "4445ae2"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1788,7 +1788,7 @@
               "_id": "e08f9cd"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -1923,7 +1923,7 @@
               "_id": "333f9c7"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -2051,7 +2051,7 @@
               "_id": "07d875f"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {
@@ -2188,7 +2188,7 @@
               "_id": "f4a113f"
              }
             ],
-            "text_color": "#333333",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_size": {

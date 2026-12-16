@@ -277,7 +277,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p><strong>Departemen</strong></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -707,7 +707,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p><strong>Program Studi Sarjana</strong></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1147,7 +1147,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p><strong>Program Studi Sarjana</strong></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1587,7 +1587,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p><strong>Program Studi Magister</strong></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",

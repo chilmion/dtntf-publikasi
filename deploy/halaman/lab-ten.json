@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/laboratorium-v2/\" style=\"color:#073C64;text-decoration:none\">Laboratorium</a> › Lab Teknologi Energi Nuklir (TEN)</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -109,7 +109,7 @@
        "settings": {
         "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
         "header_size": "span",
-        "title_color": "#C8E86D",
+        "title_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "600",
@@ -344,7 +344,7 @@
            "settings": {
             "title": "Kepala Laboratorium",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -457,7 +457,7 @@
            "settings": {
             "title": "Laboran",
             "header_size": "span",
-            "title_color": "#C8E86D",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -531,7 +531,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Email: <a href=\"mailto:lab-ten.ft@ugm.ac.id\" style=\"color:#C8E86D\">lab-ten.ft@ugm.ac.id</a></p>",
+        "editor": "<p>Email: <a href=\"mailto:lab-ten.ft@ugm.ac.id\" style=\"color:#FFFFFF\">lab-ten.ft@ugm.ac.id</a></p>",
         "text_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -645,7 +645,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<ul><li>Praktikum Deteksi dan Pengukuran Radiasi yang dilaksanakan setiap semester.</li><li>Praktikum Radiokimia setiap semester genap.</li><li>Praktikum Sistem Pengukuran setiap semester genap.</li></ul>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1510,7 +1510,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Riset yang dilakukan sebagian besar bersifat numerik berkaitan dengan pengembangan desain reaktor nuklir maju (advanced nuclear reactor), serta riset komposisi agregat beton tahan radiasi menggunakan bahan-bahan lokal.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1633,7 +1633,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<ul><li>Pemetaan Paparan Radiasi di Instalasi Radiologi Rumah Sakit Akademik Universitas Gadjah Mada.</li><li>Pemetaan Paparan Radiasi di Ruang Rontgen RSU Islam Klaten.</li><li>Pelatihan Dasar-dasar Keselamatan Radiasi untuk Proteksi Diri Satuan Kimia Biologi Radiasi (KBR).</li><li>Pemetaan Paparan Radiasi di Ruang CT-Scan RSU Islam Klaten.</li></ul>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -2236,7 +2236,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Sumber radiasi jenis Co-60, Cs-137, Am-241, Sr-90, Na-22, Ra-226, dan Th-232 untuk praktikum interaksi radiasi dan kalibrasi detektor.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2367,7 +2367,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mendeteksi radiasi lingkungan dan kontaminasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2498,7 +2498,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mendeteksi, melacak lokasi, mengukur tingkat dosis, dan mengidentifikasi radionuklida secara cepat.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2629,7 +2629,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Melatih operator dan tim teknis mengoperasikan, memelihara, dan merespons alarm sistem deteksi radiasi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2760,7 +2760,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mendeteksi dan mencacah radiasi pengion (alfa, beta, gamma).</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2891,7 +2891,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mengukur sinar gamma dan sinar-X serta menganalisis energinya.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3022,7 +3022,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Mendeteksi, melacak lokasi, dan mengukur paparan radiasi di lapangan.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3153,7 +3153,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Komputer kerja dengan piranti lunak perhitungan reaksi nuklir dan fluida dinamik (SRAC) untuk pemodelan serta analisis keselamatan reaktor maju.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3272,7 +3272,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Prosedur Operasional Standar laboratorium.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -3397,7 +3397,7 @@
             "title": "POS Bebas Laboratorium",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -3555,7 +3555,7 @@
             "title": "POS Peminjaman Alat Laboratorium",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -3713,7 +3713,7 @@
             "title": "POS Pendaftaran Praktikum DPR",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -3871,7 +3871,7 @@
             "title": "POS Penggunaan Ruang dan Fasilitas",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",
@@ -4029,7 +4029,7 @@
             "title": "POS Kunjungan Laboratorium",
             "header_size": "h3",
             "align": "left",
-            "title_color": "#073C64",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Plus Jakarta Sans",
             "typography_font_weight": "500",

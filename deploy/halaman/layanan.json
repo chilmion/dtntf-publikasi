@@ -57,7 +57,7 @@
      "elType": "widget",
      "settings": {
       "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Pendidikan &nbsp;/&nbsp; Layanan Akademik",
-      "text_color": "rgba(255,255,255,0.8)",
+      "text_color": "#FFFFFF",
       "align": "left",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -279,7 +279,7 @@
        "elType": "widget",
        "settings": {
         "editor": "Akses cepat ke layanan akademik departemen dan universitas.",
-        "text_color": "#333333",
+        "text_color": "#161616",
         "align": "left",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -452,7 +452,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pelaksanaan kegiatan kerja praktik mahasiswa DTNTF, mulai dari pengajuan hingga laporan.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -653,7 +653,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pelaksanaan program magang industri berbobot 4 SKS bagi mahasiswa DTNTF.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -854,7 +854,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pengajuan dan pelaksanaan kegiatan magang non-SKS mahasiswa DTNTF.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -1055,7 +1055,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pelaksanaan tugas akhir mahasiswa, dari pengajuan topik hingga ujian pendadaran.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -1256,7 +1256,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur dan ketentuan tata tulis penyusunan naskah skripsi mahasiswa DTNTF.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -1457,7 +1457,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pendaftaran dan pelaksanaan yudisium kelulusan mahasiswa DTNTF.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -1658,7 +1658,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pengecekan pemenuhan persyaratan IPK dan capaian pembelajaran lulusan (CPL).</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -1859,7 +1859,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pengajuan surat bebas fasilitas laboratorium di lingkungan DTNTF.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -2060,7 +2060,7 @@
          "elType": "widget",
          "settings": {
           "editor": "<p>Prosedur pengajuan dan pelaksanaan ujian tengah/akhir semester (UTS/UAS) susulan mahasiswa.</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "align": "left",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",

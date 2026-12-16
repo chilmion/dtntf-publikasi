@@ -56,7 +56,7 @@
      "elType": "widget",
      "settings": {
       "editor": "<a href=\"/new/\">Beranda</a> &nbsp;/&nbsp; Pengabdian &nbsp;/&nbsp; Galeri",
-      "text_color": "rgba(255,255,255,0.8)",
+      "text_color": "#FFFFFF",
       "align": "left",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -279,7 +279,7 @@
        "elType": "widget",
        "settings": {
         "editor": "Foto kegiatan pengabdian yang dilakukan dosen dan mahasiswa departemen.",
-        "text_color": "#333333",
+        "text_color": "#161616",
         "align": "left",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -403,7 +403,7 @@
          "settings": {
           "editor": "<p>Penyerahan dokumen kegiatan pengabdian kepada sekolah mitra.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -488,7 +488,7 @@
          "settings": {
           "editor": "<p>Unit demo destilasi portabel kapasitas 10 kg untuk masyarakat.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -573,7 +573,7 @@
          "settings": {
           "editor": "<p>Penyerahan buku saku teknologi nuklir kepada mitra.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -658,7 +658,7 @@
          "settings": {
           "editor": "<p>Penyampaian materi kepada warga dalam kegiatan pengabdian.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -743,7 +743,7 @@
          "settings": {
           "editor": "<p>Kegiatan Marhaban Ya Ramadan bersama warga dan mahasiswa.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -828,7 +828,7 @@
          "settings": {
           "editor": "<p>Pelatihan keamanan nuklir di Departemen Teknik Nuklir dan Teknik Fisika.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -913,7 +913,7 @@
          "settings": {
           "editor": "<p>Layanan riset dan konsultasi bangunan pintar dan hijau bersama mitra.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -998,7 +998,7 @@
          "settings": {
           "editor": "<p>Penyerahan rancangan tata ruang kepada mitra rumah sakit (RSI Klaten).</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {
@@ -1083,7 +1083,7 @@
          "settings": {
           "editor": "<p>Dokumentasi tim produksi video bersama dosen dan mahasiswa.</p>",
           "align": "center",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_size": {

@@ -566,7 +566,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU., ASEAN Eng.</p>",
-                "text_color": "#D6E2EC",
+                "text_color": "#FFFFFF",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -595,7 +595,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p><a href=\"mailto:kadep-tntf.ft@ugm.ac.id\" style=\"color:#D6E2EC\">kadep-tntf.ft@ugm.ac.id</a></p>",
-              "text_color": "#D6E2EC",
+              "text_color": "#FFFFFF",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -883,7 +883,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.T., IPU.</p>",
-                "text_color": "#D6E2EC",
+                "text_color": "#FFFFFF",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -912,7 +912,7 @@
              "elType": "widget",
              "settings": {
               "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#D6E2EC\">sekdep-tntf.ft@ugm.ac.id</a></p>",
-              "text_color": "#D6E2EC",
+              "text_color": "#FFFFFF",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1322,7 +1322,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>M.T., Ph.D., IPU.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -1350,8 +1350,8 @@
              "id": "d7f30557",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:kaprodi-stn.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-stn.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:kaprodi-stn.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-stn.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1370,7 +1370,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-stn.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-stn.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-stn.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-stn.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -1638,7 +1638,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -1666,8 +1666,8 @@
              "id": "d7f3fccf",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:kaprodi-mtf.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-mtf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:kaprodi-mtf.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-mtf.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -1686,7 +1686,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-mtf.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-mtf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-mtf.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-mtf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -1955,7 +1955,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.T., M.Sc., IPM.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -1983,8 +1983,8 @@
              "id": "d7f4f447",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:kaprodi-stf.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-stf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:kaprodi-stf.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-stf.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2003,7 +2003,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-stf.ft@ugm.ac.id\" style=\"color:#636363\">kaprodi-stf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:kaprodi-stf.ft@ugm.ac.id\" style=\"color:#161616\">kaprodi-stf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -2394,7 +2394,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.Si., M.Sc., Ph.D.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -2422,8 +2422,8 @@
              "id": "d7f6488c",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:sekprodi-stn.ft@ugm.ac.id\" style=\"color:#636363\">sekprodi-stn.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:sekprodi-stn.ft@ugm.ac.id\" style=\"color:#161616\">sekprodi-stn.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2442,7 +2442,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekprodi-stn.ft@ugm.ac.id\" style=\"color:#636363\">sekprodi-stn.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekprodi-stn.ft@ugm.ac.id\" style=\"color:#161616\">sekprodi-stn.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -2711,7 +2711,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Eng., IPP.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -2739,8 +2739,8 @@
              "id": "d7f74004",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:sekprodi-stf.ft@ugm.ac.id\" style=\"color:#636363\">sekprodi-stf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:sekprodi-stf.ft@ugm.ac.id\" style=\"color:#161616\">sekprodi-stf.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -2759,7 +2759,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekprodi-stf.ft@ugm.ac.id\" style=\"color:#636363\">sekprodi-stf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekprodi-stf.ft@ugm.ac.id\" style=\"color:#161616\">sekprodi-stf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -3150,7 +3150,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU., ASEAN Eng.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -3178,8 +3178,8 @@
              "id": "d7f89449",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#636363\">lab-sstk.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#161616\">lab-sstk.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3198,7 +3198,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#636363\">lab-sstk.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-sstk.ft@ugm.ac.id\" style=\"color:#161616\">lab-sstk.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -3467,7 +3467,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., Ph.D.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -3495,8 +3495,8 @@
              "id": "d7f98bc1",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#636363\">lab-renewableenergy.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#161616\">lab-renewableenergy.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3515,7 +3515,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#636363\">lab-renewableenergy.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#161616\">lab-renewableenergy.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -3784,7 +3784,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU., ASEAN Eng.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -3812,8 +3812,8 @@
              "id": "d7fa8339",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#636363\">lab-komputasidtntf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#161616\">lab-komputasidtntf.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -3832,7 +3832,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#636363\">lab-komputasidtntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-komputasidtntf.ft@ugm.ac.id\" style=\"color:#161616\">lab-komputasidtntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -4101,7 +4101,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.T., IPU.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -4129,8 +4129,8 @@
              "id": "d7fb7ab1",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:lab-prosesnuklir.ft@ugm.ac.id\" style=\"color:#636363\">lab-prosesnuklir.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:lab-prosesnuklir.ft@ugm.ac.id\" style=\"color:#161616\">lab-prosesnuklir.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4149,7 +4149,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-prosesnuklir.ft@ugm.ac.id\" style=\"color:#636363\">lab-prosesnuklir.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-prosesnuklir.ft@ugm.ac.id\" style=\"color:#161616\">lab-prosesnuklir.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -4418,7 +4418,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -4446,8 +4446,8 @@
              "id": "d7fc7229",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#161616\">sekdep-tntf.ft@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4466,7 +4466,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#636363\">sekdep-tntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sekdep-tntf.ft@ugm.ac.id\" style=\"color:#161616\">sekdep-tntf.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -4857,7 +4857,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -4885,8 +4885,8 @@
              "id": "d7fdc66e",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:a_agung@ugm.ac.id\" style=\"color:#636363\">a_agung@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:a_agung@ugm.ac.id\" style=\"color:#161616\">a_agung@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -4905,7 +4905,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:a_agung@ugm.ac.id\" style=\"color:#636363\">a_agung@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:a_agung@ugm.ac.id\" style=\"color:#161616\">a_agung@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -5174,7 +5174,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.T., IPU., ASEAN Eng.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -5202,8 +5202,8 @@
              "id": "d7febde6",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:andangwh@ugm.ac.id\" style=\"color:#636363\">andangwh@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:andangwh@ugm.ac.id\" style=\"color:#161616\">andangwh@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5222,7 +5222,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:andangwh@ugm.ac.id\" style=\"color:#636363\">andangwh@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:andangwh@ugm.ac.id\" style=\"color:#161616\">andangwh@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -5491,7 +5491,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., IPU., ASEAN Eng.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -5519,8 +5519,8 @@
              "id": "d7ffb55e",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:faridah@ugm.ac.id\" style=\"color:#636363\">faridah@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:faridah@ugm.ac.id\" style=\"color:#161616\">faridah@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5539,7 +5539,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:faridah@ugm.ac.id\" style=\"color:#636363\">faridah@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:faridah@ugm.ac.id\" style=\"color:#161616\">faridah@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false
@@ -5808,7 +5808,7 @@
                "elType": "widget",
                "settings": {
                 "editor": "<p>S.T., M.Sc., Ph.D., IPU.</p>",
-                "text_color": "#636363",
+                "text_color": "#161616",
                 "typography_typography": "custom",
                 "typography_font_family": "Barlow",
                 "typography_font_weight": "400",
@@ -5836,8 +5836,8 @@
              "id": "d800acd6",
              "elType": "widget",
              "settings": {
-              "editor": "<p><a href=\"mailto:sentagi@ugm.ac.id\" style=\"color:#636363\">sentagi@ugm.ac.id</a></p>",
-              "text_color": "#636363",
+              "editor": "<p><a href=\"mailto:sentagi@ugm.ac.id\" style=\"color:#161616\">sentagi@ugm.ac.id</a></p>",
+              "text_color": "#161616",
               "typography_typography": "custom",
               "typography_font_family": "Barlow",
               "typography_font_weight": "400",
@@ -5856,7 +5856,7 @@
              },
              "elements": [],
              "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sentagi@ugm.ac.id\" style=\"color:#636363\">sentagi@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:sentagi@ugm.ac.id\" style=\"color:#161616\">sentagi@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": false

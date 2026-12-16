@@ -43,7 +43,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/kbk-v2/\" style=\"color:#073C64;text-decoration:none\">KBK</a> › Energi Nuklir dan Energi Terbarukan</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -455,7 +455,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK ENET 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen melalui sebelas riset unggulan. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap riset unggulan.</p><p>Penelitian pada Sub-KBK Energi Nuklir diarahkan pada pengembangan PLTN skala kecil melalui dua riset unggulan yang berkedudukan setara, yaitu Gama-MSR dan Gama-Float. Keduanya dituntaskan sampai desain konseptual, dilengkapi persyaratan tapak reaktor, dan disiapkan antarmukanya dengan pembangkit terbarukan. Aspek keselamatan, keamanan, dan safeguards (3S) dimuat secara eksplisit pada peta jalan kedua riset tersebut, bersama penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi mendukung keduanya.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -575,7 +575,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p style=\"text-align:center\">Gambar 2.2. Peta Jalan Penelitian KBK Energi Nuklir dan Energi Terbarukan 2026–2031 · <em>Klik gambar untuk memperbesar</em></p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -739,7 +739,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Bidang keilmuan aktif</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -883,7 +883,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Energi Nuklir, Energi Terbarukan</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -1114,7 +1114,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p>Klik judul riset unggulan di bawah untuk melihat deskripsi, penanggung jawab, peta jalan penelitian, serta capaian riset.</p>",
-        "text_color": "#636363",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1367,7 +1367,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Gama-MSR adalah konsep reaktor garam cair berdaya kecil yang dikembangkan KBK ENET dengan bahan bakar berbasis torium. Bahan bakar berwujud cair memungkinkan reaktor beroperasi pada tekanan rendah, sedangkan pemakaian torium sejalan dengan potensi torium di dalam negeri. Riset ini merupakan satu dari dua teknologi dalam pengembangan PLTN skala kecil (small-scale nuclear power plant), yang menjadi kegiatan utama Sub-KBK Energi Nuklir.</p><p>Kajian yang sudah berjalan mencakup analisis kisi reaktor garam cair, analisis burnup dan parameter neutronik Gama-MSR, penilaian keselamatan desain TMSR 500, serta paten Reaktor Nuklir Garam Cair Pasif. Sampai 2031 riset ini diarahkan untuk menuntaskan desain konseptual, merumuskan persyaratan tapak reaktor, dan menyiapkan antarmuka reaktor dengan pembangkit terbarukan. Aspek keselamatan (safety), keamanan (security), dan safeguards (3S) dimasukkan secara eksplisit sejak tahap desain, yaitu analisis keselamatan teras dan sistem pasif, keamanan fisik, dan safeguards by design, dengan dukungan kompetensi 3S dosen Sub-KBK Energi Nuklir. Analisis deterministik itu dilengkapi penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1, mulai dari kejadian pemicu khas reaktor garam cair, lalu pohon kejadian dan pohon kegagalan, sampai kuantifikasi risiko dengan ketidakpastian. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi juga mendukung riset ini. Tahapan pengembangannya disajikan pada Gambar 2.3.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1460,7 +1460,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.3. Peta Jalan Penelitian Gama-MSR · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1508,7 +1508,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Pengembangan Reaktor Mikro MSR untuk propulsi dan aplikasi antariksa (Space Reactor), ERIC UGM, 2024</li><li>Pengembangan PLTN Terapung GAMA-MSR Multifungsi Berbasis Potensi Thorium Lokal, UGM, 2025</li><li>Pengembangan Pembangkit Listrik Mikro Reaktor Nuklir untuk Daerah 3T, DTNTF UGM, 2020</li><li>Pemodelan Neutronika dan Termal Hidraulika PLTN SMR SMART 100 MWe, LPDP–BRIN, 2021</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1556,7 +1556,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>A. W. Harto, Kusnanto, M. A. A. F. Pasha, M. Y. A. Putra, D. A. A. N. Royyan, “Analysis neutronic performance of the GAMA microreactor heat pipe,” Nuclear Analysis, vol. 5, 100239, 2026. <a href=\"https://doi.org/10.1016/j.nucana.2026.100239\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. W. Harto, Kusnanto, A. Agung, M. Y. A. Putra, “Design of GAMA-SHP microreactor for outer space application: Neutronic study,” Nuclear Engineering and Design, vol. 441, 114167, 2025. <a href=\"https://doi.org/10.1016/j.nucengdes.2025.114167\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. W. Harto, A. Agung, M. Y. A. Putra, D. J. Kanaya, “Burnup and neutronic parameter analysis of GAMA Molten Salt Reactor (GAMA-MSR),” Annals of Nuclear Energy, vol. 207, 110703, 2024. <a href=\"https://doi.org/10.1016/j.anucene.2024.110703\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. W. Harto, A. Agung, Sihana, M. Y. A. Putra, R. A. Azizi, D. J. Kanaya, A. R. P. Gusti, R. A. P. Dwijayanto, “Neutronic characteristic analysis of the GAMA microreactor,” Heliyon, vol. 10, no. 9, e30707, 2024. <a href=\"https://doi.org/10.1016/j.heliyon.2024.e30707\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>L. H. Nahari, A. Sumarno, A. K. Dewi, H. H. Nababan, A. W. Harto, Sihana, A. Agung, “Preliminary analysis of the core design for Indonesia Micro Reactor (IMR-13),” Nuclear Engineering and Design, vol. 419, 112989, 2024. <a href=\"https://doi.org/10.1016/j.nucengdes.2024.112989\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1639,7 +1639,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Gama-Float adalah konsep PLTN terapung berdaya kecil dengan reaktor air bertekanan, yang dikembangkan KBK ENET untuk memasok energi bagi kawasan terpencil dan kepulauan. Teras reaktornya dirancang dengan bahan bakar toleran kecelakaan (accident tolerant fuel, ATF), termasuk varian dengan penambahan torium. Teras ini dirancang tanpa boron terlarut, dan ciri tersebut menentukan persoalan shutdown margin, koefisien reaktivitas moderator, dan operasi mengikuti beban yang dikerjakan pada 2027–2031. Riset ini merupakan teknologi kedua dalam pengembangan PLTN skala kecil pada Sub-KBK Energi Nuklir dan berkedudukan setara dengan Gama-MSR.</p><p>Kajian yang sudah berjalan mencakup neutronik dan termohidrolika teras reaktor terapung, perilaku pendingin ketika lambung bergerak, analisis kecelakaan hilang aliran, optimasi racun dapat bakar, serta kuantifikasi propagasi ketidakpastian dari perangkat bahan bakar ke parameter keselamatan teras. Sampai 2031 riset ini diarahkan untuk menuntaskan desain konseptual, merumuskan persyaratan tapak reaktor, dan menyiapkan antarmuka reaktor dengan pembangkit terbarukan. Rencana 2027–2031 disusun dengan satu tema per tahun. Aspek keselamatan (safety), keamanan (security), dan safeguards (3S) dimasukkan secara eksplisit sejak tahap desain, yaitu analisis keselamatan untuk kecelakaan dan gerak lambung, keamanan fisik di perairan, serta safeguards untuk bahan bakar ATF, dengan dukungan kompetensi 3S dosen Sub-KBK Energi Nuklir. Analisis deterministik itu dilengkapi penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1, mulai dari kejadian pemicu termasuk yang khas reaktor terapung, lalu pohon kejadian dan pohon kegagalan, sampai kuantifikasi risiko dengan ketidakpastian. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi juga mendukung riset ini. Tahapan pengembangannya disajikan pada Gambar 2.4.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1732,7 +1732,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.4. Peta Jalan Penelitian Gama-Float · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1780,7 +1780,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Pengembangan Reaktor Nuklir Terapung sebagai Wahana Pemenuhan Energi di Kawasan Terpencil (Gama-Float), PDUPT Kemendikbudristek, 2022–2024</li><li>Pengembangan Desain Konseptual Teras Reaktor Nuklir Terapung Berbasis Accident Tolerant Fuel untuk Daerah Terpencil, Penelitian Fundamental, 2025</li><li>Studi Multifisika Accident Tolerant Fuel dengan Penambahan Thorium, Penelitian Fundamental, 2024</li><li>Pengembangan Reactor Vessel MMPP Merah Putih, Pusat Kajian LKFT UGM dan PT PAL, 2026</li><li>Studi PLTN Berdaya Rendah untuk Indonesia, PT PLN (Persero), 2022</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1828,7 +1828,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>I. P. K. Kuumbara, A. Agung, Sihana, “Subchannel analysis on KLT-40S in determining MDNBR during loss-of-flow accident using SUBCHANFLOW,” AIP Conf. Proc. 3120, 020014, 2025. <a href=\"https://doi.org/10.1063/5.0229864\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>D. A. Prasetyo, A. Agung, Sihana, “Optimizing the placement and content of burnable poison in Gama-Float reactor’s fuel assembly,” Asia-Pacific Journal of Science and Technology, vol. 29, no. 6, 2024. <a href=\"https://doi.org/10.14456/apst.2024.98\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. A. Mahfudz, A. Agung, A. W. Harto, “Investigation on Neutronic Parameters of the KLT-40S Reactor Core with U3Si2-FeCrAl using SCALE code,” Journal of Engineering and Technological Sciences, vol. 55, no. 1, pp. 22–30, 2023. <a href=\"https://doi.org/10.5614/j.eng.technol.sci.2023.55.1.3\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>D. F. Fajri, A. Agung, A. W. Harto, “The Study of Floating Nuclear Power Plant Reactor Core Neutronic Parameters Using Scale 6.1 Code,” International Journal on Advanced Science Engineering and Information Technology, vol. 10, no. 5, pp. 1774–1783, 2020. <a href=\"https://doi.org/10.18517/ijaseit.10.5.6609\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. Kristanto, A. Agung, K. Suryopratomo, “Thermal-hydraulics Operation Parameters Modeling and Analysis of KLT-40S Reactor at Steady-State and Transient Condition using RELAP5-3D,” IJASEIT, vol. 10, no. 3, pp. 937–944, 2020. <a href=\"https://doi.org/10.18517/ijaseit.10.3.7622\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1911,7 +1911,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Energi surya tersedia hampir di seluruh wilayah Indonesia dan merupakan teknologi terbarukan dengan rekam jejak publikasi terbanyak di KBK ENET. Kajiannya membentang dari rekayasa sel surya silikon heterojunction dan hibrid Si/organik sampai sistem pembangkit, yaitu PLTS atap terhubung jaringan, PLTS terapung, dan pemompaan air tenaga surya.</p><p>Sampai 2031 riset ini diarahkan pada kinerja dan keandalan sistem surya di kondisi lapangan serta pada data sumber daya surya di calon tapak. Seperti tujuh riset unggulan terbarukan lainnya, riset ini menghasilkan profil teknologi berformat sama, yang memuat kesiapan, kinerja, kebutuhan sumber daya dan tapak, serta biaya, sebagai masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.5.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2004,7 +2004,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.5. Peta Jalan Penelitian Energi Surya · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2087,7 +2087,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Energi air mencakup pembangkit listrik tenaga air dari skala besar sampai mikrohidro. Bagi sistem hibrida, tenaga air penting karena keluarannya dapat diatur dan dapat dipadukan dengan penyimpanan energi. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.</p><p>Kajian yang sudah ada meliputi dampak perubahan iklim dan tata guna lahan terhadap ketersediaan air bagi PLTA di Indonesia serta pemulihan energi dari air buangan menara pendingin untuk mikrohidro. KBK juga menyusun modul pelatihan pumped storage hydropower bagi Kementerian ESDM. Sampai 2031 riset ini diarahkan pada pemetaan potensi tenaga air di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.6.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2180,7 +2180,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.6. Peta Jalan Penelitian Energi Air · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2263,7 +2263,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Kecepatan angin di banyak wilayah Indonesia tergolong rendah sampai sedang dan sangat bergantung pada lokasi, sehingga kecocokan energi angin harus dinilai tapak demi tapak. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.</p><p>Kajian yang sudah ada meliputi pengaruh bentuk saluran masuk dan flens terhadap kinerja difuser turbin angin, sistem pemantauan energi surya dan angin, serta pemakaian angin bersama surya untuk memasok sistem produksi hidrogen. Sampai 2031 riset ini diarahkan pada pengukuran dan pemetaan sumber daya angin di calon tapak serta pada turbin yang sesuai untuk kecepatan angin rendah. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.7.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2356,7 +2356,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.7. Peta Jalan Penelitian Energi Angin · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2439,7 +2439,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Biomassa adalah sumber terbarukan yang keluarannya dapat diatur, sehingga dapat mengimbangi pasokan surya dan angin yang berubah-ubah. Teknologi ini memiliki purwarupa dan kekayaan intelektual terbanyak di KBK ENET, antara lain mikro boiler biomassa untuk UMKM tahu, pembangkit listrik tenaga biomassa 10 kWe untuk wilayah 3T, multigrain dryer, dan peralatan penyulingan minyak atsiri.</p><p>Riset ini juga mencakup bahan bakar nabati dari biji non-pangan melalui esterifikasi in situ, pemurnian biogas, dan kajian co-firing. Sampai 2031 riset ini diarahkan pada peningkatan efisiensi dan pengendalian emisi peralatan termal, uji jangka panjang di mitra, serta penilaian ketersediaan bahan baku di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.8.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2532,7 +2532,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.8. Peta Jalan Penelitian Biomassa · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2580,7 +2580,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>Studi Parametrik Proses Simultan Ekstraksi dan (Trans)Esterifikasi dari Biji Kemiri Sunan, 2026</li><li>Riset Hilirisasi Teknologi Mikro Boiler Biomassa untuk UMKM Tahu, Matching Fund DIKTI dan PT Syahir Engineering Utama, 2021</li><li>Pengembangan PLTBm 10 kWe untuk elektrifikasi wilayah 3T, Matching Fund DIKTI dan PT PLN (Persero), 2022</li><li>Pengembangan multigrain dryer berbahan bakar biomassa: tungku, air pre-heater, dan optimasi CFD, 2024–2026</li><li>Pengembangan Purwarupa Mesin Uap Piston untuk Pembangkit Hibrida Solar Termal dan Biomassa Mikro, UGM, 2023</li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2628,7 +2628,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<ul><li>F. A. Jalil, K. Asif, N. Prabaningrum, Kusnanto, “Biodiesel Preparation by Optimization of Rubber Seed In Situ Esterification,” Journal of Renewable Energy and Environment, vol. 13, no. 2, pp. 1–11, 2026. <a href=\"https://doi.org/10.30501/jree.2026.499402.2232\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>F. Kasim, A. W. Harto, R. F. Barley, L. A. Kahfi, M. Y. A. Putra, F. A. Jalil, “Design and Optimization of Shell and Tube Heat Exchanger (STHE) in Continuous Flow Multigrain Dryer Fueled by Biomass Using CFD,” Journal of Advanced Research in Numerical Heat Transfer, 2025. <a href=\"https://doi.org/10.37934/arnht.34.1.5374\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>N. A. Mufidah, A. D. Cahyani, N. Prabaningrum, Kusnanto, “Acid Value Reduction of Calophyllum inophyllum Oil by Oilseeds In situ Esterification Using Sulfuric Acid Catalyzed Methanol and Isopropyl Alcohol Mixture,” IOP Conf. Ser.: Earth and Environmental Science, vol. 927, 012010, 2021. <a href=\"https://doi.org/10.1088/1755-1315/927/1/012010\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>A. Pertiwiningrum, M. A. Wuri, W. L. Pamb, L. M. Yusiati, A. W. Harto, N. A. Fitriyanto, “The Utilization of Biogas Sludge Biochar to Lead Zero Waste System in Biogas Implementation: The Effect of Volume on Carbon Dioxide and Methane Content,” International Journal of GEOMATE, vol. 20, no. 79, 2021. <a href=\"https://doi.org/10.21660/2021.79.gx388\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li><li>N. Prabaningrum, Mondjo, G. Dwiputra, P. D. Anwar, A. N. Meilani, A. Istiqomah, “Optimization of In Situ Esterification of Reutealis trisperma Seeds,” AIP Conf. Proc. 2223, 020007, 2020. <a href=\"https://doi.org/10.1063/5.0004385\" target=\"_blank\" rel=\"noopener\">DOI ↗</a></li></ul>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2711,7 +2711,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Panas bumi menyediakan pasokan yang stabil sepanjang waktu, tetapi hanya tersedia di lokasi tertentu. Karena itu kecocokannya dengan sistem hibrida sangat ditentukan oleh tapak yang dipilih.</p><p>Kajian KBK ENET pada teknologi ini meliputi analisis termodinamika dan keekonomian pembangkit uap kering dan siklus Rankine organik, pengerakan silika pada pipa injeksi, serta pemakaian pembelajaran mesin untuk memprakirakan kinerja pembangkit. Sampai 2031 riset ini diarahkan pada pemanfaatan panas bumi entalpi rendah sampai menengah dan pada penilaian potensinya di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.9.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2804,7 +2804,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.9. Peta Jalan Penelitian Panas Bumi · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2887,7 +2887,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Energi laut, yang mencakup gelombang, arus, pasang surut, dan panas laut, relevan bagi negara kepulauan, tetapi kematangan teknologinya masih di bawah surya dan angin. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.</p><p>Kajian yang sudah ada berpusat pada kolom air berosilasi (oscillating water column, OWC), yaitu potensi energi gelombang di Pantai Baron, Gunungkidul, serta analisis komputasi pengaruh geometri dan redaman power take-off terhadap kinerjanya. Sampai 2031 riset ini diarahkan pada pemetaan sumber daya laut di calon tapak dan penilaian kesiapan teknologinya. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.10.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2980,7 +2980,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.10. Peta Jalan Penelitian Energi Laut · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3063,7 +3063,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Penyimpanan energi menjembatani pasokan yang berubah-ubah dengan beban, dan menjadi penghubung antara pembangkit terbarukan dan reaktor dalam sistem hibrida. Lingkupnya meliputi baterai, penyimpanan hidro terpompa, dan penyimpanan termal.</p><p>Kajian yang sudah ada meliputi optimasi kapasitas sistem PV-BESS dengan memperhitungkan degradasi baterai dan paten metode perhitungan pemanfaatan kawah bekas tambang untuk pumped hydroelectric storage. Sampai 2031 riset ini diarahkan pada penentuan jenis dan kapasitas penyimpanan untuk sistem hibrida, termasuk penyimpanan termal yang dapat memanfaatkan panas reaktor. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.11.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3156,7 +3156,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.11. Peta Jalan Penelitian Penyimpanan Energi · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3239,7 +3239,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Hidrogen dapat menyimpan energi dalam jangka panjang dan menjadi salah satu produk kogenerasi sistem hibrida, karena dapat dihasilkan baik dari listrik terbarukan maupun dari listrik dan panas reaktor.</p><p>Kajian yang sudah berjalan meliputi reaktor fotovoltaik-elektrokimia (PVEC) untuk produksi hidrogen sekaligus pengolahan air, sistem produksi hidrogen bertenaga hibrid surya–angin, elektrolit alternatif dari limbah biomassa dan tekstil, serta efisiensi produksi hidrogen dengan listrik PLTN. Sampai 2031 riset ini diarahkan pada purwarupa terpadu skala laboratorium dan kajian produksi hidrogen dengan energi nuklir. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.12.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3332,7 +3332,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.12. Peta Jalan Penelitian Hidrogen · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3415,7 +3415,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Riset unggulan ini merupakan kerja bersama kedua Sub-KBK dan menjadi penentu arah peta jalan sesudah 2031. Tujuannya menetapkan satu tapak beserta paduan teknologi yang cocok untuk penerapan sistem energi hibrida nuklir–terbarukan. Kuncinya terletak pada urutan: tapak harus lebih dahulu memenuhi persyaratan nuklir, kemudian teknologi terbarukan disesuaikan dengan tapak yang dipilih.</p><p>Kajian dimulai dengan merumuskan kriteria tapak dan menyusun daftar calon wilayah. Calon wilayah itu kemudian ditapis berdasarkan persyaratan tapak dari riset Gama-MSR dan Gama-Float, dipetakan kebutuhan energi dan sumber daya terbarukannya, lalu dicocokkan dengan profil kedelapan teknologi terbarukan. Riset ini didukung sedikitnya 100 skripsi dalam lima tahun, dengan topik yang disusun sebagai matriks calon tapak dan aspek kajian agar hasilnya saling melengkapi. Modal awalnya adalah kajian microgrid untuk pulau terpencil, pemodelan energi wilayah, simulator pembangkit hibrid terbarukan–nuklir, dan kajian pemilihan teknologi SMR bersama PT PLN (Persero). Kajian ini membundel dan menghubungkan kegiatan sepuluh riset unggulan lain: masukan dari tiap riset diolah menjadi kriteria tapak, daftar calon wilayah, calon tapak, dan paduan teknologi, lalu hasil tiap tahun dikembalikan sebagai acuan kerja riset lain. Tahapan pengembangannya disajikan pada Gambar 2.13.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -3508,7 +3508,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p style=\"text-align:center\">Gambar 2.13. Peta Jalan Penelitian Kajian Tapak dan Teknologi · <em>Klik gambar untuk memperbesar</em></p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",

@@ -424,5 +424,41 @@
   "v1": 1611,
   "slug_tf": "yudi-utomo-imardjoko",
   "slug_v1": "yudi-utomo-imardjoko"
+ },
+ "tema-pengabdian": {
+  "tf": 17925,
+  "v1": null,
+  "slug_tf": "tema-pengabdian",
+  "slug_v1": "tema-pengabdian"
+ },
+ "tema-nuklir": {
+  "tf": 17926,
+  "v1": null,
+  "slug_tf": "tema-nuklir",
+  "slug_v1": "tema-nuklir"
+ },
+ "tema-bencana": {
+  "tf": 17927,
+  "v1": null,
+  "slug_tf": "tema-bencana",
+  "slug_v1": "tema-bencana"
+ },
+ "tema-energi": {
+  "tf": 17928,
+  "v1": null,
+  "slug_tf": "tema-energi",
+  "slug_v1": "tema-energi"
+ },
+ "tema-lingkungan": {
+  "tf": 17929,
+  "v1": null,
+  "slug_tf": "tema-lingkungan",
+  "slug_v1": "tema-lingkungan"
+ },
+ "tema-literasi": {
+  "tf": 17930,
+  "v1": null,
+  "slug_tf": "tema-literasi",
+  "slug_v1": "tema-literasi"
  }
 }

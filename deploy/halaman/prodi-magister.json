@@ -182,7 +182,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Program Magister (S2) Teknik Fisika diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada.</p>",
-          "text_color": "rgba(255,255,255,.88)",
+          "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -643,7 +643,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>SKS, data menyusul</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -913,7 +913,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>Data menyusul dari jurusan</p>",
-          "text_color": "#636363",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -942,7 +942,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-      "text_color": "#636363",
+      "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
       "typography_font_weight": "400",
@@ -1277,7 +1277,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1559,7 +1559,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program Magister Teknik Fisika.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
@@ -1675,7 +1675,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1745,7 +1745,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -1815,7 +1815,7 @@
            "widgetType": "text-editor",
            "settings": {
             "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
-            "text_color": "#636363",
+            "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "400",
@@ -2097,7 +2097,7 @@
                  "widgetType": "text-editor",
                  "settings": {
                   "editor": "<p>Laporan kinerja Program Magister Teknik Fisika.</p>",
-                  "text_color": "#5B6670",
+                  "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "400",
