@@ -344,9 +344,9 @@
          "elType": "widget",
          "settings": {
           "image": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-struktur-bagan-scaled.png",
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-struktur-organisasi-2026-12.jpg",
            "id": "",
-           "alt": "Bagan struktur organisasi Departemen Teknik Nuklir dan Teknik Fisika: Ketua Departemen, Sekretaris, Kantor Urusan Administrasi, program studi, KBK, dan laboratorium"
+           "alt": "Bagan struktur organisasi DTNTF: Senat Fakultas dan Dekan, Ketua Departemen dan Sekretaris, Kantor Urusan Administrasi dengan tiga Kour, Program Studi Sarjana Teknik Nuklir, Sarjana Teknik Fisika, dan Magister Teknik Fisika, lima laboratorium, dan empat Kelompok Bidang Keahlian"
           },
           "image_size": "full",
           "width": {
@@ -354,7 +354,9 @@
            "size": 100,
            "sizes": []
           },
-          "_title": "Bagan organisasi"
+          "_title": "Bagan organisasi",
+          "link_to": "file",
+          "open_lightbox": "yes"
          },
          "elements": [],
          "widgetType": "image",
