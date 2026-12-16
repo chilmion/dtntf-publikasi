@@ -1,9 +1,10 @@
 {
  "elements": [
   {
-   "id": "d7f4b669",
+   "id": "d7f89449",
    "elType": "container",
    "settings": {
+    "content_width": "boxed",
     "boxed_width": {
      "unit": "px",
      "size": 1180,
@@ -11,11 +12,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "24",
-     "row": "24",
+     "column": "32",
+     "row": "32",
      "isLinked": true,
      "unit": "px",
-     "size": 24
+     "size": 32
     },
     "padding": {
      "unit": "px",
@@ -37,33 +38,40 @@
    },
    "elements": [
     {
-     "id": "d7f4977a",
+     "id": "d7f01eef",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/laboratorium-v2/\" style=\"color:#073C64;text-decoration:none\">Laboratorium</a> › Lab Energi Terbarukan (ETER)</p>",
+      "text_color": "#636363",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d7f1eef0",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "column",
       "flex_gap": {
-       "column": "12",
-       "row": "12",
+       "column": "18",
+       "row": "18",
        "isLinked": true,
        "unit": "px",
-       "size": 12
-      },
-      "background_background": "gradient",
-      "background_color": "#073C64",
-      "background_color_b": "#1A2C43",
-      "background_gradient_angle": {
-       "unit": "deg",
-       "size": 135,
-       "sizes": []
-      },
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
+       "size": 18
       },
       "padding": {
        "unit": "px",
@@ -73,6 +81,17 @@
        "left": "40",
        "isLinked": true
       },
+      "_title": "Deskripsi dan Pengelola",
+      "background_background": "classic",
+      "background_color": "#073C64",
+      "border_radius": {
+       "unit": "px",
+       "top": "14",
+       "right": "14",
+       "bottom": "14",
+       "left": "14",
+       "isLinked": true
+      },
       "padding_mobile": {
        "unit": "px",
        "top": "24",
@@ -80,53 +99,54 @@
        "bottom": "24",
        "left": "24",
        "isLinked": true
-      },
-      "_title": "Banner halaman"
+      }
      },
      "elements": [
       {
-       "id": "d7f43aad",
+       "id": "d7f13556",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
-        "editor": "<p><a href=\"/\" style=\"color:#C8E86D\">Beranda</a> / Laboratorium / Lab Energi Terbarukan (ETER)</p>",
-        "text_color": "#FFFFFF",
+        "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
+        "header_size": "span",
+        "title_color": "#C8E86D",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
+        "typography_font_weight": "600",
         "typography_font_size": {
          "unit": "px",
-         "size": 14,
+         "size": 12,
          "sizes": []
         },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.5,
+        "typography_text_transform": "uppercase",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0.8,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "text-editor",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"/\" style=\"color:#C8E86D\">Beranda</a> / Laboratorium / Lab Energi Terbarukan (ETER)</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f4599c",
+       "id": "d7f15445",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
         "title": "Lab Energi Terbarukan (ETER)",
         "header_size": "h1",
+        "align": "left",
         "title_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
         "typography_font_size": {
          "unit": "px",
-         "size": 48,
+         "size": 64,
          "sizes": []
         },
         "typography_font_size_mobile": {
          "unit": "px",
-         "size": 32,
+         "size": 36,
          "sizes": []
         },
         "typography_line_height": {
@@ -139,182 +159,31 @@
          "size": -0.025,
          "sizes": []
         },
-        "_title": "Judul halaman",
         "typography_font_size_tablet": {
          "unit": "px",
-         "size": 40,
+         "size": 48,
          "sizes": []
         },
         "typography_word_spacing": {
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
-       },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Energi Terbarukan (ETER)</h1>\t\t\t\t</div>\n\t\t"
-      },
-      {
-       "id": "d7f4788b",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "width": {
-         "unit": "px",
-         "size": 64,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 4,
-         "sizes": []
-        },
-        "background_background": "classic",
-        "background_color": "#C8E86D",
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_title": "Garis lime"
-       },
-       "elements": [],
-       "isInner": false
-      }
-     ],
-     "isInner": false
-    },
-    {
-     "id": "d7f0f778",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "row",
-      "flex_wrap": "wrap",
-      "flex_gap": {
-       "column": "32",
-       "row": "32",
-       "isLinked": true,
-       "unit": "px",
-       "size": 32
-      },
-      "flex_align_items": "center",
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Tentang"
-     },
-     "elements": [
-      {
-       "id": "d7f03dde",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "width": {
-         "unit": "%",
-         "size": 46,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "_title": "Foto"
-       },
-       "elements": [
-        {
-         "id": "d7f01eef",
-         "elType": "widget",
-         "settings": {
-          "image": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg",
-           "id": "",
-           "alt": "Lab Energi Terbarukan (ETER)"
-          },
-          "image_size": "full",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 340,
-           "sizes": []
-          },
-          "image_border_radius": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "_title": "Foto laboratorium",
-          "object-fit": "cover"
-         },
-         "elements": [],
-         "widgetType": "image",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg\" title=\"\" alt=\"Lab Energi Terbarukan (ETER)\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
         }
-       ],
-       "isInner": false
+       },
+       "elements": []
       },
       {
-       "id": "d7f0d889",
+       "id": "d7f05ccd",
        "elType": "container",
        "settings": {
         "content_width": "full",
         "flex_direction": "column",
         "flex_gap": {
-         "column": "14",
-         "row": "14",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 14
+         "size": 8
         },
         "padding": {
          "unit": "px",
@@ -324,250 +193,96 @@
          "left": "0",
          "isLinked": true
         },
-        "flex_justify_content": "center",
-        "width": {
-         "unit": "%",
-         "size": 50,
-         "sizes": []
+        "_title": "Foto laboratorium",
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Lab-ETR-1.jpg",
+         "id": "",
+         "size": "",
+         "source": "library"
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "_title": "Tentang laboratorium"
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        }
        },
        "elements": [
         {
-         "id": "d7f05ccd",
+         "id": "d7f03dde",
          "elType": "widget",
+         "widgetType": "spacer",
          "settings": {
-          "title": "Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika",
-          "header_size": "span",
-          "title_color": "#073C64",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
+          "space": {
            "unit": "px",
-           "size": 12,
+           "size": 420,
            "sizes": []
           },
-          "typography_text_transform": "uppercase",
-          "typography_letter_spacing": {
+          "space_mobile": {
            "unit": "px",
-           "size": 0.8,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<span class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Laboratorium · Departemen Teknik Nuklir dan Teknik Fisika</span>\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f07bbc",
-         "elType": "widget",
-         "settings": {
-          "title": "Lab Energi Terbarukan (ETER)",
-          "title_color": "#073C64",
-          "_title": "Nama laboratorium",
-          "typography_typography": "custom",
-          "typography_font_family": "Plus Jakarta Sans",
-          "typography_font_weight": "400",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 36,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 30,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 28,
-           "sizes": []
-          },
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.15,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "em",
-           "size": -0.02,
-           "sizes": []
-          },
-          "typography_word_spacing": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "heading",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Lab Energi Terbarukan (ETER)</h2>\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f09aab",
-         "elType": "widget",
-         "settings": {
-          "editor": "<p>Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian dasar maupun terapan seputar Energi Baru dan Terbarukan (Air, Surya, Bayu) berserta efisiensi dan konservasi energi untuk mewujudkan green and sustainable life.</p>",
-          "text_color": "#161616",
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "400",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.6,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "eael_vto_writing_gradient_color_repeater": []
-         },
-         "elements": [],
-         "widgetType": "text-editor",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Merupakan wadah untuk melakukan praktikum dan eksperimen penelitian dasar maupun terapan seputar Energi Baru dan Terbarukan (Air, Surya, Bayu) berserta efisiensi dan konservasi energi untuk mewujudkan green and sustainable life.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-        },
-        {
-         "id": "d7f0b99a",
-         "elType": "widget",
-         "settings": {
-          "text": "← Semua laboratorium",
-          "link": {
-           "url": "/laboratorium-v2/",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "align": "left",
-          "background_color": "rgba(0,0,0,0)",
-          "button_text_color": "#073C64",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#073C64",
-          "border_radius": {
-           "unit": "px",
-           "top": "999",
-           "right": "999",
-           "bottom": "999",
-           "left": "999",
-           "isLinked": true
-          },
-          "typography_typography": "custom",
-          "typography_font_family": "Barlow",
-          "typography_font_weight": "600",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "em",
-           "size": 0.02,
+           "size": 190,
            "sizes": []
           }
          },
-         "elements": [],
-         "widgetType": "button",
-         "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"/laboratorium-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">← Semua laboratorium</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+         "elements": []
         }
        ],
        "isInner": false
-      }
-     ],
-     "isInner": false
-    },
-    {
-     "id": "d7f2e668",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "24",
-       "row": "24",
-       "isLinked": true,
-       "unit": "px",
-       "size": 24
       },
-      "background_background": "classic",
-      "background_color": "#F5F5F5",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Bagian Pengelola laboratorium"
-     },
-     "elements": [
       {
-       "id": "d7f2c779",
+       "id": "d7f17334",
        "elType": "widget",
+       "widgetType": "text-editor",
        "settings": {
-        "title": "Pengelola laboratorium",
-        "title_color": "#161616",
-        "_title": "Judul bagian",
-        "align": "center",
+        "editor": "<p>Laboratorium Energi Terbarukan (ETER) membidangi pengembangan sistem energi baru dan terbarukan serta sistem konservasi energi. Cakupan utamanya meliputi sistem pengubah, penyimpan, dan penghemat penggunaan energi, serta sistem penyedia bahan bakar alternatif yang lebih ramah lingkungan daripada bahan bakar fosil.</p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f19223",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Pengelola",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
         "typography_font_size": {
          "unit": "px",
          "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
          "sizes": []
         },
         "typography_font_size_mobile": {
@@ -585,33 +300,32 @@
          "size": -0.02,
          "sizes": []
         },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
         "typography_word_spacing": {
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Pengelola laboratorium</h2>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f2a88a",
+       "id": "d7f1b112",
        "elType": "container",
        "settings": {
         "content_width": "full",
         "flex_direction": "row",
-        "flex_wrap": "wrap",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "18",
+         "row": "18",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 18
         },
-        "flex_justify_content": "center",
-        "flex_align_items": "stretch",
         "padding": {
          "unit": "px",
          "top": "0",
@@ -620,27 +334,38 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Kartu Pengelola laboratorium"
+        "_title": "Pengelola",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "flex-start",
+        "flex_align_items": "stretch"
        },
        "elements": [
         {
-         "id": "d7f1eef0",
+         "id": "d7f0b99a",
          "elType": "container",
          "settings": {
           "content_width": "full",
-          "flex_direction": "row",
-          "flex_align_items": "stretch",
-          "flex_align_items_mobile": "center",
+          "flex_direction": "column",
           "flex_gap": {
-           "column": "18",
-           "row": "18",
+           "column": "8",
+           "row": "8",
            "isLinked": true,
            "unit": "px",
-           "size": 18
+           "size": 8
           },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Kepala Laboratorium",
           "width": {
            "unit": "%",
-           "size": 31.5,
+           "size": 48.5,
            "sizes": []
           },
           "width_tablet": {
@@ -653,289 +378,447 @@
            "size": 100,
            "sizes": []
           },
-          "flex_direction_mobile": "column",
-          "background_background": "classic",
-          "background_color": "#FFFFFF",
-          "border_border": "solid",
-          "border_width": {
-           "unit": "px",
-           "top": "1",
-           "right": "1",
-           "bottom": "1",
-           "left": "1",
-           "isLinked": true
-          },
-          "border_color": "#E3E3E3",
-          "border_radius": {
-           "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
-           "isLinked": true
-          },
-          "padding": {
-           "unit": "px",
-           "top": "14",
-           "right": "14",
-           "bottom": "14",
-           "left": "14",
-           "isLinked": true
-          },
-          "_title": "Kartu: Ahmad Agus Setiawan"
+          "_flex_size": "none"
          },
          "elements": [
           {
-           "id": "d7f11667",
+           "id": "d7f07bbc",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Ahmad-Agus-Setiawan-S.T.-M.Sc_.-Ph.D-819x1024.jpg",
-             "id": "",
-             "alt": "Ahmad Agus Setiawan"
-            },
-            "image_size": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
+            "title": "Kepala Laboratorium",
+            "header_size": "span",
+            "title_color": "#C8E86D",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
              "sizes": []
             },
-            "height": {
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
              "unit": "px",
-             "size": 154,
+             "size": 0.8,
              "sizes": []
-            },
-            "image_border_radius": {
-             "unit": "px",
-             "top": "12",
-             "right": "12",
-             "bottom": "12",
-             "left": "12",
-             "isLinked": true
-            },
-            "_title": "Foto Ahmad Agus Setiawan",
-            "_element_width": "initial",
-            "_element_custom_width": {
-             "unit": "px",
-             "size": 123,
-             "sizes": []
-            },
-            "_flex_size": "none",
-            "_element_custom_width_mobile": {
-             "unit": "px",
-             "size": 150,
-             "sizes": []
-            },
-            "height_mobile": {
-             "unit": "px",
-             "size": 188,
-             "sizes": []
-            },
-            "align_mobile": "center",
-            "object-fit": "cover",
-            "object-position": "center 12%"
+            }
            },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/Ahmad-Agus-Setiawan-S.T.-M.Sc_.-Ph.D-819x1024.jpg\" title=\"\" alt=\"Ahmad Agus Setiawan\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
           },
           {
-           "id": "d7f1d001",
-           "elType": "container",
+           "id": "d7f09aab",
+           "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "6",
-             "row": "6",
-             "isLinked": true,
+            "title": "Ahmad Agus Setiawan, S.T., M.Sc., Ph.D.",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
              "unit": "px",
-             "size": 6
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_flex_size": "shrink",
-            "width": {
-             "unit": "%",
-             "size": 100,
+             "size": 22,
              "sizes": []
             },
-            "flex_justify_content": "space-between",
-            "min_height": {
+            "typography_font_size_mobile": {
              "unit": "px",
-             "size": 154,
+             "size": 20,
              "sizes": []
             },
-            "min_height_mobile": {
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "_title": "Teks kartu"
-           },
-           "elements": [
-            {
-             "id": "d7f19223",
-             "elType": "container",
-             "settings": {
-              "content_width": "full",
-              "flex_direction": "column",
-              "flex_gap": {
-               "column": "6",
-               "row": "6",
-               "isLinked": true,
-               "unit": "px",
-               "size": 6
-              },
-              "padding": {
-               "unit": "px",
-               "top": "0",
-               "right": "0",
-               "bottom": "0",
-               "left": "0",
-               "isLinked": true
-              },
-              "_title": "Jabatan dan nama"
-             },
-             "elements": [
-              {
-               "id": "d7f13556",
-               "elType": "widget",
-               "settings": {
-                "editor": "<p>Kepala Laboratorium</p>",
-                "text_color": "#003D79",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 12.5,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.4,
-                 "sizes": []
-                },
-                "_title": "Jabatan",
-                "align_mobile": "center",
-                "eael_vto_writing_gradient_color_repeater": []
-               },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Kepala Laboratorium</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f15445",
-               "elType": "widget",
-               "settings": {
-                "title": "Ahmad Agus Setiawan",
-                "header_size": "h3",
-                "title_color": "#073C64",
-                "_title": "Nama",
-                "align_mobile": "center",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_weight": "700",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_font_size_tablet": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_font_size_mobile": {
-                 "unit": "px",
-                 "size": 18,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.2,
-                 "sizes": []
-                },
-                "typography_letter_spacing": {
-                 "unit": "em",
-                 "size": -0.01,
-                 "sizes": []
-                },
-                "typography_word_spacing": {
-                 "unit": "px",
-                 "size": 0,
-                 "sizes": []
-                },
-                "eael_vto_writing_gradient_color_repeater": []
-               },
-               "elements": [],
-               "widgetType": "heading",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Ahmad Agus Setiawan</h3>\t\t\t\t</div>\n\t\t"
-              },
-              {
-               "id": "d7f17334",
-               "elType": "widget",
-               "settings": {
-                "editor": "<p>S.T., M.Sc., Ph.D.</p>",
-                "text_color": "#636363",
-                "typography_typography": "custom",
-                "typography_font_family": "Barlow",
-                "typography_font_weight": "400",
-                "typography_font_size": {
-                 "unit": "px",
-                 "size": 13,
-                 "sizes": []
-                },
-                "typography_line_height": {
-                 "unit": "em",
-                 "size": 1.5,
-                 "sizes": []
-                },
-                "align_mobile": "center",
-                "eael_vto_writing_gradient_color_repeater": []
-               },
-               "elements": [],
-               "widgetType": "text-editor",
-               "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>S.T., M.Sc., Ph.D.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-              }
-             ],
-             "isInner": false
-            },
-            {
-             "id": "d7f1b112",
-             "elType": "widget",
-             "settings": {
-              "editor": "<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#636363\">lab-renewableenergy.ft@ugm.ac.id</a></p>",
-              "text_color": "#636363",
-              "typography_typography": "custom",
-              "typography_font_family": "Barlow",
-              "typography_font_weight": "400",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 12,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.5,
-               "sizes": []
-              },
-              "align_mobile": "center",
-              "eael_vto_writing_gradient_color_repeater": []
-             },
-             "elements": [],
-             "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p><a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#636363\">lab-renewableenergy.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
-           ],
-           "isInner": false
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f11667",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Laboran",
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f0d889",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Laboran",
+            "header_size": "span",
+            "title_color": "#C8E86D",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "typography_text_transform": "uppercase",
+            "typography_letter_spacing": {
+             "unit": "px",
+             "size": 0.8,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f0f778",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Budiyono",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f1d001",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Email: <a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\" style=\"color:#C8E86D\">lab-renewableenergy.ft@ugm.ac.id</a></p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 15,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.5,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f3a002",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Aktivitas Pendidikan"
+     },
+     "elements": [
+      {
+       "id": "d7f38113",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Aktivitas Pendidikan",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f20ddf",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<ul><li>Praktikum Energi.</li><li>Sinergi pengajaran untuk mengembangkan technopreneurship di bidang energi terbarukan dan efisiensi energi.</li></ul>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f36224",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Galeri Aktivitas Pendidikan",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "flex-start",
+        "flex_align_items": "stretch"
+       },
+       "elements": [
+        {
+         "id": "d7f24bbd",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-eter-e1.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f22cce",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
@@ -945,19 +828,44 @@
          "elType": "container",
          "settings": {
           "content_width": "full",
-          "flex_direction": "row",
-          "flex_align_items": "stretch",
-          "flex_align_items_mobile": "center",
+          "flex_direction": "column",
           "flex_gap": {
-           "column": "18",
-           "row": "18",
+           "column": "8",
+           "row": "8",
            "isLinked": true,
            "unit": "px",
-           "size": 18
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-eter-e2.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
           },
           "width": {
            "unit": "%",
-           "size": 31.5,
+           "size": 31.8,
            "sizes": []
           },
           "width_tablet": {
@@ -970,9 +878,674 @@
            "size": 100,
            "sizes": []
           },
-          "flex_direction_mobile": "column",
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f26aac",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f2c779",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-eter-e3.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f2a88a",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f30557",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-eter-e4.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f2e668",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f34335",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-eter-e5.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f32446",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f3fccf",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#F5F5F5",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Aktivitas Penelitian"
+     },
+     "elements": [
+      {
+       "id": "d7f3dde0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Aktivitas Penelitian",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f3bef1",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Sistem konservasi energi, sistem pemantauan energi, dan pemanfaatan energi terbarukan (surya dan angin).</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f4599c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Aktivitas Pengabdian"
+     },
+     "elements": [
+      {
+       "id": "d7f43aad",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Aktivitas Pengabdian",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f41bbe",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<ul><li>Pengembangan sistem penyediaan air bersih berbasis energi terbarukan.</li><li>Studi potensi energi terbarukan.</li><li>Workshop sistem energi terbarukan.</li><li>Kajian konservasi energi di industri dan pada bangunan.</li><li>Kajian keselamatan sistem industri.</li></ul>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f6299d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#F5F5F5",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Layanan Pengujian dan Peralatan"
+     },
+     "elements": [
+      {
+       "id": "d7f60aae",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Layanan Pengujian dan Peralatan",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f5ebbf",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Peralatan",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "flex-start",
+        "flex_align_items": "stretch"
+       },
+       "elements": [
+        {
+         "id": "d7f4b669",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Sistem Pengujian Turbin Angin dan Air",
           "background_background": "classic",
           "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
           "border_border": "solid",
           "border_width": {
            "unit": "px",
@@ -985,195 +1558,474 @@
           "border_color": "#E3E3E3",
           "border_radius": {
            "unit": "px",
-           "top": "16",
-           "right": "16",
-           "bottom": "16",
-           "left": "16",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
            "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Sistem Pengujian Turbin Angin dan Air",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4977a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pengujian karakteristik turbin angin dan turbin air.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f51336",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
           },
           "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Sistem Pengujian Panel Surya",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
            "unit": "px",
            "top": "14",
            "right": "14",
            "bottom": "14",
            "left": "14",
            "isLinked": true
-          },
-          "_title": "Kartu: Budiyono"
+          }
          },
          "elements": [
           {
-           "id": "d7f20ddf",
+           "id": "d7f4d558",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "image": {
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Budiyono-408x510-1.jpg",
-             "id": "",
-             "alt": "Budiyono"
-            },
-            "image_size": "full",
-            "width": {
-             "unit": "%",
-             "size": 100,
+            "title": "Sistem Pengujian Panel Surya",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
              "sizes": []
             },
-            "height": {
+            "typography_font_size_mobile": {
              "unit": "px",
-             "size": 154,
+             "size": 20,
              "sizes": []
             },
-            "image_border_radius": {
-             "unit": "px",
-             "top": "12",
-             "right": "12",
-             "bottom": "12",
-             "left": "12",
-             "isLinked": true
-            },
-            "_title": "Foto Budiyono",
-            "_element_width": "initial",
-            "_element_custom_width": {
-             "unit": "px",
-             "size": 123,
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
              "sizes": []
             },
-            "_flex_size": "none",
-            "_element_custom_width_mobile": {
-             "unit": "px",
-             "size": 150,
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
              "sizes": []
             },
-            "height_mobile": {
+            "typography_font_size_tablet": {
              "unit": "px",
-             "size": 188,
+             "size": 22,
              "sizes": []
             },
-            "align_mobile": "center",
-            "object-fit": "cover",
-            "object-position": "center 12%"
-           },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Budiyono-408x510-1.jpg\" title=\"\" alt=\"Budiyono\" loading=\"lazy\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
-          },
-          {
-           "id": "d7f26aac",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "flex_direction": "column",
-            "flex_gap": {
-             "column": "6",
-             "row": "6",
-             "isLinked": true,
-             "unit": "px",
-             "size": 6
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": true
-            },
-            "_flex_size": "shrink",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "flex_justify_content": "flex-start",
-            "min_height": {
-             "unit": "px",
-             "size": 154,
-             "sizes": []
-            },
-            "min_height_mobile": {
+            "typography_word_spacing": {
              "unit": "px",
              "size": 0,
              "sizes": []
-            },
-            "_title": "Teks kartu"
-           },
-           "elements": [
-            {
-             "id": "d7f22cce",
-             "elType": "widget",
-             "settings": {
-              "editor": "<p>Teknisi / Laboran</p>",
-              "text_color": "#003D79",
-              "typography_typography": "custom",
-              "typography_font_family": "Barlow",
-              "typography_font_weight": "700",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 12.5,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.4,
-               "sizes": []
-              },
-              "_title": "Jabatan",
-              "align_mobile": "center",
-              "eael_vto_writing_gradient_color_repeater": []
-             },
-             "elements": [],
-             "widgetType": "text-editor",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Teknisi / Laboran</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
-            },
-            {
-             "id": "d7f24bbd",
-             "elType": "widget",
-             "settings": {
-              "title": "Budiyono",
-              "header_size": "h3",
-              "title_color": "#073C64",
-              "_title": "Nama",
-              "align_mobile": "center",
-              "typography_typography": "custom",
-              "typography_font_family": "Plus Jakarta Sans",
-              "typography_font_weight": "700",
-              "typography_font_size": {
-               "unit": "px",
-               "size": 18,
-               "sizes": []
-              },
-              "typography_font_size_tablet": {
-               "unit": "px",
-               "size": 18,
-               "sizes": []
-              },
-              "typography_font_size_mobile": {
-               "unit": "px",
-               "size": 18,
-               "sizes": []
-              },
-              "typography_line_height": {
-               "unit": "em",
-               "size": 1.2,
-               "sizes": []
-              },
-              "typography_letter_spacing": {
-               "unit": "em",
-               "size": -0.01,
-               "sizes": []
-              },
-              "typography_word_spacing": {
-               "unit": "px",
-               "size": 0,
-               "sizes": []
-              },
-              "eael_vto_writing_gradient_color_repeater": []
-             },
-             "elements": [],
-             "widgetType": "heading",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Budiyono</h3>\t\t\t\t</div>\n\t\t"
             }
-           ],
-           "isInner": false
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4f447",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pengujian karakteristik panel surya.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f57003",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Peralatan Ukur Konservasi Energi",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f53225",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Peralatan Ukur Konservasi Energi",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f55114",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pengukuran untuk konservasi energi pada bangunan.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f5ccd0",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "_title": "Jaringan Komputasi",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f58ef2",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Jaringan Komputasi",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f5ade1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pemodelan sistem energi.</p>",
+            "text_color": "#636363",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
@@ -1185,34 +2037,34 @@
      "isInner": false
     },
     {
-     "id": "d7f38113",
+     "id": "d7f8755a",
      "elType": "container",
      "settings": {
       "content_width": "full",
       "flex_direction": "column",
       "flex_gap": {
-       "column": "24",
-       "row": "24",
+       "column": "22",
+       "row": "22",
        "isLinked": true,
        "unit": "px",
-       "size": 24
+       "size": 22
       },
       "background_background": "classic",
       "background_color": "#FFFFFF",
       "border_radius": {
        "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
        "isLinked": true
       },
       "padding": {
        "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
        "isLinked": true
       },
       "padding_mobile": {
@@ -1223,27 +2075,24 @@
        "left": "20",
        "isLinked": true
       },
-      "_title": "Bagian Kegiatan dan fasilitas"
+      "_title": "SOP"
      },
      "elements": [
       {
-       "id": "d7f36224",
+       "id": "d7f8377c",
        "elType": "widget",
+       "widgetType": "heading",
        "settings": {
-        "title": "Kegiatan dan fasilitas",
+        "title": "SOP",
+        "header_size": "h2",
+        "align": "left",
         "title_color": "#161616",
-        "_title": "Judul bagian",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
         "typography_font_size": {
          "unit": "px",
          "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
          "sizes": []
         },
         "typography_font_size_mobile": {
@@ -1261,33 +2110,65 @@
          "size": -0.02,
          "sizes": []
         },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
         "typography_word_spacing": {
          "unit": "px",
          "size": 0,
          "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
+        }
        },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kegiatan dan fasilitas</h2>\t\t\t\t</div>\n\t\t"
+       "elements": []
       },
       {
-       "id": "d7f34335",
+       "id": "d7f8566b",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Prosedur Operasional Standar laboratorium.</p>",
+        "text_color": "#636363",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f8188d",
        "elType": "container",
        "settings": {
         "content_width": "full",
         "flex_direction": "row",
-        "flex_wrap": "wrap",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "18",
+         "row": "18",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 18
         },
-        "flex_justify_content": "center",
-        "flex_align_items": "stretch",
         "padding": {
          "unit": "px",
          "top": "0",
@@ -1296,244 +2177,799 @@
          "left": "0",
          "isLinked": true
         },
-        "_title": "Kartu Kegiatan dan fasilitas"
+        "_title": "SOP",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "flex-start",
+        "flex_align_items": "stretch"
        },
        "elements": [
         {
-         "id": "d7f32446",
+         "id": "d7f6866a",
          "elType": "container",
          "settings": {
           "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
           "padding": {
            "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
            "isLinked": true
           },
+          "_title": "POS Surat Bebas Laboratorium",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "flex-start",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
            "unit": "%",
            "size": 100,
            "sizes": []
           },
-          "_title": "Placeholder"
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
          },
          "elements": [
           {
-           "id": "d7f30557",
+           "id": "d7f6488c",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "editor": "<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Daftar praktikum, penelitian, dan peralatan laboratorium akan ditambahkan oleh jurusan.</p>",
-            "text_color": "#7a5d00",
+            "title": "POS Surat Bebas Laboratorium",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#073C64",
             "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.6,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
+             "size": 22,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 16,
+             "size": 20,
              "sizes": []
             },
-            "eael_vto_writing_gradient_color_repeater": []
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p style=\"font-style:italic;color:#7a5d00;background:#FFF6D6;border:1px dashed #D9B84A;border-radius:6px;padding:10px 14px;margin:0\">Daftar praktikum, penelitian, dan peralatan laboratorium akan ditambahkan oleh jurusan.</p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
+          },
+          {
+           "id": "d7f6677b",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/POS-Surat-Bebas-Fasilitas-Laboratorium-DTNTF-Final.pdf",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
-        }
-       ],
-       "isInner": false
-      }
-     ],
-     "isInner": false
-    },
-    {
-     "id": "d7f41bbe",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "24",
-       "row": "24",
-       "isLinked": true,
-       "unit": "px",
-       "size": 24
-      },
-      "background_background": "classic",
-      "background_color": "#F5F5F5",
-      "border_radius": {
-       "unit": "px",
-       "top": "10",
-       "right": "10",
-       "bottom": "10",
-       "left": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "40",
-       "right": "40",
-       "bottom": "40",
-       "left": "40",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Bagian Kontak"
-     },
-     "elements": [
-      {
-       "id": "d7f3fccf",
-       "elType": "widget",
-       "settings": {
-        "title": "Kontak",
-        "title_color": "#161616",
-        "_title": "Judul bagian",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 36,
-         "sizes": []
         },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 28,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.15,
-         "sizes": []
-        },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.02,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        },
-        "eael_vto_writing_gradient_color_repeater": []
-       },
-       "elements": [],
-       "widgetType": "heading",
-       "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\">Kontak</h2>\t\t\t\t</div>\n\t\t"
-      },
-      {
-       "id": "d7f3dde0",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "row",
-        "flex_wrap": "wrap",
-        "flex_gap": {
-         "column": "16",
-         "row": "16",
-         "isLinked": true,
-         "unit": "px",
-         "size": 16
-        },
-        "flex_justify_content": "center",
-        "flex_align_items": "stretch",
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_title": "Kartu Kontak"
-       },
-       "elements": [
         {
-         "id": "d7f3bef1",
+         "id": "d7f6e337",
          "elType": "container",
          "settings": {
           "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
           "padding": {
            "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
            "isLinked": true
           },
+          "_title": "POS Peminjaman Alat Laboratorium",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "flex-start",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
           "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
            "unit": "%",
            "size": 100,
            "sizes": []
           },
-          "_title": "Email"
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
          },
          "elements": [
           {
-           "id": "d7f3a002",
+           "id": "d7f6a559",
            "elType": "widget",
+           "widgetType": "heading",
            "settings": {
-            "editor": "<p>Email: <a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\">lab-renewableenergy.ft@ugm.ac.id</a></p>",
-            "text_color": "#161616",
+            "title": "POS Peminjaman Alat Laboratorium",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#073C64",
             "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
             "typography_font_size": {
              "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.6,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 16,
+             "size": 22,
              "sizes": []
             },
             "typography_font_size_mobile": {
              "unit": "px",
-             "size": 16,
+             "size": 20,
              "sizes": []
             },
-            "eael_vto_writing_gradient_color_repeater": []
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
            },
-           "elements": [],
-           "widgetType": "text-editor",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t<div class=\"elementor-text-editor elementor-clearfix elementor-inline-editing\" data-elementor-setting-key=\"editor\" data-elementor-inline-editing-toolbar=\"advanced\">\n\t\t\t\t<p>Email: <a href=\"mailto:lab-renewableenergy.ft@ugm.ac.id\">lab-renewableenergy.ft@ugm.ac.id</a></p>\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+           "elements": []
+          },
+          {
+           "id": "d7f6c448",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1iizbsVn90hizcJwGiCIOhi9oK7QDLxrr/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f74004",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "_title": "POS Pelaksanaan Praktikum",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "flex-start",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f70226",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "POS Pelaksanaan Praktikum",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f72115",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1UqyHy7WyIhOqGdPWxJAfD9Vz04VwzDmq/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f79cd1",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "_title": "POS Penggunaan Ruang dan Fasilitas",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "flex-start",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f75ef3",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "POS Penggunaan Ruang dan Fasilitas",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f77de2",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1junr33wUFyOv_XhqPYEHp1mP-ktaXJ8j/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f7f99e",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "_title": "POS Kunjungan Laboratorium",
+          "flex_justify_content": "space-between",
+          "flex_align_items": "flex-start",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f7bbc0",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "POS Kunjungan Laboratorium",
+            "header_size": "h3",
+            "align": "left",
+            "title_color": "#073C64",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7daaf",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Unduh SOP",
+            "link": {
+             "url": "https://drive.google.com/file/d/1cIRV8-PJn8SGS36kKkuA5peaHhvzNoKB/view?usp=sharing",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_background": "classic",
+            "background_color": "#073C64",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": []
           }
          ],
          "isInner": false
