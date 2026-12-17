@@ -862,6 +862,297 @@
        },
        "elements": [
         {
+         "id": "52e6b438",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "min_height": {
+           "unit": "px",
+           "size": 360,
+           "sizes": []
+          },
+          "flex_justify_content": "space-between",
+          "flex_align_items": "center",
+          "background_background": "classic",
+          "background_image": {
+           "id": 16467,
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Gemini_Generated_Image_54r78t54r78t54r7-clean.webp",
+           "alt": "",
+           "source": "library",
+           "size": ""
+          },
+          "background_size": "cover",
+          "background_overlay_background": "gradient",
+          "background_overlay_color_b_stop": {
+           "unit": "%",
+           "size": 62,
+           "sizes": []
+          },
+          "background_overlay_gradient_angle": {
+           "unit": "deg",
+           "size": 203,
+           "sizes": []
+          },
+          "background_overlay_opacity": {
+           "unit": "px",
+           "size": 0.82,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "16",
+           "bottom": "24",
+           "left": "16",
+           "isLinked": false
+          },
+          "_transform_translate_popover_hover": "transform",
+          "_transform_translateX_effect_hover": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "_transform_translateY_effect_hover": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "__globals__": [],
+          "background_position": "center center",
+          "animation": "fadeInUp",
+          "min_height_tablet": {
+           "unit": "px",
+           "size": 220,
+           "sizes": []
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "24",
+           "right": "16",
+           "bottom": "32",
+           "left": "16",
+           "isLinked": false
+          },
+          "background_overlay_color_b": "#161616",
+          "background_overlay_color": "#161616",
+          "custom_css": "selector{position:relative;transition:transform .25s ease,box-shadow .25s ease;}\nselector:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,0,0,.28);}\nselector a::after{content:\"\";position:absolute;inset:0;z-index:3;}\nselector:focus-within{outline:3px solid #C8E86D;outline-offset:3px;}\nselector .elementor-icon-list-items{justify-content:center;}\n@media (prefers-reduced-motion:reduce){selector,selector:hover{transition:none;transform:none;}}\nselector .elementor-icon-list-items{flex-direction:column;align-items:center;gap:6px;}\nselector .elementor-icon-list-item{margin:0;}\nselector .elementor-icon-list-text{font-size:16px;font-weight:500;}"
+         },
+         "elements": [
+          {
+           "id": "f2a74de4",
+           "elType": "widget",
+           "settings": {
+            "title": "Program IUP <br>Teknik Nuklir",
+            "align": "center",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_text_transform": "none",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_line_height_tablet": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "title_color": "#FFFFFF",
+            "__globals__": [],
+            "eael_vto_writing_gradient_color_repeater": [
+             {
+              "eael_vto_writing_gradient_color": "#7C62FF",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 50
+              },
+              "_id": "a82c5af"
+             },
+             {
+              "eael_vto_writing_gradient_color": "#FF6464",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 90
+              },
+              "_id": "67f3d08"
+             }
+            ],
+            "header_size": "h3",
+            "link": {
+             "url": "https://tf.ugm.ac.id/iup-teknik-nuklir/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"https://tf.ugm.ac.id/iup-teknik-nuklir/\">Program IUP <br>Teknik Nuklir</a></h3>\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "269e0d37",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "id": 16465,
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1.png"
+            },
+            "image_size": "medium",
+            "width": {
+             "unit": "%",
+             "size": 24,
+             "sizes": []
+            },
+            "width_tablet": {
+             "unit": "%",
+             "size": 17,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "image",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"300\" height=\"300\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-300x300.png\" class=\"attachment-medium size-medium wp-image-16465\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-300x300.png 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-150x150.png 150w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-768x768.png 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-510x510.png 510w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1.png 815w\" sizes=\"(max-width: 300px) 100vw, 300px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "6513270e",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "margin": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
+            },
+            "_transform_translateY_effect": {
+             "unit": "px",
+             "size": 88,
+             "sizes": []
+            }
+           },
+           "elements": [
+            {
+             "id": "a6a3a450",
+             "elType": "widget",
+             "settings": {
+              "view": "inline",
+              "icon_list": [
+               {
+                "text": "Akreditasi Unggul LAM Teknik",
+                "selected_icon": {
+                 "value": "",
+                 "library": ""
+                },
+                "_id": "0c98a62"
+               },
+               {
+                "text": "144 SKS, Kurikulum 2026",
+                "selected_icon": {
+                 "value": "",
+                 "library": ""
+                },
+                "_id": "1461285"
+               },
+               {
+                "text": "1.619 lulusan sejak 1977",
+                "selected_icon": {
+                 "value": "",
+                 "library": ""
+                },
+                "_id": "bc745ac"
+               }
+              ],
+              "icon_align": "center",
+              "__globals__": [],
+              "text_color": "#FFFFFF",
+              "icon_typography_typography": "custom",
+              "icon_typography_font_family": "Barlow",
+              "icon_typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "icon_typography_font_weight": "500",
+              "icon_typography_text_transform": "none",
+              "icon_typography_line_height": {
+               "unit": "em",
+               "size": 1.6,
+               "sizes": []
+              },
+              "icon_typography_font_size_tablet": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "icon_typography_font_size_mobile": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "icon_typography_letter_spacing": {
+               "unit": "em",
+               "size": 0,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "widgetType": "icon-list",
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Akreditasi Unggul LAM Teknik</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">144 SKS, Kurikulum 2026</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">1.619 lulusan sejak 1977</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
          "id": "3ea582a4",
          "elType": "container",
          "settings": {
@@ -1976,180 +2267,59 @@
          },
          "elements": [
           {
-           "id": "h3r0im1",
+           "id": "evvid01",
            "elType": "widget",
+           "widgetType": "video",
            "settings": {
-            "ekit_blog_posts_layout_style": "elementskit-post-image-card",
-            "ekit_blog_posts_content": "",
-            "ekit_blog_posts_cats": [
-             "328"
-            ],
-            "ekit_blog_posts_meta_select": [],
-            "ekit_blog_posts_meta_date_icons": {
-             "value": "",
-             "library": ""
+            "video_type": "hosted",
+            "hosted_url": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-event-pit-fmb-2027.mp4",
+             "id": "",
+             "source": "library"
             },
-            "ekit_blog_posts_btn_text": "Lihat Acara",
-            "ekit_blog_posts_background_background": "classic",
-            "ekit_blog_posts_text_content_wraper_padding": {
-             "unit": "px",
-             "top": "24",
-             "right": "24",
-             "bottom": "24",
-             "left": "24",
-             "isLinked": true
+            "controls": "yes",
+            "autoplay": "",
+            "mute": "",
+            "loop": "",
+            "show_image_overlay": "yes",
+            "image_overlay": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-event-pit-fmb-2027-cover.jpg",
+             "id": ""
             },
-            "ekit_blog_posts_feature_img_radius": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "ekit_blog_posts_feature_img_margin": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "ekit_blog_posts_feature_img_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "ekit_blog_posts_btn_text_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "ekit_blog_posts_btn_bg_color_background": "classic",
-            "__globals__": [],
-            "ekit_blog_posts_content_box_shadow_box_shadow_type": "yes",
-            "ekit_blog_posts_content_box_shadow_box_shadow": {
-             "horizontal": 0,
-             "vertical": 0,
-             "blur": 0,
-             "spread": 0,
-             "color": "rgba(0,0,0,0.5)"
-            },
-            "ekit_blog_posts_title_typography_typography": "custom",
-            "ekit_blog_posts_title_typography_font_family": "Plus Jakarta Sans",
-            "ekit_blog_posts_title_typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_font_weight": "500",
-            "ekit_blog_posts_title_typography_text_transform": "none",
-            "ekit_blog_posts_title_typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_letter_spacing": {
-             "unit": "px",
-             "size": -0.2,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_font_size_tablet": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_line_height_tablet": {
-             "unit": "em",
-             "size": 1.1,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "ekit_blog_posts_title_typography_word_spacing": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            },
-            "ekit_blog_posts_background_color": "#1A2C43",
-            "ekit_blog_posts_btn_bg_color_color": "#02010100",
-            "ekit_blog_posts_btn_typography_typography": "custom",
-            "ekit_blog_posts_btn_typography_font_family": "Barlow",
-            "ekit_blog_posts_btn_typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "ekit_blog_posts_btn_typography_font_weight": "600",
-            "ekit_blog_posts_btn_typography_text_transform": "none",
-            "ekit_blog_posts_btn_typography_letter_spacing": {
-             "unit": "px",
-             "size": 0,
-             "sizes": []
-            },
-            "ekit_blog_posts_meta_typography_typography": "custom",
-            "ekit_blog_posts_meta_typography_font_family": "Barlow",
-            "ekit_blog_posts_meta_typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "ekit_blog_posts_meta_typography_font_weight": "500",
-            "ekit_blog_posts_meta_typography_text_transform": "none",
-            "ekit_blog_posts_meta_typography_line_height": {
-             "unit": "em",
-             "size": 1.6,
-             "sizes": []
-            },
-            "ekit_blog_posts_meta_color_normal": "#FFFFFF",
-            "ekit_blog_posts_title_hover_color": "#C8E86D",
-            "ekit_blog_posts_btn_hover_color": "#C8E86D",
-            "ekit_blog_posts_equal_height": "yes",
-            "ekit_blog_posts_title_trim": "10",
-            "ekit_blog_posts_num": "1",
-            "ekit_blog_posts_column": "ekit-col-12",
-            "_css_classes": "dt-acara-foto",
-            "ekit_blog_posts_column_tablet": "ekit-col-12",
-            "ekit_blog_posts_content_trim": "18",
-            "ekit_blog_posts_meta": "",
-            "custom_css": "selector{position:relative;flex:1 1 auto;min-height:320px;}\nselector .elementskit-post-image-card{background:transparent !important;box-shadow:none !important;}\nselector .elementskit-entry-thumb{position:absolute;top:0;right:0;bottom:0;left:0;display:block;border-radius:12px;overflow:hidden;}\nselector .elementskit-entry-thumb img{width:100%;height:100%;object-fit:cover;display:block;}\nselector .elementskit-post-body{display:none !important;}\n@media (max-width:767px){selector{min-height:240px;}}\n/* dtstatic */\nselector .elementskit-post-image-card,selector .elementskit-entry-header,selector .ekit-wid-con,selector .elementskit-post-image-card .elementskit-entry-header{position:static !important;}\nselector .elementskit-entry-header{display:block !important;}",
-            "ekit_blog_posts_content_typography_typography": "custom",
-            "ekit_blog_posts_content_typography_font_family": "Barlow",
-            "ekit_blog_posts_content_typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "ekit_blog_posts_content_typography_font_size_tablet": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "ekit_blog_posts_content_typography_font_size_mobile": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "ekit_blog_posts_content_typography_line_height": {
-             "unit": "em",
-             "size": 1.55,
-             "sizes": []
-            },
-            "ekit_blog_posts_content_typography_text_transform": "none",
-            "ekit_blog_posts_read_more": ""
+            "aspect_ratio": "169",
+            "_title": "Video acara mendatang"
            },
-           "elements": [],
-           "widgetType": "elementskit-blog-posts",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<div class=\"ekit-wid-con\" >        <div id=\"post-items--h3r0im1\" class=\"ekit-row post-items ekit-blog-post-masonry-inactive\">\n                            <div class=\"post-item ekit-col-12\">\n\n                                            <div class=\"elementskit-post-image-card\">\n                            <div class=\"elementskit-entry-header\">\n                                                                    <a href=\"https://tf.ugm.ac.id/2026/11/17/contoh-seminar-teknologi-nuklir-untuk-energi-bersih/\" class=\"elementskit-entry-thumb\">\n                                        <img src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/acara-1591200834-1024x683.jpg\" alt=\"[Contoh] Seminar Teknologi Nuklir untuk Energi Bersih\">\n                                    </a><!-- .elementskit-entry-thumb END -->\n                                                                    \n                                \n                                                            </div><!-- .elementskit-entry-header END -->\n\n                            <div class=\"elementskit-post-body \">\n                                \n                                                                                                                \n                                    \n                                                                                            <h2 class=\"entry-title\">\n                    <a href=\"https://tf.ugm.ac.id/2026/11/17/contoh-seminar-teknologi-nuklir-untuk-energi-bersih/\">\n                        [Contoh] Seminar Teknologi Nuklir untuk Energi Bersih                    </a>\n                </h2>\n                                                                                                                                                                                                                </div><!-- .elementskit-post-body END -->\n                        </div>\n                    \n                </div>\n                    </div>\n    </div>\t\t\t\t</div>\n\t\t"
+           "elements": []
+          },
+          {
+           "id": "evttl01",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "10th Annual Scientific Meeting on Medical Physics &amp; Biophysics (PIT-FMB X) 2027",
+            "header_size": "h3",
+            "_title": "Judul acara",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 24,
+             "sizes": []
+            },
+            "typography_font_weight": "500"
+           },
+           "elements": []
+          },
+          {
+           "id": "evtinf1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><strong>5–7 Agustus 2027</strong> · The Alana Yogyakarta Hotel &amp; Convention Center</p><p>Tema: “Precision, Intelligence, and Sustainability: A Decade of Advancing Medical Physics and Biophysics toward Smart Healthcare”. Rincian abstrak, pembicara utama, dan pendaftaran menyusul.</p>",
+            "text_color": "#161616",
+            "_title": "Keterangan acara"
+           },
+           "elements": []
           }
          ],
          "isInner": true
