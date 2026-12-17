@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7f5ccd0",
+   "id": "d7f57003",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1251,130 +1251,7 @@
      "isInner": false
     },
     {
-     "id": "d7f4788b",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "flex_gap": {
-       "column": "22",
-       "row": "22",
-       "isLinked": true,
-       "unit": "px",
-       "size": 22
-      },
-      "background_background": "classic",
-      "background_color": "#F5F5F5",
-      "border_radius": {
-       "unit": "px",
-       "top": "12",
-       "right": "12",
-       "bottom": "12",
-       "left": "12",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "36",
-       "right": "36",
-       "bottom": "36",
-       "left": "36",
-       "isLinked": true
-      },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Layanan Pengujian dan Peralatan"
-     },
-     "elements": [
-      {
-       "id": "d7f4599c",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Layanan Pengujian dan Peralatan",
-        "header_size": "h2",
-        "align": "left",
-        "title_color": "#161616",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 36,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 28,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.15,
-         "sizes": []
-        },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.02,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        }
-       },
-       "elements": []
-      },
-      {
-       "id": "d7f43aad",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Daftar layanan pengujian dan peralatan akan dilengkapi oleh laboratorium.</p>",
-        "text_color": "#161616",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 17,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.6,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        }
-       },
-       "elements": []
-      }
-     ],
-     "isInner": false
-    },
-    {
-     "id": "d7f5ade1",
+     "id": "d7f55114",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1416,7 +1293,7 @@
      },
      "elements": [
       {
-       "id": "d7f57003",
+       "id": "d7f51336",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1461,7 +1338,7 @@
        "elements": []
       },
       {
-       "id": "d7f58ef2",
+       "id": "d7f53225",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1494,7 +1371,7 @@
        "elements": []
       },
       {
-       "id": "d7f55114",
+       "id": "d7f4f447",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1522,7 +1399,7 @@
        },
        "elements": [
         {
-         "id": "d7f4d558",
+         "id": "d7f4788b",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1584,7 +1461,7 @@
          },
          "elements": [
           {
-           "id": "d7f4977a",
+           "id": "d7f43aad",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1629,7 +1506,7 @@
            "elements": []
           },
           {
-           "id": "d7f4b669",
+           "id": "d7f4599c",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -1680,7 +1557,7 @@
          "isInner": false
         },
         {
-         "id": "d7f53225",
+         "id": "d7f4d558",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1742,7 +1619,7 @@
          },
          "elements": [
           {
-           "id": "d7f4f447",
+           "id": "d7f4977a",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -1787,7 +1664,7 @@
            "elements": []
           },
           {
-           "id": "d7f51336",
+           "id": "d7f4b669",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
