@@ -288,7 +288,7 @@
   function lencana(p) {
     if (p.kuartil) return p.kuartil;
     if (p.akreditasi && !/unknown/i.test(p.akreditasi)) return p.akreditasi;
-    return p.jenis_paten || p.dana || (p.isbn ? 'ISBN ' + p.isbn : '') || '';
+    return p.jenis_paten || (p.isbn ? 'ISBN ' + p.isbn : '') || '';
   }
 
   function daftar() {
