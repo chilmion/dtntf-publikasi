@@ -1147,6 +1147,69 @@
              "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Akreditasi Unggul LAM Teknik</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">144 SKS, Kurikulum 2026</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">1.619 lulusan sejak 1977</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
             },
             {
+             "id": "prodibtn1",
+             "elType": "widget",
+             "settings": {
+              "text": "Program S1 Teknik Nuklir",
+              "align": "center",
+              "border_radius": {
+               "unit": "px",
+               "top": "100",
+               "right": "100",
+               "bottom": "100",
+               "left": "100",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "12",
+               "right": "28",
+               "bottom": "12",
+               "left": "28",
+               "isLinked": false
+              },
+              "__globals__": [],
+              "background_color": "#C8E86D",
+              "button_text_color": "#161616",
+              "button_background_hover_color": "#1A2C43",
+              "hover_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_text_transform": "none",
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": 0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "_element_width_mobile": "inherit",
+              "link": {
+               "url": "https://tf.ugm.ac.id/prodi/",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              }
+             },
+             "elements": [],
+             "widgetType": "button",
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/sejarah-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Mulai Perjalananmu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
+            },
+            {
              "id": "iupbtn01",
              "elType": "widget",
              "settings": {
@@ -1497,6 +1560,69 @@
              "elements": [],
              "widgetType": "icon-list",
              "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Disiplin General Engineering</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">144–150 SKS</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">4 bidang teknologi</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+            },
+            {
+             "id": "prodibtn2",
+             "elType": "widget",
+             "settings": {
+              "text": "Program S1 Teknik Fisika",
+              "align": "center",
+              "border_radius": {
+               "unit": "px",
+               "top": "100",
+               "right": "100",
+               "bottom": "100",
+               "left": "100",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "12",
+               "right": "28",
+               "bottom": "12",
+               "left": "28",
+               "isLinked": false
+              },
+              "__globals__": [],
+              "background_color": "#C8E86D",
+              "button_text_color": "#161616",
+              "button_background_hover_color": "#1A2C43",
+              "hover_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_text_transform": "none",
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": 0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "_element_width_mobile": "inherit",
+              "link": {
+               "url": "https://tf.ugm.ac.id/prodi-s1-teknik-fisika/",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              }
+             },
+             "elements": [],
+             "widgetType": "button",
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/sejarah-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Mulai Perjalananmu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": true
@@ -1726,7 +1852,7 @@
               "view": "inline",
               "icon_list": [
                {
-                "text": "[Contoh] 36 SKS",
+                "text": "Akreditasi Unggul LAM Teknik",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -1734,7 +1860,7 @@
                 "_id": "0c98a62"
                },
                {
-                "text": "[Contoh] 4 semester",
+                "text": "54 SKS, Kurikulum 2022 Revisi 1",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -1742,7 +1868,7 @@
                 "_id": "1461285"
                },
                {
-                "text": "[Contoh] Akreditasi menyusul",
+                "text": "6 bidang keahlian",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -1786,6 +1912,69 @@
              "elements": [],
              "widgetType": "icon-list",
              "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">[Contoh] 36 SKS</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">[Contoh] 4 semester</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">[Contoh] Akreditasi menyusul</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+            },
+            {
+             "id": "prodibtn3",
+             "elType": "widget",
+             "settings": {
+              "text": "Program Magister Teknik Fisika",
+              "align": "center",
+              "border_radius": {
+               "unit": "px",
+               "top": "100",
+               "right": "100",
+               "bottom": "100",
+               "left": "100",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "12",
+               "right": "28",
+               "bottom": "12",
+               "left": "28",
+               "isLinked": false
+              },
+              "__globals__": [],
+              "background_color": "#C8E86D",
+              "button_text_color": "#161616",
+              "button_background_hover_color": "#1A2C43",
+              "hover_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_text_transform": "none",
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": 0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "_element_width_mobile": "inherit",
+              "link": {
+               "url": "https://tf.ugm.ac.id/program-studi-magister-teknik-fisika/",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              }
+             },
+             "elements": [],
+             "widgetType": "button",
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/sejarah-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Mulai Perjalananmu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": true
