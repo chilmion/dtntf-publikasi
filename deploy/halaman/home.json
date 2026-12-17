@@ -5813,7 +5813,7 @@
       },
       "grid_rows_grid": {
        "unit": "fr",
-       "size": 1,
+       "size": 2,
        "sizes": []
       },
       "grid_gaps": {
@@ -5855,7 +5855,7 @@
      },
      "elements": [
       {
-       "id": "7ee4189",
+       "id": "86320a2",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -5872,7 +5872,7 @@
        },
        "elements": [
         {
-         "id": "2cee743",
+         "id": "887d66a",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -5888,7 +5888,7 @@
          },
          "elements": [
           {
-           "id": "f3937b6",
+           "id": "497c1b0",
            "elType": "widget",
            "settings": {
             "image": {
@@ -5925,7 +5925,7 @@
          "isInner": true
         },
         {
-         "id": "3c66cb0",
+         "id": "392bfcd",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -5950,7 +5950,7 @@
          },
          "elements": [
           {
-           "id": "7582469",
+           "id": "10ac63d",
            "elType": "widget",
            "settings": {
             "view": "inline",
@@ -5961,7 +5961,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "808952d"
+              "_id": "04e03af"
              },
              {
               "text": "7 pelajaran",
@@ -5969,7 +5969,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "0bc37dc"
+              "_id": "63d6bf5"
              }
             ],
             "space_between": {
@@ -6015,7 +6015,7 @@
            "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
           },
           {
-           "id": "633c412",
+           "id": "5ea3746",
            "elType": "widget",
            "settings": {
             "title": "Dinamika Rotasi sebagai Fondasi Teknologi dan Kehidupan",
@@ -6099,7 +6099,7 @@
        "isInner": true
       },
       {
-       "id": "0c4c57c",
+       "id": "9b812ee",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -6116,7 +6116,7 @@
        },
        "elements": [
         {
-         "id": "92cc5e3",
+         "id": "05fa892",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6132,7 +6132,7 @@
          },
          "elements": [
           {
-           "id": "a4b765b",
+           "id": "7e0ff31",
            "elType": "widget",
            "settings": {
             "image": {
@@ -6169,7 +6169,7 @@
          "isInner": true
         },
         {
-         "id": "846a305",
+         "id": "802204d",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6194,7 +6194,7 @@
          },
          "elements": [
           {
-           "id": "a2e2049",
+           "id": "c54c55c",
            "elType": "widget",
            "settings": {
             "view": "inline",
@@ -6205,7 +6205,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "af45eaf"
+              "_id": "4b02659"
              },
              {
               "text": "6 pelajaran",
@@ -6213,7 +6213,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "4bbc1b7"
+              "_id": "3f44a3d"
              }
             ],
             "space_between": {
@@ -6259,7 +6259,7 @@
            "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
           },
           {
-           "id": "dca851a",
+           "id": "4ca19df",
            "elType": "widget",
            "settings": {
             "title": "Radiasi di Sekitar Kita: Sumber Alami dan Buatan",
@@ -6343,7 +6343,7 @@
        "isInner": true
       },
       {
-       "id": "3ffdcc3",
+       "id": "bb0d8f0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -6360,7 +6360,7 @@
        },
        "elements": [
         {
-         "id": "eda6b5f",
+         "id": "a980fc6",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6376,7 +6376,7 @@
          },
          "elements": [
           {
-           "id": "8a7485e",
+           "id": "e203e7f",
            "elType": "widget",
            "settings": {
             "image": {
@@ -6413,7 +6413,7 @@
          "isInner": true
         },
         {
-         "id": "852b1fc",
+         "id": "3ee50af",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6438,7 +6438,7 @@
          },
          "elements": [
           {
-           "id": "83a1fca",
+           "id": "d1f090d",
            "elType": "widget",
            "settings": {
             "view": "inline",
@@ -6449,7 +6449,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "9b95c86"
+              "_id": "4958e94"
              },
              {
               "text": "4 pelajaran",
@@ -6457,7 +6457,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "54c0574"
+              "_id": "df8cb9c"
              }
             ],
             "space_between": {
@@ -6503,7 +6503,7 @@
            "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
           },
           {
-           "id": "40920df",
+           "id": "3df1b3c",
            "elType": "widget",
            "settings": {
             "title": "Real Time Monitoring Prekursor Gempa Bumi",
@@ -6587,7 +6587,7 @@
        "isInner": true
       },
       {
-       "id": "fa95768",
+       "id": "fe5b5e5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -6604,7 +6604,7 @@
        },
        "elements": [
         {
-         "id": "dec4c74",
+         "id": "4ff67e6",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6620,7 +6620,7 @@
          },
          "elements": [
           {
-           "id": "f98de8b",
+           "id": "bffca75",
            "elType": "widget",
            "settings": {
             "image": {
@@ -6657,7 +6657,7 @@
          "isInner": true
         },
         {
-         "id": "8bd2519",
+         "id": "4a6cc82",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -6682,7 +6682,7 @@
          },
          "elements": [
           {
-           "id": "531ae75",
+           "id": "8d1ae7f",
            "elType": "widget",
            "settings": {
             "view": "inline",
@@ -6693,7 +6693,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "7540f14"
+              "_id": "ce6da73"
              },
              {
               "text": "6 pelajaran",
@@ -6701,7 +6701,7 @@
                "value": "",
                "library": ""
               },
-              "_id": "5083482"
+              "_id": "dcd8bdc"
              }
             ],
             "space_between": {
@@ -6747,12 +6747,988 @@
            "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
           },
           {
-           "id": "d243044",
+           "id": "685678b",
            "elType": "widget",
            "settings": {
             "title": "Produksi Hidrogen dengan Energi Surya",
             "link": {
              "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTLYQg8zfEj3y7BnMjZpyJzy",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "header_size": "h3",
+            "align": "left",
+            "__globals__": [],
+            "title_color": "#FFFFFF",
+            "eael_vto_writing_gradient_color_repeater": [
+             {
+              "eael_vto_writing_gradient_color": "#7C62FF",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 50
+              },
+              "_id": "56cfa61"
+             },
+             {
+              "eael_vto_writing_gradient_color": "#FF6464",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 90
+              },
+              "_id": "2db74fd"
+             }
+            ],
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_text_transform": "none",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_line_height_tablet": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "align_mobile": "left"
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"#\">[Contoh] Dinamika Rotasi</a></h3>\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "318c9dc",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_title": "Card"
+       },
+       "elements": [
+        {
+         "id": "2978727",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Image Cover"
+         },
+         "elements": [
+          {
+           "id": "23ed559",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "id": "",
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-mooc-filtrasi.jpg"
+            },
+            "image_size": "medium_large",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "custom_css": "selector{width:100%;}\nselector img{width:100%;height:150px;object-fit:cover;border-radius:8px;display:block;}",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTKBST9EPgoXzMhDLLXRb4wL",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": [],
+           "widgetType": "image",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"302\" height=\"302\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg\" class=\"attachment-medium_large size-medium_large wp-image-16481\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg 302w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-300x300.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-150x150.jpg 150w\" sizes=\"(max-width: 302px) 100vw, 302px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "266b7ef",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_align_items": "flex-start",
+          "flex_gap": {
+           "column": "6",
+           "row": "6",
+           "isLinked": true,
+           "unit": "px",
+           "size": 6
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Song Title"
+         },
+         "elements": [
+          {
+           "id": "d3a9470",
+           "elType": "widget",
+           "settings": {
+            "view": "inline",
+            "icon_list": [
+             {
+              "text": "MOOC DTNTF",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "7ed1b81"
+             },
+             {
+              "text": "6 pelajaran",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "3596872"
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "__globals__": [],
+            "text_color_hover_transition": {
+             "unit": "s",
+             "size": 0.5,
+             "sizes": []
+            },
+            "text_color": "#C8E86D",
+            "text_color_hover": "#161616",
+            "icon_typography_typography": "custom",
+            "icon_typography_font_family": "Barlow",
+            "icon_typography_font_weight": "400",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_text_transform": "none",
+            "icon_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0,
+             "sizes": []
+            },
+            "icon_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "icon-list",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "a16fb95",
+           "elType": "widget",
+           "settings": {
+            "title": "Proses Pemisahan secara Filtrasi",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTKBST9EPgoXzMhDLLXRb4wL",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "header_size": "h3",
+            "align": "left",
+            "__globals__": [],
+            "title_color": "#FFFFFF",
+            "eael_vto_writing_gradient_color_repeater": [
+             {
+              "eael_vto_writing_gradient_color": "#7C62FF",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 50
+              },
+              "_id": "56cfa61"
+             },
+             {
+              "eael_vto_writing_gradient_color": "#FF6464",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 90
+              },
+              "_id": "2db74fd"
+             }
+            ],
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_text_transform": "none",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_line_height_tablet": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "align_mobile": "left"
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"#\">[Contoh] Dinamika Rotasi</a></h3>\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "13876a0",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_title": "Card"
+       },
+       "elements": [
+        {
+         "id": "15b35d5",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Image Cover"
+         },
+         "elements": [
+          {
+           "id": "9809eca",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "id": "",
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-mooc-numerik.jpg"
+            },
+            "image_size": "medium_large",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "custom_css": "selector{width:100%;}\nselector img{width:100%;height:150px;object-fit:cover;border-radius:8px;display:block;}",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTKG_wkSLiA4stqhjcusO59i",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": [],
+           "widgetType": "image",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"302\" height=\"302\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg\" class=\"attachment-medium_large size-medium_large wp-image-16481\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg 302w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-300x300.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-150x150.jpg 150w\" sizes=\"(max-width: 302px) 100vw, 302px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "c8f3c1a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_align_items": "flex-start",
+          "flex_gap": {
+           "column": "6",
+           "row": "6",
+           "isLinked": true,
+           "unit": "px",
+           "size": 6
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Song Title"
+         },
+         "elements": [
+          {
+           "id": "e97beba",
+           "elType": "widget",
+           "settings": {
+            "view": "inline",
+            "icon_list": [
+             {
+              "text": "MOOC DTNTF",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "d569c82"
+             },
+             {
+              "text": "6 pelajaran",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "3f2b9fc"
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "__globals__": [],
+            "text_color_hover_transition": {
+             "unit": "s",
+             "size": 0.5,
+             "sizes": []
+            },
+            "text_color": "#C8E86D",
+            "text_color_hover": "#161616",
+            "icon_typography_typography": "custom",
+            "icon_typography_font_family": "Barlow",
+            "icon_typography_font_weight": "400",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_text_transform": "none",
+            "icon_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0,
+             "sizes": []
+            },
+            "icon_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "icon-list",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "e481bed",
+           "elType": "widget",
+           "settings": {
+            "title": "Metode Numerik - Diferensiasi",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTKG_wkSLiA4stqhjcusO59i",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "header_size": "h3",
+            "align": "left",
+            "__globals__": [],
+            "title_color": "#FFFFFF",
+            "eael_vto_writing_gradient_color_repeater": [
+             {
+              "eael_vto_writing_gradient_color": "#7C62FF",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 50
+              },
+              "_id": "56cfa61"
+             },
+             {
+              "eael_vto_writing_gradient_color": "#FF6464",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 90
+              },
+              "_id": "2db74fd"
+             }
+            ],
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_text_transform": "none",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_line_height_tablet": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "align_mobile": "left"
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"#\">[Contoh] Dinamika Rotasi</a></h3>\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "f75386d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_title": "Card"
+       },
+       "elements": [
+        {
+         "id": "6432aa6",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Image Cover"
+         },
+         "elements": [
+          {
+           "id": "fe2bf77",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "id": "",
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-mooc-pengukuran.jpg"
+            },
+            "image_size": "medium_large",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "custom_css": "selector{width:100%;}\nselector img{width:100%;height:150px;object-fit:cover;border-radius:8px;display:block;}",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTJ1e-G8kwFpWQikVsZT_klU",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": [],
+           "widgetType": "image",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"302\" height=\"302\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg\" class=\"attachment-medium_large size-medium_large wp-image-16481\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg 302w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-300x300.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-150x150.jpg 150w\" sizes=\"(max-width: 302px) 100vw, 302px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "293177b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_align_items": "flex-start",
+          "flex_gap": {
+           "column": "6",
+           "row": "6",
+           "isLinked": true,
+           "unit": "px",
+           "size": 6
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Song Title"
+         },
+         "elements": [
+          {
+           "id": "39677e7",
+           "elType": "widget",
+           "settings": {
+            "view": "inline",
+            "icon_list": [
+             {
+              "text": "MOOC DTNTF",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "ca3de8f"
+             },
+             {
+              "text": "4 pelajaran",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "c399d9d"
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "__globals__": [],
+            "text_color_hover_transition": {
+             "unit": "s",
+             "size": 0.5,
+             "sizes": []
+            },
+            "text_color": "#C8E86D",
+            "text_color_hover": "#161616",
+            "icon_typography_typography": "custom",
+            "icon_typography_font_family": "Barlow",
+            "icon_typography_font_weight": "400",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_text_transform": "none",
+            "icon_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0,
+             "sizes": []
+            },
+            "icon_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "icon-list",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "998f982",
+           "elType": "widget",
+           "settings": {
+            "title": "Sistem Pengukuran dan Monitoring",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTJ1e-G8kwFpWQikVsZT_klU",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "header_size": "h3",
+            "align": "left",
+            "__globals__": [],
+            "title_color": "#FFFFFF",
+            "eael_vto_writing_gradient_color_repeater": [
+             {
+              "eael_vto_writing_gradient_color": "#7C62FF",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 50
+              },
+              "_id": "56cfa61"
+             },
+             {
+              "eael_vto_writing_gradient_color": "#FF6464",
+              "eael_vto_writing_gradient_color_location": {
+               "unit": "%",
+               "size": 90
+              },
+              "_id": "2db74fd"
+             }
+            ],
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_text_transform": "none",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 22,
+             "sizes": []
+            },
+            "typography_line_height_tablet": {
+             "unit": "em",
+             "size": 1.2,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "align_mobile": "left"
+           },
+           "elements": [],
+           "widgetType": "heading",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"#\">[Contoh] Dinamika Rotasi</a></h3>\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5f94dff",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "_title": "Card"
+       },
+       "elements": [
+        {
+         "id": "6131400",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Image Cover"
+         },
+         "elements": [
+          {
+           "id": "5af95c4",
+           "elType": "widget",
+           "settings": {
+            "image": {
+             "id": "",
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-mooc-karbon.jpg"
+            },
+            "image_size": "medium_large",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "image_border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            },
+            "custom_css": "selector{width:100%;}\nselector img{width:100%;height:150px;object-fit:cover;border-radius:8px;display:block;}",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTJWqFQhJgr-Oa0we27yUUYK",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           },
+           "elements": [],
+           "widgetType": "image",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"302\" height=\"302\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg\" class=\"attachment-medium_large size-medium_large wp-image-16481\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air.jpg 302w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-300x300.jpg 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Midnight-Air-150x150.jpg 150w\" sizes=\"(max-width: 302px) 100vw, 302px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "bf940af",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_align_items": "flex-start",
+          "flex_gap": {
+           "column": "6",
+           "row": "6",
+           "isLinked": true,
+           "unit": "px",
+           "size": 6
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_title": "Song Title"
+         },
+         "elements": [
+          {
+           "id": "2b0558d",
+           "elType": "widget",
+           "settings": {
+            "view": "inline",
+            "icon_list": [
+             {
+              "text": "MOOC DTNTF",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "508a583"
+             },
+             {
+              "text": "6 pelajaran",
+              "selected_icon": {
+               "value": "",
+               "library": ""
+              },
+              "_id": "6fd0b5f"
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 5,
+             "sizes": []
+            },
+            "__globals__": [],
+            "text_color_hover_transition": {
+             "unit": "s",
+             "size": 0.5,
+             "sizes": []
+            },
+            "text_color": "#C8E86D",
+            "text_color_hover": "#161616",
+            "icon_typography_typography": "custom",
+            "icon_typography_font_family": "Barlow",
+            "icon_typography_font_weight": "400",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_text_transform": "none",
+            "icon_typography_letter_spacing": {
+             "unit": "em",
+             "size": 0,
+             "sizes": []
+            },
+            "icon_typography_font_size_tablet": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "icon_typography_font_size_mobile": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "icon-list",
+           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Teknik Fisika</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">Dasar</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+          },
+          {
+           "id": "1e6dd7a",
+           "elType": "widget",
+           "settings": {
+            "title": "Carbon Foot Print Monitoring",
+            "link": {
+             "url": "https://www.youtube.com/playlist?list=PLjt6eghN2UTJWqFQhJgr-Oa0we27yUUYK",
              "is_external": "on",
              "nofollow": "",
              "custom_attributes": ""
@@ -6837,7 +7813,7 @@
      "id": "moocbtn01",
      "elType": "widget",
      "settings": {
-      "text": "Lihat semua kursus",
+      "text": "Lihat semua kursus MOOC",
       "align": "center",
       "border_radius": {
        "unit": "px",
@@ -6886,8 +7862,8 @@
       },
       "_element_width_mobile": "inherit",
       "link": {
-       "url": "https://www.youtube.com/@dtntfugm8248/courses",
-       "is_external": "on",
+       "url": "https://tf.ugm.ac.id/mooc/",
+       "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
       }
