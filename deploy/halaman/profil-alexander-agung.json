@@ -495,7 +495,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>S.T., M.Sc., Dr., PostDoc</p>",
+          "editor": "<p>Dr., S.T., M.Sc.</p>",
           "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",

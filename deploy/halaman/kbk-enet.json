@@ -213,7 +213,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Ketua / koordinator: <a href=\"/alexander-agung/\" style=\"color:#C8E86D;text-decoration:none\">Alexander Agung, S.T., M.Sc., Dr., PostDoc</a></p>",
+          "editor": "<p>Ketua / koordinator: <a href=\"/alexander-agung/\" style=\"color:#C8E86D;text-decoration:none\">Dr. Alexander Agung, S.T., M.Sc.</a></p>",
           "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",

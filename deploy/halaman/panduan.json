@@ -670,7 +670,7 @@
            "id": "d7f11667",
            "elType": "widget",
            "settings": {
-            "editor": "<p>Dokumen kurikulum Program Studi S1 Teknik Fisika.</p>",
+            "editor": "<p>Dokumen panduan kurikulum Program Studi S1 Teknik Fisika.</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -878,7 +878,7 @@
            "id": "d7f1b112",
            "elType": "widget",
            "settings": {
-            "editor": "<p>Dokumen kurikulum Program Studi Magister Teknik Fisika.</p>",
+            "editor": "<p>Dokumen panduan kurikulum Program Studi Magister Teknik Fisika.</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1373,10 +1373,58 @@
            "widgetType": "button"
           },
           {
+           "id": "pps-tn01",
+           "elType": "widget",
+           "settings": {
+            "text": "Panduan Perancangan Sistem Teknik Nuklir (segera tersedia)",
+            "link": {
+             "url": "",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "background_color": "#6B7280",
+            "button_text_color": "#FFFFFF",
+            "border_radius": {
+             "unit": "px",
+             "top": "999",
+             "right": "999",
+             "bottom": "999",
+             "left": "999",
+             "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "600",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "18",
+             "bottom": "10",
+             "left": "18",
+             "isLinked": false
+            },
+            "_title": "Panduan Perancangan Sistem",
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": 0.02,
+             "sizes": []
+            }
+           },
+           "elements": [],
+           "widgetType": "button"
+          },
+          {
            "id": "8e9d385",
            "elType": "widget",
            "settings": {
-            "text": "Panduan Perancangan Sistem",
+            "text": "Panduan Perancangan Sistem Teknik Fisika",
             "link": {
              "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/10/PanduanPerancangan-Sistem-Teknik-Fisika.pdf",
              "is_external": "on",

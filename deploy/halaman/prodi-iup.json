@@ -2112,7 +2112,7 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Kolaborasi dengan universitas mitra berikut sedang berjalan pada berbagai tahap (MoU, penyusunan MoA, dan penjajakan bersama):</p>",
+            "editor": "<p>Universitas mitra kolaborasi Program IUP Teknik Nuklir.</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -2141,27 +2141,800 @@
            "elements": []
           },
           {
-           "id": "d7f72115",
-           "elType": "widget",
-           "widgetType": "text-editor",
+           "id": "d7f24bbd",
+           "elType": "container",
            "settings": {
-            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Universitas Mitra</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Negara</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Status Kolaborasi</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Rencana Program &amp; Bidang Terkait</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>IMT Atlantique</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Prancis</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penguatan kolaborasi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Double-Degree (5+1), Fast Track (3+1+1), Fast Track Double Degree (4+1) untuk MSc. in Nuclear Engineering (Advanced Nuclear Waste Management, Nuclear Energy Production &amp; Industrial Application, Nuclear Technologies for Medical Application)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Prince of Songkla University (PSU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Thailand</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penguatan kolaborasi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pertukaran mahasiswa, dosen, dan peneliti; riset kolaboratif; kuliah tamu &amp; simposium bersama (B.Sc. in Radiological Technology)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Tomsk Polytechnic University (TPU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rusia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU (Agustus 2026); rencana MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, Graduate Study Pathway (Dual Degree), Undergraduate Double Degree (Nuclear Physics &amp; Technology, Nuclear Power Installation Operation, Nuclear Medicine)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Australian National University (ANU)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Australia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–ANU; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, Graduate Study Pathway (Dual Degree), rencana Undergraduate Double Degree (Nuclear Systems Major, M.Sc. in Nuclear Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Universiti Sains Malaysia (USM)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Malaysia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–USM; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa, pembimbing &amp; penguji tugas akhir internasional (Medical Physics, Radiation Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Universiti Kebangsaan Malaysia (UKM)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Malaysia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">MoU UGM–UKM; penyusunan MoA</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mobilitas dosen &amp; mahasiswa (Nuclear Science)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>UC Berkeley</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Amerika Serikat</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (difasilitasi KJRI San Francisco)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Graduate Study Pathway, Integrated Double Degree / Fast Track (Nuclear Engineering)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Tsinghua University</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Tiongkok</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (pertemuan awal September 2026)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Graduate Study Pathway, HTGR Summer School (2 minggu), WNU-THU Week (1 minggu)</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>MEPhI (National Research Nuclear University)</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rusia</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penjajakan kolaborasi (kunjungan Agustus &amp; Oktober 2026)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rencana mobilitas dosen &amp; mahasiswa, Dual Degree, Undergraduate Double Degree (Instrumentation, Nuclear Power Engineering &amp; Thermal Physics, Material Science &amp; Engineering)</td></tr></tbody></table>",
-            "text_color": "#161616",
-            "typography_typography": "custom",
-            "typography_font_family": "Barlow",
-            "typography_font_weight": "400",
-            "typography_font_size": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+             "column": "18",
+             "row": "18",
+             "isLinked": true,
              "unit": "px",
-             "size": 15,
-             "sizes": []
+             "size": 18
             },
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            }
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Logo universitas mitra",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "wrap",
+            "flex_justify_content": "flex-start",
+            "flex_align_items": "stretch"
            },
-           "elements": []
+           "elements": [
+            {
+             "id": "d7f03dde",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo IMT Atlantique",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f01eef",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-imt.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo IMT Atlantique",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f07bbc",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Prince of Songkla University",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f05ccd",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-psu.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Prince of Songkla University",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f0b99a",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Tomsk Polytechnic University",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f09aab",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-tpu.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Tomsk Polytechnic University",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f0f778",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Australian National University",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f0d889",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-anu.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Australian National University",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f13556",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Universiti Sains Malaysia",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f11667",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-usm.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Universiti Sains Malaysia",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f17334",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Universiti Kebangsaan Malaysia",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f15445",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-ukm.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Universiti Kebangsaan Malaysia",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f1b112",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo UC Berkeley",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f19223",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-berkeley.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo UC Berkeley",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f1eef0",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo Tsinghua University",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f1d001",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-tsinghua.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo Tsinghua University",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            },
+            {
+             "id": "d7f22cce",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "8",
+               "row": "8",
+               "isLinked": true,
+               "unit": "px",
+               "size": 8
+              },
+              "padding": {
+               "unit": "px",
+               "top": "18",
+               "right": "18",
+               "bottom": "18",
+               "left": "18",
+               "isLinked": true
+              },
+              "_title": "Logo MEPhI",
+              "flex_align_items": "center",
+              "flex_justify_content": "center",
+              "background_background": "classic",
+              "background_color": "#FFFFFF",
+              "width": {
+               "unit": "%",
+               "size": 23.5,
+               "sizes": []
+              },
+              "width_tablet": {
+               "unit": "%",
+               "size": 48.5,
+               "sizes": []
+              },
+              "width_mobile": {
+               "unit": "%",
+               "size": 100,
+               "sizes": []
+              },
+              "_flex_size": "none",
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "1",
+               "bottom": "1",
+               "left": "1",
+               "isLinked": true
+              },
+              "border_color": "#E3E3E3",
+              "border_radius": {
+               "unit": "px",
+               "top": "14",
+               "right": "14",
+               "bottom": "14",
+               "left": "14",
+               "isLinked": true
+              }
+             },
+             "elements": [
+              {
+               "id": "d7f20ddf",
+               "elType": "widget",
+               "widgetType": "image",
+               "settings": {
+                "image": {
+                 "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-iup-mephi.png",
+                 "id": ""
+                },
+                "image_size": "medium",
+                "_title": "Logo MEPhI",
+                "width": {
+                 "unit": "%",
+                 "size": 100,
+                 "sizes": []
+                },
+                "align": "center"
+               },
+               "elements": []
+              }
+             ],
+             "isInner": false
+            }
+           ],
+           "isInner": false
           }
          ],
          "isInner": false

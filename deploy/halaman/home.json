@@ -384,7 +384,7 @@
              "size": 100,
              "sizes": []
             },
-            "editor": "<p><span data-path-to-node=\"6,1,0,0\">Menjawab tantangan global melalui inovasi presisi di bidang rekayasa nuklir dan fisika terapan. Kami mendidik pionir teknologi untuk masa depan yang berkelanjutan.</span></p>",
+            "editor": "<p>Inovasi unggul di bidang Teknik Nuklir dan Teknik Fisika untuk bangsa dan kemanusiaan. Kami mencetak talenta tangguh, berintegritas, dan beretika yang siap bersaing di tingkat nasional maupun internasional.</p>",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -1500,7 +1500,7 @@
               "view": "inline",
               "icon_list": [
                {
-                "text": "Disiplin General Engineering",
+                "text": "Akreditasi Unggul LAM Teknik",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -1508,7 +1508,7 @@
                 "_id": "0c98a62"
                },
                {
-                "text": "144–150 SKS",
+                "text": "144–150 SKS, standar IABEE",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -1516,7 +1516,7 @@
                 "_id": "1461285"
                },
                {
-                "text": "4 bidang teknologi",
+                "text": "4 bidang pengayaan",
                 "selected_icon": {
                  "value": "",
                  "library": ""
@@ -4810,9 +4810,9 @@
              "elType": "widget",
              "settings": {
               "section_counter_align": "left",
-              "ending_number": 5,
+              "ending_number": 35,
               "suffix": "+",
-              "title": "Profesor dan Doktor",
+              "title": "Dosen Tetap",
               "title_horizontal_alignment": "start",
               "number_position": "start",
               "__globals__": [],

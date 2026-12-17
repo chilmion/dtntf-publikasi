@@ -1,26 +1,20 @@
 {
  "home": {
-  "dasar": "2026-12-17T12:33:26"
+  "dasar": "2026-12-17T13:05:11"
  },
- "mooc": {
-  "dasar": "2026-12-17T13:04:16"
+ "panduan": {
+  "dasar": "2026-12-16T10:45:50"
  },
- "kabar-mahasiswa": {
-  "dasar": "2026-12-17T10:39:51"
+ "prodi-iup": {
+  "dasar": "2026-12-16T10:46:21"
  },
- "tema-nuklir": {
-  "dasar": "2026-12-17T12:45:26"
+ "kbk-enet": {
+  "dasar": "2026-12-16T10:46:33"
  },
- "tema-bencana": {
-  "dasar": "2026-12-17T12:45:33"
+ "profil-alexander-agung": {
+  "dasar": "2026-12-16T10:48:40"
  },
- "tema-energi": {
-  "dasar": "2026-12-17T12:45:40"
- },
- "tema-lingkungan": {
-  "dasar": "2026-12-17T12:45:46"
- },
- "tema-literasi": {
-  "dasar": "2026-12-17T12:45:53"
+ "dosen-tetap": {
+  "dasar": "2026-12-16T10:45:25"
  }
 }
