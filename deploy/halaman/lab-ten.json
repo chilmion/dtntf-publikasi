@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7fbf66d",
+   "id": "d7fe233b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -553,7 +553,7 @@
      "isInner": false
     },
     {
-     "id": "d7f4788b",
+     "id": "d7f6a559",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -595,7 +595,7 @@
      },
      "elements": [
       {
-       "id": "d7f4599c",
+       "id": "d7f6866a",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -673,7 +673,7 @@
        "elements": []
       },
       {
-       "id": "d7f43aad",
+       "id": "d7f6677b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1410,6 +1410,717 @@
           }
          ],
          "isInner": false
+        },
+        {
+         "id": "d7f4599c",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-01.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f43aad",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4977a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-02.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4d558",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-03.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f4b669",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f51336",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-06.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f4f447",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f55114",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-09.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f53225",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f58ef2",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-11.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f57003",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f5ccd0",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-13.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f5ade1",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f60aae",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-img6905.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f5ebbf",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f6488c",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "_title": "Foto galeri",
+          "background_background": "classic",
+          "background_image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dtntf-lab-ten-img7917.jpg",
+           "id": "",
+           "size": "",
+           "source": "library"
+          },
+          "background_position": "center center",
+          "background_size": "cover",
+          "background_repeat": "no-repeat",
+          "border_radius": {
+           "unit": "px",
+           "top": "10",
+           "right": "10",
+           "bottom": "10",
+           "left": "10",
+           "isLinked": true
+          },
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none"
+         },
+         "elements": [
+          {
+           "id": "d7f6299d",
+           "elType": "widget",
+           "widgetType": "spacer",
+           "settings": {
+            "space": {
+             "unit": "px",
+             "size": 220,
+             "sizes": []
+            },
+            "space_mobile": {
+             "unit": "px",
+             "size": 190,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
         }
        ],
        "isInner": false
@@ -1418,7 +2129,7 @@
      "isInner": false
     },
     {
-     "id": "d7f4d558",
+     "id": "d7f70226",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1460,7 +2171,7 @@
      },
      "elements": [
       {
-       "id": "d7f4b669",
+       "id": "d7f6e337",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1505,7 +2216,7 @@
        "elements": []
       },
       {
-       "id": "d7f4977a",
+       "id": "d7f6c448",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1541,7 +2252,7 @@
      "isInner": false
     },
     {
-     "id": "d7f6488c",
+     "id": "d7f8755a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1583,7 +2294,7 @@
      },
      "elements": [
       {
-       "id": "d7f6299d",
+       "id": "d7f8566b",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1628,7 +2339,7 @@
        "elements": []
       },
       {
-       "id": "d7f4f447",
+       "id": "d7f72115",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1661,7 +2372,7 @@
        "elements": []
       },
       {
-       "id": "d7f60aae",
+       "id": "d7f8377c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1689,7 +2400,7 @@
        },
        "elements": [
         {
-         "id": "d7f53225",
+         "id": "d7f75ef3",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1747,7 +2458,7 @@
          },
          "elements": [
           {
-           "id": "d7f51336",
+           "id": "d7f74004",
            "elType": "widget",
            "widgetType": "spacer",
            "settings": {
@@ -1768,7 +2479,7 @@
          "isInner": false
         },
         {
-         "id": "d7f57003",
+         "id": "d7f79cd1",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1826,7 +2537,7 @@
          },
          "elements": [
           {
-           "id": "d7f55114",
+           "id": "d7f77de2",
            "elType": "widget",
            "widgetType": "spacer",
            "settings": {
@@ -1847,7 +2558,7 @@
          "isInner": false
         },
         {
-         "id": "d7f5ade1",
+         "id": "d7f7daaf",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1905,7 +2616,7 @@
          },
          "elements": [
           {
-           "id": "d7f58ef2",
+           "id": "d7f7bbc0",
            "elType": "widget",
            "widgetType": "spacer",
            "settings": {
@@ -1926,7 +2637,7 @@
          "isInner": false
         },
         {
-         "id": "d7f5ebbf",
+         "id": "d7f8188d",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1984,7 +2695,7 @@
          },
          "elements": [
           {
-           "id": "d7f5ccd0",
+           "id": "d7f7f99e",
            "elType": "widget",
            "widgetType": "spacer",
            "settings": {
@@ -2011,7 +2722,7 @@
      "isInner": false
     },
     {
-     "id": "d7f98bc1",
+     "id": "d7fbb88f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2053,7 +2764,7 @@
      },
      "elements": [
       {
-       "id": "d7f96cd2",
+       "id": "d7fb99a0",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -2098,7 +2809,7 @@
        "elements": []
       },
       {
-       "id": "d7f94de3",
+       "id": "d7fb7ab1",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2126,7 +2837,7 @@
        },
        "elements": [
         {
-         "id": "d7f6a559",
+         "id": "d7f8d227",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2186,7 +2897,7 @@
          },
          "elements": [
           {
-           "id": "d7f6677b",
+           "id": "d7f89449",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2231,7 +2942,7 @@
            "elements": []
           },
           {
-           "id": "d7f6866a",
+           "id": "d7f8b338",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2257,7 +2968,7 @@
          "isInner": false
         },
         {
-         "id": "d7f70226",
+         "id": "d7f92ef4",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2317,7 +3028,7 @@
          },
          "elements": [
           {
-           "id": "d7f6c448",
+           "id": "d7f8f116",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2362,7 +3073,7 @@
            "elements": []
           },
           {
-           "id": "d7f6e337",
+           "id": "d7f91005",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2388,7 +3099,7 @@
          "isInner": false
         },
         {
-         "id": "d7f75ef3",
+         "id": "d7f98bc1",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2448,7 +3159,7 @@
          },
          "elements": [
           {
-           "id": "d7f72115",
+           "id": "d7f94de3",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2493,7 +3204,7 @@
            "elements": []
           },
           {
-           "id": "d7f74004",
+           "id": "d7f96cd2",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2519,7 +3230,7 @@
          "isInner": false
         },
         {
-         "id": "d7f7bbc0",
+         "id": "d7f9e88e",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2579,7 +3290,7 @@
          },
          "elements": [
           {
-           "id": "d7f77de2",
+           "id": "d7f9aab0",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2624,7 +3335,7 @@
            "elements": []
           },
           {
-           "id": "d7f79cd1",
+           "id": "d7f9c99f",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2650,7 +3361,7 @@
          "isInner": false
         },
         {
-         "id": "d7f8188d",
+         "id": "d7fa455b",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2710,7 +3421,7 @@
          },
          "elements": [
           {
-           "id": "d7f7daaf",
+           "id": "d7fa077d",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2755,7 +3466,7 @@
            "elements": []
           },
           {
-           "id": "d7f7f99e",
+           "id": "d7fa266c",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2781,7 +3492,7 @@
          "isInner": false
         },
         {
-         "id": "d7f8755a",
+         "id": "d7faa228",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2841,7 +3552,7 @@
          },
          "elements": [
           {
-           "id": "d7f8377c",
+           "id": "d7fa644a",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -2886,7 +3597,7 @@
            "elements": []
           },
           {
-           "id": "d7f8566b",
+           "id": "d7fa8339",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -2912,7 +3623,7 @@
          "isInner": false
         },
         {
-         "id": "d7f8d227",
+         "id": "d7fafef5",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -2972,7 +3683,7 @@
          },
          "elements": [
           {
-           "id": "d7f89449",
+           "id": "d7fac117",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3017,7 +3728,7 @@
            "elements": []
           },
           {
-           "id": "d7f8b338",
+           "id": "d7fae006",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -3043,7 +3754,7 @@
          "isInner": false
         },
         {
-         "id": "d7f92ef4",
+         "id": "d7fb5bc2",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3103,7 +3814,7 @@
          },
          "elements": [
           {
-           "id": "d7f8f116",
+           "id": "d7fb1de4",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3148,7 +3859,7 @@
            "elements": []
           },
           {
-           "id": "d7f91005",
+           "id": "d7fb3cd3",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -3180,7 +3891,7 @@
      "isInner": false
     },
     {
-     "id": "d7fbd77e",
+     "id": "d7fe044c",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -3222,7 +3933,7 @@
      },
      "elements": [
       {
-       "id": "d7fb99a0",
+       "id": "d7fdc66e",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -3267,7 +3978,7 @@
        "elements": []
       },
       {
-       "id": "d7fbb88f",
+       "id": "d7fde55d",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -3300,7 +4011,7 @@
        "elements": []
       },
       {
-       "id": "d7fb7ab1",
+       "id": "d7fda77f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -3328,7 +4039,7 @@
        },
        "elements": [
         {
-         "id": "d7f9e88e",
+         "id": "d7fc155c",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3390,7 +4101,7 @@
          },
          "elements": [
           {
-           "id": "d7f9aab0",
+           "id": "d7fbd77e",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3435,7 +4146,7 @@
            "elements": []
           },
           {
-           "id": "d7f9c99f",
+           "id": "d7fbf66d",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3486,7 +4197,7 @@
          "isInner": false
         },
         {
-         "id": "d7fa455b",
+         "id": "d7fc7229",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3548,7 +4259,7 @@
          },
          "elements": [
           {
-           "id": "d7fa077d",
+           "id": "d7fc344b",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3593,7 +4304,7 @@
            "elements": []
           },
           {
-           "id": "d7fa266c",
+           "id": "d7fc533a",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3644,7 +4355,7 @@
          "isInner": false
         },
         {
-         "id": "d7faa228",
+         "id": "d7fccef6",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3706,7 +4417,7 @@
          },
          "elements": [
           {
-           "id": "d7fa644a",
+           "id": "d7fc9118",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3751,7 +4462,7 @@
            "elements": []
           },
           {
-           "id": "d7fa8339",
+           "id": "d7fcb007",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3802,7 +4513,7 @@
          "isInner": false
         },
         {
-         "id": "d7fafef5",
+         "id": "d7fd2bc3",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -3864,7 +4575,7 @@
          },
          "elements": [
           {
-           "id": "d7fac117",
+           "id": "d7fcede5",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -3909,7 +4620,7 @@
            "elements": []
           },
           {
-           "id": "d7fae006",
+           "id": "d7fd0cd4",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -3960,7 +4671,7 @@
          "isInner": false
         },
         {
-         "id": "d7fb5bc2",
+         "id": "d7fd8890",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -4022,7 +4733,7 @@
          },
          "elements": [
           {
-           "id": "d7fb1de4",
+           "id": "d7fd4ab2",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -4067,7 +4778,7 @@
            "elements": []
           },
           {
-           "id": "d7fb3cd3",
+           "id": "d7fd69a1",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
