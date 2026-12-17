@@ -5165,35 +5165,131 @@
  ],
  "cv": {
   "identitas": {
-   "nama_lengkap": "Faridah, Prof., Ir., S.T., M.Sc., Dr.",
+   "nama_lengkap": "Prof. Dr. Ir. Faridah, S.T., M.Sc., IPU., ASEAN Eng.",
    "jabatan_fungsional": "Guru Besar",
+   "bidang_kepakaran": "Instrumentasi untuk Lingkungan Terbangun Berkelanjutan",
    "institusi": "Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada",
-   "telepon_institusi": "(+62) (274) 580882",
-   "bidang_kepakaran": "Rekayasa Fisika (Instrumentasi untuk Lingkungan Terbangun Berkelanjutan)"
+   "telepon_institusi": "(+62) (274) 580882"
   },
   "pendidikan": [
    {
     "tahun": "2021",
-    "keterangan": "Doktor, Universitas Gadjah Mada"
+    "keterangan": "Dr, Ilmu Lingkungan — Universitas Gadjah Mada"
    },
    {
     "tahun": "2003",
-    "keterangan": "Magister Sains (Master of Science), Nanyang Technological University, Singapura"
+    "keterangan": "M.Sc, Microelectronics Program, School of Electrical & Electronic Engineering — Nanyang Technological University, Singapore"
    },
    {
     "tahun": "1999",
-    "keterangan": "Sarjana Teknik, Institut Teknologi Sepuluh Nopember"
+    "keterangan": "S.T., Teknik Fisika — Institut Teknologi Sepuluh Nopember, Surabaya"
    }
   ],
   "sertifikat": [
+   {
+    "tahun": "2022–sekarang",
+    "keterangan": "Sertifikat Profesi Insinyur — Persatuan Insinyur Indonesia"
+   },
+   {
+    "tahun": "2018–2025",
+    "keterangan": "Sertifikat Kompetensi Greenship Profesional — Green Building Council Indonesia"
+   },
    {
     "tahun": "",
     "keterangan": "Insinyur Profesional Utama (IPU) — Persatuan Insinyur Indonesia"
    }
   ],
-  "pekerjaan": [],
-  "organisasi": [],
+  "pekerjaan": [
+   {
+    "tahun": "2026–sekarang",
+    "keterangan": "Ketua Departemen Teknik Nuklir dan Teknik Fisika — Fakultas Teknik, Universitas Gadjah Mada"
+   },
+   {
+    "tahun": "2022–sekarang",
+    "keterangan": "Kepala Laboratorium Sensor dan Sistem Telekontrol — Fakultas Teknik, Universitas Gadjah Mada"
+   },
+   {
+    "tahun": "1999–sekarang",
+    "keterangan": "Dosen — Fakultas Teknik, Universitas Gadjah Mada"
+   }
+  ],
+  "organisasi": [
+   {
+    "tahun": "2022–sekarang",
+    "keterangan": "Persatuan Insinyur Indonesia"
+   },
+   {
+    "tahun": "2016–sekarang",
+    "keterangan": "Greenship Associate — Green Building Council Indonesia"
+   }
+  ],
   "penghargaan": [],
-  "kerjasama": []
+  "kerjasama": [
+   {
+    "riset": "Ketua Tim DED BGH Gedung KLMS PLN IP",
+    "tahun": "2025",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Anggota Tim BED Gedung RSUD Weda – TA BGH",
+    "tahun": "2025",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Tim Ahli Bangunan Gedung Cerdas Pusat",
+    "tahun": "2024–sekarang",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Anggota Tim Desain Gedung Kantor Kepresidenan IKN – Simulasi Pengkondisian Udara dan Kenyamanan Termal",
+    "tahun": "2023–2024",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Anggota Tim Konsultan Bangunan Hijau untuk Konstruksi Gedung Inovasi dan Kreativitas Universitas Gadjah Mada",
+    "tahun": "2021–2023",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Anggota Tim Konsultan Bangunan Hijau untuk Perencanaan Gedung Inovasi dan Kreativitas Universitas Gadjah Mada",
+    "tahun": "2020–2021",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Tim Bangunan Hijau Project Implementation Unit (PIU) Universitas Gadjah Mada",
+    "tahun": "2020–2022",
+    "keterangan": "Pengalaman Profesional"
+   },
+   {
+    "riset": "Pengembangan Sistem Manajemen Energi Bangunan Near Zero-Energy Berbasis Teknologi Digital Twin-Virtual Reality dan Artificial Intelligence",
+    "tahun": "2025–2027",
+    "keterangan": "Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+   },
+   {
+    "riset": "Pengembangan Prototipe Kontrol Cerdas Pencahayaan Ruang Berbasis Teknologi Soft Sensor untuk Sistem Manajemen Energi Bangunan",
+    "tahun": "2025",
+    "keterangan": "Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+   },
+   {
+    "riset": "Prototipe Sistem Monitoring dan Kontrol Multi-Parameter untuk Bangunan Hijau Berbasis Teknologi Cerdas",
+    "tahun": "2024",
+    "keterangan": "Peneliti Utama · Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+   },
+   {
+    "riset": "Penerapan Teknologi Soft Sensor pada Sistem Manajemen Performansi Indoor Environment Quality (IEQ) dan Hemat Energi untuk Bangunan Tropis",
+    "tahun": "2023–2024",
+    "keterangan": "Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi"
+   },
+   {
+    "riset": "Sistem Pendukung Tata Kelola Lingkungan Sehat dalam Bangunan Hemat Energi di Iklim Tropis",
+    "tahun": "2021–2022",
+    "keterangan": "Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi"
+   },
+   {
+    "riset": "Pola Persebaran Kuantitatif Kenyamanan Huni Bangunan di Indonesia sebagai Respon Kondisi Geografis Wilayah",
+    "tahun": "2018–2020",
+    "keterangan": "Peneliti Utama · Kementerian Riset Teknologi dan Pendidikan Tinggi"
+   }
+  ]
  }
 }
