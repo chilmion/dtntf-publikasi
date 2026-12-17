@@ -528,26 +528,68 @@
   "pendidikan": [
    {
     "tahun": "2024",
-    "keterangan": "Doktor (Doctor of Philosophy), Universiti Sains Malaysia"
+    "keterangan": "Doktor (Doctor of Philosophy) Medical Physics and Radiation Sciences, Universiti Sains Malaysia"
    },
    {
     "tahun": "2017",
-    "keterangan": "Magister Sains (Master of Science), Prince of Songkla University, Thailand"
+    "keterangan": "Magister Sains (Master of Science) Physics, Prince of Songkla University, Thailand"
    },
    {
     "tahun": "2014",
-    "keterangan": "Sarjana Sains, Institut Pertanian Bogor"
+    "keterangan": "Sarjana Sains Fisika, Institut Pertanian Bogor"
    }
   ],
-  "sertifikat": [],
-  "pekerjaan": [],
+  "sertifikat": [
+   {
+    "tahun": "2026",
+    "keterangan": "Sertifikat Dosen Profesional — Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+   }
+  ],
+  "pekerjaan": [
+   {
+    "tahun": "2026–sekarang",
+    "keterangan": "Sekretaris Program Sarjana, Program Studi Teknik Nuklir"
+   },
+   {
+    "tahun": "2025",
+    "keterangan": "Lektor"
+   },
+   {
+    "tahun": "2022",
+    "keterangan": "Tenaga Pengajar"
+   },
+   {
+    "tahun": "2017–2019",
+    "keterangan": "Medical Physicist — Division of Therapeutic Radiology and Oncology, Department of Radiology, Faculty of Medicine, Prince of Songkla University, Thailand"
+   },
+   {
+    "tahun": "2014–2015",
+    "keterangan": "Service Engineer — PT Wisu Varia Analitika, Indonesia"
+   }
+  ],
   "organisasi": [
    {
-    "tahun": "",
-    "keterangan": "Aliansi Fisikawan Medik Indonesia (AFISMI)"
+    "tahun": "2024–sekarang",
+    "keterangan": "Anggota Aliansi Fisikawan Medik Indonesia"
    }
   ],
-  "penghargaan": [],
-  "kerjasama": []
+  "penghargaan": [
+   {
+    "tahun": "2019",
+    "keterangan": "Best Oral Presentation in Radiation Therapy, The 11th Annual Scientific Meeting — Thai Medical Physicist Society"
+   }
+  ],
+  "kerjasama": [
+   {
+    "riset": "Pelatihan dan Pendampingan Penggunaan Perisai Pesawat Sinar-X Portable di Lapas Cebongan",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Pengajar Postgraduate Education Course in Radiation Protection and The Safety of Radiation Sources (PGEC)",
+    "tahun": "2025",
+    "keterangan": "Jasa layanan / pengabdian"
+   }
+  ]
  }
 }

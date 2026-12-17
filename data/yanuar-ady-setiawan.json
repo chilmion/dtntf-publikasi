@@ -464,15 +464,15 @@
  ],
  "cv": {
   "identitas": {
-   "nama_lengkap": "Yanuar Ady Setiawan, S.T., M.S.",
+   "nama_lengkap": "Ir. Yanuar Ady Setiawan, S.T., M.S., Ph.D.",
    "institusi": "Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada",
    "telepon_institusi": "(+62) (274) 580882",
    "bidang_kepakaran": "Rekayasa Nuklir (Reaktor Maju Produksi Isotop dan Radiasi )"
   },
   "pendidikan": [
    {
-    "tahun": "",
-    "keterangan": "Kandidat Doktor, Ulsan National Institute of Science and Technology (UNIST), Korea Selatan"
+    "tahun": "2025",
+    "keterangan": "Doktor Teknik Nuklir (Nuclear Engineering), Ulsan National Institute of Science and Technology (UNIST), Korea Selatan"
    },
    {
     "tahun": "2018",
@@ -483,7 +483,12 @@
     "keterangan": "Sarjana Teknik Nuklir, Universitas Gadjah Mada"
    }
   ],
-  "sertifikat": [],
+  "sertifikat": [
+   {
+    "tahun": "2026",
+    "keterangan": "Sertifikasi Dosen Profesional — Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+   }
+  ],
   "pekerjaan": [
    {
     "tahun": "2021",
@@ -500,11 +505,70 @@
     "keterangan": "Institute of Nuclear Materials Management (INMM)"
    }
   ],
-  "penghargaan": [],
+  "penghargaan": [
+   {
+    "tahun": "2025",
+    "keterangan": "KNS Student Award — Korean Nuclear Society (KNS)"
+   },
+   {
+    "tahun": "2016",
+    "keterangan": "Texas A&M Nuclear Engineering Scholarship Student Award — Department of Nuclear Engineering, Texas A&M University"
+   }
+  ],
   "kerjasama": [
    {
     "riset": "Sosialisasi Teknologi Nuklir Terkini untuk Guru SLTA di DIY",
     "tahun": "2019",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "PLN Pusdiklat Workshop",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Nuclear Colony Webinar",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "PLN NP Workshop",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Pelatihan Sucofindo (Advanced)",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Pelatihan Sucofindo (Preliminary)",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Penyusunan Materi Pembelajaran Kebutuhan Kompetensi Jabatan Bidang Nuklir (Level 3)",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Evaluasi Awal dan Kajian Teknoekonomi Teknologi Reaktor Nuklir: Perbandingan Small Modular Reactor (SMR) dengan Reaktor Besar",
+    "tahun": "2026",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "PLN IP Workshop",
+    "tahun": "2025",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "Penyusunan Materi Pembelajaran Kebutuhan Kompetensi Jabatan Bidang Nuklir (Level 2)",
+    "tahun": "2025",
+    "keterangan": "Jasa layanan / pengabdian"
+   },
+   {
+    "riset": "PLN Puslitbang Workshop",
+    "tahun": "2025",
     "keterangan": "Jasa layanan / pengabdian"
    }
   ]
