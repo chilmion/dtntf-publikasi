@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7f7bbc0",
+   "id": "d7fbd77e",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -114,7 +114,7 @@
          "settings": {
           "title": "Program Magister (S2) · Departemen Teknik Nuklir dan Teknik Fisika",
           "header_size": "span",
-          "title_color": "#C8E86D",
+          "title_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -181,7 +181,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Program Magister (S2) Teknik Fisika diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada.</p>",
+          "editor": "<p>Program Magister (S2) Teknik Fisika diselenggarakan oleh Departemen Teknik Nuklir dan Teknik Fisika (DTNTF), Fakultas Teknik, Universitas Gadjah Mada. Didirikan pada 21 September 2015 dan mulai beroperasi sejak Tahun Akademik 2016/2017, program ini mencetak lulusan bergelar Master of Engineering (M.Eng.) yang menguasai frontier engineering berbasis fenomena multifisika dan teknik sistem.</p>",
           "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -374,7 +374,7 @@
            "settings": {
             "title": "Akreditasi",
             "header_size": "span",
-            "title_color": "#1A2C43",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -465,7 +465,7 @@
          "settings": {
           "title": "Unggul",
           "header_size": "div",
-          "title_color": "#1A2C43",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Plus Jakarta Sans",
           "typography_font_weight": "400",
@@ -498,7 +498,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>LAM Teknik, berlaku 21 Agustus 2023–20 Desember 2027</p>",
-          "text_color": "#1A2C43",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -575,7 +575,7 @@
          "sizes": []
         },
         "_flex_size": "none",
-        "_title": "Kartu Beban studi"
+        "_title": "Kartu Kurikulum"
        },
        "elements": [
         {
@@ -583,9 +583,9 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Beban studi",
+          "title": "Kurikulum",
           "header_size": "span",
-          "title_color": "#073C64",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -608,7 +608,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "54 SKS",
           "header_size": "div",
           "title_color": "#161616",
           "typography_typography": "custom",
@@ -616,7 +616,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -626,7 +626,7 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
@@ -642,7 +642,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>SKS, data menyusul</p>",
+          "editor": "<p>Kurikulum 2022 Revisi 1 (2025), normal 4 semester</p>",
           "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -710,7 +710,7 @@
          "sizes": []
         },
         "_flex_size": "none",
-        "_title": "Kartu Peminatan"
+        "_title": "Kartu Bidang keahlian"
        },
        "elements": [
         {
@@ -718,7 +718,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Peminatan",
+          "title": "Bidang keahlian",
           "header_size": "span",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
@@ -743,7 +743,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "6 Bidang",
           "header_size": "div",
           "title_color": "#FFFFFF",
           "typography_typography": "custom",
@@ -751,7 +751,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -761,7 +761,7 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
@@ -777,7 +777,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>Instrumentasi, Nuklir, Energi, Keamanan, Keselamatan, Fisika Medis</p>",
           "text_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -845,7 +845,7 @@
          "sizes": []
         },
         "_flex_size": "none",
-        "_title": "Kartu Lulusan"
+        "_title": "Kartu Skema studi"
        },
        "elements": [
         {
@@ -853,9 +853,9 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Lulusan",
+          "title": "Skema studi",
           "header_size": "span",
-          "title_color": "#073C64",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -878,7 +878,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "–",
+          "title": "4 Skema",
           "header_size": "div",
           "title_color": "#161616",
           "typography_typography": "custom",
@@ -886,7 +886,7 @@
           "typography_font_weight": "400",
           "typography_font_size": {
            "unit": "px",
-           "size": 64,
+           "size": 44,
            "sizes": []
           },
           "typography_line_height": {
@@ -896,7 +896,7 @@
           },
           "typography_letter_spacing": {
            "unit": "px",
-           "size": -4,
+           "size": -2,
            "sizes": []
           },
           "typography_font_size_mobile": {
@@ -912,7 +912,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Data menyusul dari jurusan</p>",
+          "editor": "<p>By Course, By Research, Double Degree, dan Fast Track</p>",
           "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
@@ -941,7 +941,7 @@
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
-      "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+      "editor": "<p>Berlandaskan kedalaman keilmuan jenjang magister (KKNI Level 8), Program Magister Teknik Fisika memperdalam dan memperluas spektrum keilmuan Teknik Fisika dan Teknik Nuklir ke dalam enam bidang keahlian strategis: Rekayasa Sistem Instrumentasi, Rekayasa Sistem Teknologi Nuklir, Rekayasa Sistem Energi Berkelanjutan, Rekayasa Sistem Keamanan Nuklir, Rekayasa Sistem Keselamatan Industri, serta Rekayasa Sistem Fisika Medis.</p><p>Proses pembelajaran menerapkan Kurikulum 2022 Versi Revisi 1 (Tahun 2025) berbasis Outcome-Based Education (OBE) dengan beban studi 54 SKS dalam 4 semester normal serta penekanan kuat pada riset dan publikasi internasional. Tersedia empat skema pembelajaran fleksibel — Magister Berbasis Perkuliahan (Master by Course), Magister Berbasis Penelitian (Master by Research), Magister Gelar Ganda (Double Degree) bersama IMT Atlantique Prancis, dan Magister Jalur Cepat (Fast Track S1–S2) — serta Kelas Kerja Sama bersama mitra industri dan lembaga riset.</p><p>Lulusan dipersiapkan menjadi perekayasa, wirausahawan, serta akademisi yang secara aktif mengembangkan berbagai teknologi sistem multifisika di sektor energi terbarukan, keselamatan dan keamanan, instrumentasi dan otomasi, aplikasi teknologi nuklir, kesehatan dan lingkungan, sistem cerdas, lembaga riset, hingga studi lanjut doktoral (S3).</p>",
       "text_color": "#161616",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
@@ -980,7 +980,7 @@
      "elements": []
     },
     {
-     "id": "d7f3bef1",
+     "id": "d7f41bbe",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1019,7 +1019,7 @@
        "settings": {
         "title": "Visi dan Misi Keilmuan",
         "header_size": "span",
-        "title_color": "#1A2C43",
+        "title_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "600",
@@ -1042,9 +1042,9 @@
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
-        "title": "Informasi sedang dalam proses pemutakhiran oleh program studi.",
+        "title": "“Menjadi sebuah program studi magister yang mampu melakukan pendidikan, penelitian, dan pengabdian kepada masyarakat di bidang Teknik Fisika yang terfokus pada visi keilmuan teknologi sistem multifisika dengan berkualitas di tingkat internasional, yang unggul, dan berlandaskan jiwa Pancasila.”",
         "header_size": "h3",
-        "title_color": "#1A2C43",
+        "title_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "500",
@@ -1080,12 +1080,122 @@
         }
        },
        "elements": []
+      },
+      {
+       "id": "d7f3bef1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "“To become a master program that is able to conduct education, research, and community outreach in the field of Engineering Physics with a focus on the scientific vision of multiphysics system technology with a high quality in the international level, with excellence, and based on the spirit of Pancasila.”",
+        "header_size": "h3",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "500",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 20,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.01,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f3dde0",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p style='margin:0 0 12px'><strong>Misi Keilmuan Program Studi</strong></p>",
+        "text_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f3fccf",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<ul style='margin:0 0 14px;padding-left:22px'><li style='margin:4px 0'>Menyelenggarakan pendidikan, penelitian, dan pengabdian kepada masyarakat di bidang Teknik Fisika yang unggul dan berkualitas.</li><li style='margin:4px 0'>Menjalin kerja sama dengan institusi lain di bidang Teknik Fisika secara nasional maupun internasional.</li></ul>",
+        "text_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f79cd1",
+     "id": "d7fbb88f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1102,29 +1212,34 @@
      },
      "elements": [
       {
-       "id": "d7f77de2",
+       "id": "d7fb99a0",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
         "items": [
          {
+          "item_title": "Akreditasi dan Gelar",
+          "_id": "d7f43aa",
+          "element_css_id": ""
+         },
+         {
           "item_title": "Kurikulum",
-          "_id": "d7f3dde",
+          "_id": "d7f4b66",
           "element_css_id": ""
          },
          {
-          "item_title": "Statistik Mahasiswa dan Alumni",
-          "_id": "d7f5511",
+          "item_title": "Bidang Keahlian",
+          "_id": "d7f6e33",
           "element_css_id": ""
          },
          {
-          "item_title": "Tesis dan Penelitian Mahasiswa",
-          "_id": "d7f5ade",
+          "item_title": "Tesis, Riset, dan Publikasi Mahasiswa",
+          "_id": "d7f96cd",
           "element_css_id": ""
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7f60aa",
+          "_id": "d7fa077",
           "element_css_id": ""
          }
         ],
@@ -1238,7 +1353,110 @@
        },
        "elements": [
         {
-         "id": "d7f53225",
+         "id": "d7f4977a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "16",
+           "row": "16",
+           "isLinked": true,
+           "unit": "px",
+           "size": 16
+          },
+          "padding": {
+           "unit": "px",
+           "top": "24",
+           "right": "24",
+           "bottom": "24",
+           "left": "24",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "16",
+           "right": "16",
+           "bottom": "16",
+           "left": "16",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "_title": "Akreditasi dan Gelar"
+         },
+         "elements": [
+          {
+           "id": "d7f4599c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Program Studi Magister Teknik Fisika UGM telah memperoleh akreditasi nasional dengan peringkat <strong>Unggul</strong> dari Lembaga Akreditasi Mandiri (LAM) Teknik berdasarkan SK No. 0140/SK/LAM Teknik/AM/VIII/2023, berlaku <strong>21 Agustus 2023–20 Desember 2027</strong>.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f4788b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Lulusan memperoleh gelar akademik <strong>Master of Engineering (M.Eng.)</strong> sesuai SK Rektor UGM No. 292/P/SK/HT/2008. Khusus mahasiswa yang menempuh skema Magister Gelar Ganda (Double Degree) bersama IMT Atlantique, Prancis, lulusan memperoleh dua gelar sekaligus, yaitu <strong>M.Eng.</strong> (UGM) dan <strong>M.Sc.</strong> (IMT Atlantique).</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f6c448",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1272,11 +1490,11 @@
          },
          "elements": [
           {
-           "id": "d7f3fccf",
+           "id": "d7f4d558",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program Magister Teknik Fisika UGM memberlakukan <strong>Kurikulum 2022 Versi Revisi 1 (Tahun 2025)</strong> secara penuh bagi mahasiswa baru mulai Semester Gasal TA 2025/2026 dengan total beban studi <strong>54 SKS</strong> (dijadwalkan normal dalam 4 semester, masa studi 2–8 semester) dan penerimaan dua kali setahun (Semester Gasal dan Genap).</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1305,7 +1523,218 @@
            "elements": []
           },
           {
+           "id": "d7f4f447",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Skema Pembelajaran",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
            "id": "d7f51336",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li><strong>Magister Berbasis Perkuliahan (Master by Course)</strong> — 54 SKS terdiri atas 26 SKS mata kuliah wajib, 12 SKS mata kuliah pilihan lintas bidang keahlian, dan 16 SKS rangkaian tesis serta publikasi ilmiah.</li><li><strong>Magister Berbasis Penelitian (Master by Research)</strong> — 54 SKS terdiri atas 12 SKS perkuliahan umum/metode (22%) dan 42 SKS kegiatan penelitian, publikasi ilmiah, serta tesis (78%).</li><li><strong>Magister Gelar Ganda (Double Degree)</strong> — kerja sama dengan IMT Atlantique, Prancis pada program M.Sc. in Nuclear Engineering atau M.Sc. in Process and Bio-Process Engineering (minimal 38 SKS di UGM dan 60 ECTS di IMT Atlantique, total 5 semester).</li><li><strong>Magister Jalur Cepat (Fast Track S1–S2)</strong> — khusus mahasiswa S1 Fakultas Teknik UGM untuk menyelesaikan S1 (144 SKS) dan S2 (54 SKS) dalam 5 tahun (10 semester). Tersedia pula <strong>Kelas Kerja Sama</strong> bagi mitra institusi dan industri.</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f53225",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Komposisi Beban Studi — Master by Course (54 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f55114",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">No</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kelompok Mata Kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Rincian Mata Kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Total SKS</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">1</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mata Kuliah Wajib Fakultas</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Etika &amp; Teknik Penulisan Ilmiah (2), Kolaborasi &amp; Jejaring (2)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">2</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mata Kuliah Wajib Program Studi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Perancangan Sistem Teknik Fisika (4), Matematika Analisis Teknik (4), Kewirausahaan &amp; HaKI (3), Metode Rekayasa Eksperimental (4), Metode Rekayasa Komputasional (4), Kapita Selekta Teknik Fisika (3)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">22</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">3</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mata Kuliah Pilihan Bidang Keahlian</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4 mata kuliah pilihan @ 3 SKS (bebas memilih dari 6 bidang keahlian atau lintas bidang)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Rangkaian Tesis &amp; Publikasi Ilmiah</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Seminar Proposal Tesis (2), Publikasi Ilmiah (6), Tesis (8)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">16</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Total Beban Studi</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Sem 1: 21 SKS · Sem 2: 19 SKS · Sem 3: 6 SKS · Sem 4: 8 SKS</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>54</strong></td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f57003",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Komposisi Beban Studi — Master by Research (54 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f58ef2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">No</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Kelompok Mata Kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Rincian Mata Kuliah</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Total SKS</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">1</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Perkuliahan Umum &amp; Metode (22%)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Etika &amp; Penulisan Ilmiah (2), Kolaborasi &amp; Jejaring (2), Metode Rekayasa Eksperimental (4), Metode Rekayasa Komputasional (4)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">12</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">2</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Mata Kuliah Terkait Penelitian (78%)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Perancangan Sistem Teknik Fisika (4), Seminar Proposal Tesis (2), Laporan Penelitian Tahap 1: Studi Literatur (7), Tahap 2: Metodologi (7), Tahap 3: Hasil &amp; Analisis (8), Publikasi Ilmiah (6), Tesis (8)</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">42</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Total Beban Studi</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Sem 1: 15 SKS · Sem 2: 17 SKS · Sem 3: 14 SKS · Sem 4: 8 SKS</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>54</strong></td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6a559",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1325,14 +1754,11 @@
              "left": "0",
              "isLinked": true
             },
-            "_title": "Dokumen",
-            "hide_desktop": "hidden-desktop",
-            "hide_tablet": "hidden-tablet",
-            "hide_mobile": "hidden-mobile"
+            "_title": "Dokumen"
            },
            "elements": [
             {
-             "id": "d7f4f447",
+             "id": "d7f6866a",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -1379,14 +1805,11 @@
                "left": "16",
                "isLinked": true
               },
-              "_title": "Kartu dokumen: Dokumen Kurikulum Magister Teknik Fisika",
-              "hide_desktop": "hidden-desktop",
-              "hide_tablet": "hidden-tablet",
-              "hide_mobile": "hidden-mobile"
+              "_title": "Kartu dokumen: Dokumen Kurikulum Magister Teknik Fisika"
              },
              "elements": [
               {
-               "id": "d7f4599c",
+               "id": "d7f5ebbf",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1432,13 +1855,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f41bbe",
+                 "id": "d7f5ade1",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -1461,11 +1884,11 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f43aad",
+                 "id": "d7f5ccd0",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
-                  "title": "Kurikulum Magister",
+                  "title": "Kurikulum Magister 2025",
                   "header_size": "span",
                   "title_color": "#FFFFFF",
                   "typography_typography": "custom",
@@ -1493,7 +1916,7 @@
                "isInner": false
               },
               {
-               "id": "d7f4d558",
+               "id": "d7f6677b",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1510,13 +1933,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f4977a",
+                 "id": "d7f6299d",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Dokumen Kurikulum Magister Teknik Fisika",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -1554,11 +1977,11 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f4b669",
+                 "id": "d7f6488c",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
-                  "editor": "<p>Struktur mata kuliah dan capaian pembelajaran Program Magister Teknik Fisika.</p>",
+                  "editor": "<p>Panduan Akademik Kurikulum 2022 Versi Revisi 1 (Tahun 2025) Program Studi Magister Teknik Fisika UGM.</p>",
                   "text_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
@@ -1577,14 +2000,14 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f4788b",
+                 "id": "d7f60aae",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
                   "text": "Unduh dokumen",
                   "link": {
-                   "url": "",
-                   "is_external": "",
+                   "url": "https://pasca-tf.ft.ugm.ac.id/wp-content/uploads/sites/258/2025/07/Panduan-Akademik-MTF-2025.pdf",
+                   "is_external": "on",
                    "nofollow": "",
                    "custom_attributes": ""
                   },
@@ -1636,7 +2059,7 @@
          "isInner": false
         },
         {
-         "id": "d7f58ef2",
+         "id": "d7f94de3",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1666,15 +2089,675 @@
           },
           "background_background": "classic",
           "background_color": "#FFFFFF",
-          "_title": "Statistik Mahasiswa dan Alumni"
+          "_title": "Bidang Keahlian"
          },
          "elements": [
           {
-           "id": "d7f57003",
+           "id": "d7f70226",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Kurikulum 2022 Revisi 1 (Tahun 2025) menyediakan <strong>enam bidang keahlian</strong> yang dapat dipilih secara fokus maupun lintas bidang sesuai topik riset tesis mahasiswa:</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f72115",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "1. Rekayasa Sistem Instrumentasi (4 MK · 12 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f74004",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Menekankan pemahaman mendalam mengenai fenomena fisika proses, penginderaan (sensing), sistem kendali, dan antarmuka untuk aplikasi bangunan cerdas, kesehatan/medik, industri, hingga keselamatan lingkungan.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f75ef3",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Rekayasa Sistem Instrumentasi Bangunan Cerdas (TKNF250001, 3 SKS)</li><li>Rekayasa Sistem Instrumentasi Medik (TKNF250002, 3 SKS)</li><li>Rekayasa Sistem Instrumentasi Industri (TKNF250003, 3 SKS)</li><li>Rekayasa Sistem Instrumentasi Keselamatan Lingkungan (TKNF250004, 3 SKS)</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f77de2",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "2. Rekayasa Sistem Teknologi Nuklir (6 MK · 18 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f79cd1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mengkaji aplikasi teknologi nuklir berdasarkan interaksi radiasi dengan materi serta pembangkitan daya nuklir, meliputi teknologi reaktor, keselamatan dan keamanan nuklir, pengolahan bahan nuklir, manajemen instalasi, proteksi radiasi, dan radiokimia.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7bbc0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Rekayasa Sistem Reaktor Nuklir (TKNF250005, 3 SKS)</li><li>Rekayasa Sistem Keselamatan dan Keamanan Nuklir (TKNF250006, 3 SKS)</li><li>Rekayasa Sistem Pengolahan Bahan Nuklir (TKNF250007, 3 SKS)</li><li>Manajemen Sistem Instalasi Nuklir (TKNF250008, 3 SKS)</li><li>Rekayasa Proteksi Radiasi (TKNF250009, 3 SKS)</li><li>Radiokimia (TKNF250010, 3 SKS)</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7daaf",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "3. Rekayasa Sistem Energi Berkelanjutan (5 MK · 15 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f7f99e",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Berfokus pada pengembangan teknologi pemanfaatan energi baru dan terbarukan, mencakup energi air dan angin, energi surya, energi geotermal, energi biomassa, serta rekayasa berkelanjutan.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8188d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Rekayasa Sistem Energi Air dan Angin (TKNF250011, 3 SKS)</li><li>Rekayasa Sistem Energi Matahari (TKNF250012, 3 SKS)</li><li>Rekayasa Sistem Energi Geotermal (TKNF250013, 3 SKS)</li><li>Rekayasa Sistem Energi Biomasa (TKNF250014, 3 SKS)</li><li>Rekayasa Berkelanjutan (TKNF250015, 3 SKS)</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8377c",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "4. Rekayasa Sistem Keamanan Nuklir (7 MK · 21 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8566b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mengintegrasikan keilmuan teknologi nuklir dan instrumentasi untuk keamanan bahan nuklir dan radioaktif pada aspek pencegahan (deterrence), deteksi, akuntansi bahan nuklir, forensik nuklir, budaya keamanan, hingga kerangka hukum.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8755a",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Desain Sistem Keamanan Nuklir (TKNF250016, 3 SKS)</li><li>Manajemen Keamanan Nuklir (TKNF250017, 3 SKS)</li><li>Akuntansi dan Kontrol Bahan Nuklir (TKNF250018, 3 SKS)</li><li>Instrumentasi Keamanan Nuklir (TKNF250019, 3 SKS)</li><li>Faktor Manusia dan Budaya Keamanan Nuklir (TKNF250020, 3 SKS)</li><li>Forensik Nuklir (TKNF250021, 3 SKS)</li><li>Kerangka Hukum Keamanan Nuklir (TKNF250022, 3 SKS)</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f89449",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "5. Rekayasa Sistem Keselamatan Industri (4 MK · 12 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8b338",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mengintegrasikan sistem instrumentasi dan sistem energi untuk melindungi fasilitas industri, pekerja, dan masyarakat melalui metode rekayasa keselamatan, analisis keselamatan terpadu, manajemen keselamatan dan lingkungan, serta teknik K3.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8d227",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Metode Rekayasa Keselamatan Industri (TKNF250023, 3 SKS)</li><li>Analisis Keselamatan Terpadu (TKNF250024, 3 SKS)</li><li>Manajemen Keselamatan dan Lingkungan (TKNF250025, 3 SKS)</li><li>Teknik Keselamatan dan Kesehatan Kerja (TKNF250026, 3 SKS)</li></ul>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f8f116",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "6. Rekayasa Sistem Fisika Medis (7 MK · 13 SKS)",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f91005",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mengkaji penerapan teknologi nuklir dan interaksi radiasi pada jaringan biologi untuk pengembangan sistem fisika medis lanjut, mencakup dosimetri, radioterapi, radiobiologi, kedokteran nuklir, serta radiologi diagnostik dan intervensional.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f92ef4",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<ul><li>Fisika Radiologi dan Dosimetri Lanjut (TKNF250027, 2 SKS)</li><li>Fisika Radioterapi Lanjut (TKNF250028, 2 SKS)</li><li>Radiobiologi Lanjut (TKNF250029, 2 SKS)</li><li>Fisika Kedokteran Nuklir Lanjut (TKNF250030, 2 SKS)</li><li>Fisika Radiologi Diagnostik dan Interventional Lanjut (TKNF250031, 2 SKS)</li><li>Pato, Anatomi dan Fisiologi Lanjut (TKNF250032, 2 SKS)</li><li>Praktikum/Laboratorium Fisika Medis Lanjut (TKNF250033, 1 SKS)</li></ul>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1706,7 +2789,7 @@
          "isInner": false
         },
         {
-         "id": "d7f5ebbf",
+         "id": "d7f9e88e",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1736,15 +2819,81 @@
           },
           "background_background": "classic",
           "background_color": "#FFFFFF",
-          "_title": "Tesis dan Penelitian Mahasiswa"
+          "_title": "Tesis, Riset, dan Publikasi Mahasiswa"
          },
          "elements": [
           {
-           "id": "d7f5ccd0",
+           "id": "d7f98bc1",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Penelitian tesis merupakan komponen inti Program Magister Teknik Fisika untuk membekali lulusan dengan kemampuan riset mandiri dan publikasi bertaraf internasional. Pada skema <strong>Master by Course</strong>, rangkaian tesis berbobot <strong>16 SKS</strong> (Seminar Proposal Tesis 2 SKS, Publikasi Ilmiah 6 SKS, dan Tesis 8 SKS). Pada skema <strong>Master by Research</strong>, bobot penelitian mencapai <strong>42 SKS (78%)</strong> mencakup Laporan Penelitian Tahap 1–3, Perancangan Sistem Teknik Fisika, Seminar Proposal Tesis, Publikasi Ilmiah, dan Tesis.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f9aab0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Sebagai syarat kelulusan mata kuliah <strong>Publikasi Ilmiah (6 SKS)</strong>, setiap mahasiswa wajib menghasilkan publikasi ilmiah dari topik tesis sebagai penulis pertama (dengan pembimbing tesis sebagai penulis korespondensi): minimal 1 publikasi berstatus accepted pada prosiding seminar internasional bereputasi (jalur By Course), atau minimal 1 publikasi pada jurnal internasional bereputasi / 2 publikasi pada prosiding seminar internasional bereputasi (jalur By Research).</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f9c99f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Mahasiswa dinyatakan lulus (yudisium) setelah menempuh minimal <strong>54 SKS</strong> dengan <strong>IPK minimal 3,00</strong> tanpa nilai D dalam masa studi 2–8 semester, dengan predikat kelulusan tertinggi hingga <strong>Summa Cum Laude</strong> (IPK minimal 3,96, masa studi paling lama 5 semester, dan manuskrip diterima di jurnal internasional terindeks) serta <strong>Magna Cum Laude</strong> (IPK minimal 3,86, masa studi paling lama 5 semester, dan manuskrip diterima di jurnal minimal SINTA 2).</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1776,7 +2925,7 @@
          "isInner": false
         },
         {
-         "id": "d7f75ef3",
+         "id": "d7fb7ab1",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1810,11 +2959,11 @@
          },
          "elements": [
           {
-           "id": "d7f6299d",
+           "id": "d7fa266c",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Program Magister Teknik Fisika UGM menerapkan <strong>Sistem Penjaminan Mutu Internal (SPMI)</strong> secara berkelanjutan untuk menjaga mutu pendidikan, penelitian, dan ketercapaian 10 Capaian Pembelajaran Lulusan (CPL). Evaluasi dilakukan melalui pemantauan proses pembelajaran tiap semester, ketercapaian CPL saat kelulusan, Audit Mutu Internal (AMI) tahunan UGM, serta asesmen eksternal oleh LAM Teknik dalam siklus perbaikan berkelanjutan (PDCA).</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1843,7 +2992,40 @@
            "elements": []
           },
           {
-           "id": "d7f74004",
+           "id": "d7fa455b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Dokumen Laporan Kinerja Akademik Program Magister Teknik Fisika akan dipublikasikan secara berkala pada bagian ini.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7fb5bc2",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -1870,7 +3052,7 @@
            },
            "elements": [
             {
-             "id": "d7f72115",
+             "id": "d7fb3cd3",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -1924,7 +3106,7 @@
              },
              "elements": [
               {
-               "id": "d7f6866a",
+               "id": "d7faa228",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -1970,13 +3152,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f6488c",
+                 "id": "d7fa644a",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -1999,7 +3181,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f6677b",
+                 "id": "d7fa8339",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2031,7 +3213,7 @@
                "isInner": false
               },
               {
-               "id": "d7f70226",
+               "id": "d7fb1de4",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2048,13 +3230,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f6c448",
+                 "id": "d7fae006",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -2092,7 +3274,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f6e337",
+                 "id": "d7fafef5",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2115,7 +3297,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f6a559",
+                 "id": "d7fac117",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {

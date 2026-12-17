@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7fc344b",
+   "id": "d7fccef6",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -114,7 +114,7 @@
          "settings": {
           "title": "Program Sarjana · Departemen Teknik Nuklir dan Teknik Fisika",
           "header_size": "span",
-          "title_color": "#C8E86D",
+          "title_color": "#FFFFFF",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -374,7 +374,7 @@
            "settings": {
             "title": "Akreditasi",
             "header_size": "span",
-            "title_color": "#1A2C43",
+            "title_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
             "typography_font_weight": "600",
@@ -465,7 +465,7 @@
          "settings": {
           "title": "Unggul",
           "header_size": "div",
-          "title_color": "#1A2C43",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Plus Jakarta Sans",
           "typography_font_weight": "400",
@@ -498,7 +498,7 @@
          "widgetType": "text-editor",
          "settings": {
           "editor": "<p>LAM Teknik, berlaku 1 April 2023–31 Maret 2028</p>",
-          "text_color": "#1A2C43",
+          "text_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "400",
@@ -585,7 +585,7 @@
          "settings": {
           "title": "Beban studi",
           "header_size": "span",
-          "title_color": "#073C64",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -855,7 +855,7 @@
          "settings": {
           "title": "Bidang teknologi",
           "header_size": "span",
-          "title_color": "#073C64",
+          "title_color": "#161616",
           "typography_typography": "custom",
           "typography_font_family": "Barlow",
           "typography_font_weight": "600",
@@ -1019,7 +1019,7 @@
        "settings": {
         "title": "Visi dan Misi Keilmuan",
         "header_size": "span",
-        "title_color": "#1A2C43",
+        "title_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "600",
@@ -1044,7 +1044,7 @@
        "settings": {
         "title": "Penerapan ilmu fisika dasar, matematika, dan teknologi rekayasa (engineering) untuk mengembangkan teknologi sistem multifisika (instrumentasi, sistem energi, fisika bangunan, dan material).",
         "header_size": "h3",
-        "title_color": "#1A2C43",
+        "title_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "500",
@@ -1087,7 +1087,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<p style='margin:0 0 12px'><strong>Misi Keilmuan Program Studi</strong></p>",
-        "text_color": "#1A2C43",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1120,7 +1120,7 @@
        "widgetType": "text-editor",
        "settings": {
         "editor": "<ul style='margin:0 0 14px;padding-left:22px'><li style='margin:4px 0'>Menyelenggarakan pendidikan bagi, penelitian untuk, dan pengabdian kepada masyarakat dalam bidang Teknik Fisika.</li><li style='margin:4px 0'>Menumbuhkan suasana akademik yang menggairahkan iklim belajar dan mengembangkan ilmu pengetahuan dan teknologi bidang Teknik Fisika.</li><li style='margin:4px 0'>Menjalin kerjasama dengan masyarakat pengguna dalam bidang pendidikan, penelitian dan pengabdian kepada masyarakat.</li></ul>",
-        "text_color": "#1A2C43",
+        "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
         "typography_font_weight": "400",
@@ -1151,7 +1151,7 @@
      "isInner": false
     },
     {
-     "id": "d7fc155c",
+     "id": "d7fcb007",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1168,7 +1168,7 @@
      },
      "elements": [
       {
-       "id": "d7fbf66d",
+       "id": "d7fc9118",
        "elType": "widget",
        "widgetType": "nested-accordion",
        "settings": {
@@ -1190,7 +1190,7 @@
          },
          {
           "item_title": "Laporan Kinerja Akademik",
-          "_id": "d7f6a55",
+          "_id": "d7f7400",
           "element_css_id": ""
          }
         ],
@@ -1582,7 +1582,7 @@
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -1660,7 +1660,7 @@
                  "settings": {
                   "title": "Dokumen Kurikulum Teknik Fisika",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -1850,7 +1850,7 @@
          "isInner": false
         },
         {
-         "id": "d7f6866a",
+         "id": "d7f72115",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1888,7 +1888,174 @@
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
-            "editor": "<p>Informasi sedang dalam proses pemutakhiran oleh program studi.</p>",
+            "editor": "<p>Rekapitulasi ini menyajikan sebaran bidang dan topik skripsi mahasiswa Program Sarjana Teknik Fisika yang terunggah di repositori Electronic Theses and Dissertations (ETD) UGM untuk tahun 2021 hingga 2026 (data diakses 11 Desember 2026). Diperoleh <strong>503 judul skripsi</strong> yang dikelompokkan ke dalam <strong>lima bidang</strong> dan <strong>22 topik</strong> berdasarkan judul dan kata kunci. Pengelompokan dilakukan otomatis berbasis kata kunci sehingga angka per topik bersifat indikatif, dan data 2025–2026 masih dapat bertambah karena unggahan ke ETD dilakukan setelah proses kelulusan dan verifikasi perpustakaan.</p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.6,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6866a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Skripsi per Bidang dan Tahun",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6a559",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Bidang</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2021</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2022</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2023</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2024</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2025</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">2026</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Total</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Instrumentasi, Kendali &amp; Sistem Cerdas</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">38</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">37</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">34</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">35</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">35</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">22</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">201</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sistem Energi &amp; Energi Terbarukan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">19</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">36</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">30</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">41</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">8</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">20</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">154</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Fisika Bangunan &amp; Lingkungan Terbangun</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">15</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">10</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">14</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">13</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">76</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Material, Optika &amp; Fisika Terapan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">8</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">11</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">14</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">9</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">4</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">52</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Kebencanaan &amp; Pemantauan Lingkungan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">0</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">2</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">5</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">8</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">5</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">0</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">20</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>Jumlah</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>78</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>93</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>98</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>112</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>70</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>52</strong></td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\"><strong>503</strong></td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6c448",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Sebaran Topik Skripsi",
+            "header_size": "h4",
+            "title_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Plus Jakarta Sans",
+            "typography_font_weight": "500",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.01,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 20,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "typography_word_spacing": {
+             "unit": "px",
+             "size": 0,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f6e337",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<table style=\"width:100%;border-collapse:collapse;font-size:16px\"><thead><tr><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Topik</th><th style=\"text-align:left;padding:10px 12px;border-bottom:2px solid #073C64;color:#073C64\">Jumlah skripsi</th></tr></thead><tbody><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Energi surya</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">58</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Kecerdasan buatan &amp; pengolahan citra/sinyal</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">50</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sistem kendali &amp; otomasi proses</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">47</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">IoT, sistem pemantauan &amp; akuisisi data</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">45</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Bioenergi &amp; bahan bakar</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">35</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Perencanaan, kebijakan &amp; manajemen energi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">31</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Energi bangunan &amp; bangunan hijau</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">26</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sensor, pengukuran &amp; metrologi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">24</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Akustik ruang, lingkungan &amp; musik</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">24</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Material &amp; uji tidak merusak</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">24</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Panas bumi &amp; pembangkit termal</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">23</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Getaran, fluida &amp; perpindahan panas</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">20</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Kenyamanan termal &amp; kualitas udara ruang</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">18</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Penginderaan nirkabel &amp; lokalisasi</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">17</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Sistem peringatan dini &amp; mitigasi bencana</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">14</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pencahayaan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">8</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Optika, fotonik &amp; sel surya</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">8</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Keselamatan proses &amp; keandalan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">7</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Energi angin &amp; air</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">7</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Instrumentasi biomedis</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Pemantauan kualitas lingkungan</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">6</td></tr><tr><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">Realitas virtual &amp; media latih</td><td style=\"padding:10px 12px;border-bottom:1px solid #E3E3E3\">5</td></tr></tbody></table>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "d7f70226",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Sumber: repositori ETD UGM (etd.repository.ugm.ac.id), jenis karya akhir Skripsi, asal program studi “S1 Teknik Fisika” dan “Fisika Teknik”.</p>",
             "text_color": "#161616",
             "typography_typography": "custom",
             "typography_font_family": "Barlow",
@@ -1920,7 +2087,7 @@
          "isInner": false
         },
         {
-         "id": "d7fbd77e",
+         "id": "d7fc7229",
          "elType": "container",
          "settings": {
           "content_width": "full",
@@ -1954,7 +2121,7 @@
          },
          "elements": [
           {
-           "id": "d7f6c448",
+           "id": "d7f75ef3",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -1987,7 +2154,7 @@
            "elements": []
           },
           {
-           "id": "d7fbb88f",
+           "id": "d7fc533a",
            "elType": "container",
            "settings": {
             "content_width": "full",
@@ -2011,7 +2178,7 @@
            },
            "elements": [
             {
-             "id": "d7f7bbc0",
+             "id": "d7f8566b",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2062,7 +2229,7 @@
              },
              "elements": [
               {
-               "id": "d7f72115",
+               "id": "d7f7bbc0",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2108,13 +2275,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f6e337",
+                 "id": "d7f77de2",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -2137,7 +2304,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f70226",
+                 "id": "d7f79cd1",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2169,7 +2336,7 @@
                "isInner": false
               },
               {
-               "id": "d7f79cd1",
+               "id": "d7f8377c",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2186,13 +2353,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f75ef3",
+                 "id": "d7f7f99e",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2025/2026",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -2230,7 +2397,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f77de2",
+                 "id": "d7f8188d",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2253,7 +2420,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f74004",
+                 "id": "d7f7daaf",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
@@ -2306,7 +2473,7 @@
              "isInner": false
             },
             {
-             "id": "d7f8b338",
+             "id": "d7f94de3",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2360,7 +2527,7 @@
              },
              "elements": [
               {
-               "id": "d7f8188d",
+               "id": "d7f8b338",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2406,13 +2573,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f7daaf",
+                 "id": "d7f8755a",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -2435,7 +2602,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f7f99e",
+                 "id": "d7f89449",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2467,7 +2634,7 @@
                "isInner": false
               },
               {
-               "id": "d7f89449",
+               "id": "d7f92ef4",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2484,13 +2651,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f8566b",
+                 "id": "d7f8f116",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2024/2025",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -2528,7 +2695,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f8755a",
+                 "id": "d7f91005",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2551,7 +2718,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f8377c",
+                 "id": "d7f8d227",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
@@ -2604,7 +2771,7 @@
              "isInner": false
             },
             {
-             "id": "d7f9aab0",
+             "id": "d7fa455b",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2658,7 +2825,7 @@
              },
              "elements": [
               {
-               "id": "d7f91005",
+               "id": "d7f9aab0",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2704,13 +2871,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f8d227",
+                 "id": "d7f96cd2",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -2733,7 +2900,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f8f116",
+                 "id": "d7f98bc1",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -2765,7 +2932,7 @@
                "isInner": false
               },
               {
-               "id": "d7f98bc1",
+               "id": "d7fa266c",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -2782,13 +2949,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f94de3",
+                 "id": "d7f9e88e",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2023/2024",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -2826,7 +2993,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f96cd2",
+                 "id": "d7fa077d",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -2849,7 +3016,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f92ef4",
+                 "id": "d7f9c99f",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
@@ -2902,7 +3069,7 @@
              "isInner": false
             },
             {
-             "id": "d7faa228",
+             "id": "d7fb3cd3",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -2956,7 +3123,7 @@
              },
              "elements": [
               {
-               "id": "d7fa077d",
+               "id": "d7faa228",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3002,13 +3169,13 @@
                },
                "elements": [
                 {
-                 "id": "d7f9c99f",
+                 "id": "d7fa644a",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -3031,7 +3198,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7f9e88e",
+                 "id": "d7fa8339",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -3063,7 +3230,7 @@
                "isInner": false
               },
               {
-               "id": "d7fa8339",
+               "id": "d7fb1de4",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3080,13 +3247,13 @@
                },
                "elements": [
                 {
-                 "id": "d7fa455b",
+                 "id": "d7fae006",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2022/2023",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -3124,7 +3291,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7fa644a",
+                 "id": "d7fafef5",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -3147,7 +3314,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7fa266c",
+                 "id": "d7fac117",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
@@ -3200,7 +3367,7 @@
              "isInner": false
             },
             {
-             "id": "d7fb99a0",
+             "id": "d7fc344b",
              "elType": "container",
              "settings": {
               "content_width": "full",
@@ -3254,7 +3421,7 @@
              },
              "elements": [
               {
-               "id": "d7fafef5",
+               "id": "d7fb99a0",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3300,13 +3467,13 @@
                },
                "elements": [
                 {
-                 "id": "d7fac117",
+                 "id": "d7fb5bc2",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "DTNTF · UGM",
                   "header_size": "span",
-                  "title_color": "#C8E86D",
+                  "title_color": "#FFFFFF",
                   "typography_typography": "custom",
                   "typography_font_family": "Barlow",
                   "typography_font_weight": "700",
@@ -3329,7 +3496,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7fae006",
+                 "id": "d7fb7ab1",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
@@ -3361,7 +3528,7 @@
                "isInner": false
               },
               {
-               "id": "d7fb7ab1",
+               "id": "d7fc155c",
                "elType": "container",
                "settings": {
                 "content_width": "full",
@@ -3378,13 +3545,13 @@
                },
                "elements": [
                 {
-                 "id": "d7fb3cd3",
+                 "id": "d7fbd77e",
                  "elType": "widget",
                  "widgetType": "heading",
                  "settings": {
                   "title": "Laporan Kinerja Akademik TA 2021/2022",
                   "header_size": "h4",
-                  "title_color": "#073C64",
+                  "title_color": "#161616",
                   "typography_typography": "custom",
                   "typography_font_family": "Plus Jakarta Sans",
                   "typography_font_weight": "500",
@@ -3422,7 +3589,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7fb5bc2",
+                 "id": "d7fbf66d",
                  "elType": "widget",
                  "widgetType": "text-editor",
                  "settings": {
@@ -3445,7 +3612,7 @@
                  "elements": []
                 },
                 {
-                 "id": "d7fb1de4",
+                 "id": "d7fbb88f",
                  "elType": "widget",
                  "widgetType": "button",
                  "settings": {
