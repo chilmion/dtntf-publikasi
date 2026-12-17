@@ -1,7 +1,7 @@
 {
  "elements": [
   {
-   "id": "d7f22cce",
+   "id": "d7f38113",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -38,7 +38,7 @@
    },
    "elements": [
     {
-     "id": "d7f0b99a",
+     "id": "d7f13556",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -61,17 +61,17 @@
      "elements": []
     },
     {
-     "id": "d7f09aab",
+     "id": "d7f11667",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "flex_direction": "column",
+      "flex_direction": "row",
       "flex_gap": {
-       "column": "14",
-       "row": "14",
+       "column": "32",
+       "row": "32",
        "isLinked": true,
        "unit": "px",
-       "size": 14
+       "size": 32
       },
       "padding": {
        "unit": "px",
@@ -81,17 +81,13 @@
        "left": "40",
        "isLinked": true
       },
-      "_title": "Banner",
+      "_title": "Dua kolom",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "flex_justify_content": "flex-start",
+      "flex_align_items": "stretch",
       "background_background": "classic",
       "background_color": "#073C64",
-      "border_radius": {
-       "unit": "px",
-       "top": "14",
-       "right": "14",
-       "bottom": "14",
-       "left": "14",
-       "isLinked": true
-      },
       "padding_mobile": {
        "unit": "px",
        "top": "24",
@@ -99,240 +95,648 @@
        "bottom": "24",
        "left": "24",
        "isLinked": true
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "14",
+       "right": "14",
+       "bottom": "14",
+       "left": "14",
+       "isLinked": true
       }
      },
      "elements": [
       {
-       "id": "d7f03dde",
-       "elType": "widget",
-       "widgetType": "heading",
+       "id": "d7f0b99a",
+       "elType": "container",
        "settings": {
-        "title": "Pengabdian kepada Masyarakat 2026–2031",
-        "header_size": "span",
-        "title_color": "#FFFFFF",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "600",
-        "typography_font_size": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
          "unit": "px",
-         "size": 12,
+         "size": 14
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Sekilas",
+        "width": {
+         "unit": "%",
+         "size": 55,
          "sizes": []
         },
-        "typography_text_transform": "uppercase",
-        "typography_letter_spacing": {
-         "unit": "px",
-         "size": 0.8,
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.5,
          "sizes": []
-        }
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_size": "none"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "d7f03dde",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Tema Program Unggulan Pengabdian · 2026–2031",
+          "header_size": "span",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "600",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase",
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.8,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f05ccd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Lingkungan Binaan Sehat dan Berkelanjutan",
+          "header_size": "h1",
+          "align": "left",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 36,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.025,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 48,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f07bbc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Sekilas",
+          "header_size": "h2",
+          "align": "left",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 36,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 28,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.02,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f09aab",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Kualitas lingkungan binaan mendukung kesehatan, kenyamanan, keselamatan, efisiensi energi, dan pengurangan emisi karbon.</p><p><strong>Arah 2026–2031.</strong> Audit dan konservasi energi, peningkatan kualitas lingkungan binaan, pendampingan bangunan hijau dan bangunan nir emisi karbon, serta rekomendasi teknis dan kebijakan.</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.6,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
       },
       {
-       "id": "d7f05ccd",
-       "elType": "widget",
-       "widgetType": "heading",
+       "id": "d7f0f778",
+       "elType": "container",
        "settings": {
-        "title": "Lingkungan Binaan Sehat dan Berkelanjutan",
-        "header_size": "h1",
-        "align": "left",
-        "title_color": "#FFFFFF",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
          "unit": "px",
-         "size": 64,
-         "sizes": []
+         "size": 12
         },
-        "typography_font_size_mobile": {
+        "padding": {
          "unit": "px",
-         "size": 36,
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Gambar",
+        "width": {
+         "unit": "%",
+         "size": 45,
          "sizes": []
         },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.1,
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.5,
          "sizes": []
         },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.025,
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
          "sizes": []
         },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 48,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        }
+        "_flex_size": "none"
        },
-       "elements": []
-      },
-      {
-       "id": "d7f07bbc",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Kualitas lingkungan binaan mendukung kesehatan, kenyamanan, keselamatan, efisiensi energi, dan pengurangan emisi karbon.</p>",
-        "text_color": "#FFFFFF",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 17,
-         "sizes": []
-        },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.6,
-         "sizes": []
-        },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
+       "elements": [
+        {
+         "id": "d7f0d889",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dtntf-kbk-multifisika.jpg",
+           "id": ""
+          },
+          "image_size": "large",
+          "_title": "Gambar tema",
+          "border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          }
+         },
+         "elements": []
         }
-       },
-       "elements": []
+       ],
+       "isInner": false
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f11667",
+     "id": "d7f26aac",
      "elType": "container",
      "settings": {
       "content_width": "full",
-      "flex_direction": "column",
+      "flex_direction": "row",
       "flex_gap": {
-       "column": "22",
-       "row": "22",
+       "column": "18",
+       "row": "18",
        "isLinked": true,
        "unit": "px",
-       "size": 22
-      },
-      "background_background": "classic",
-      "background_color": "#FFFFFF",
-      "border_radius": {
-       "unit": "px",
-       "top": "12",
-       "right": "12",
-       "bottom": "12",
-       "left": "12",
-       "isLinked": true
+       "size": 18
       },
       "padding": {
        "unit": "px",
-       "top": "36",
-       "right": "36",
-       "bottom": "36",
-       "left": "36",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
        "isLinked": true
       },
-      "padding_mobile": {
-       "unit": "px",
-       "top": "20",
-       "right": "20",
-       "bottom": "20",
-       "left": "20",
-       "isLinked": true
-      },
-      "_title": "Deskripsi Program"
+      "_title": "Ringkasan angka",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "flex_justify_content": "flex-start",
+      "flex_align_items": "stretch"
      },
      "elements": [
       {
-       "id": "d7f0f778",
-       "elType": "widget",
-       "widgetType": "heading",
+       "id": "d7f19223",
+       "elType": "container",
        "settings": {
-        "title": "Deskripsi Program",
-        "header_size": "h2",
-        "align": "left",
-        "title_color": "#161616",
-        "typography_typography": "custom",
-        "typography_font_family": "Plus Jakarta Sans",
-        "typography_font_weight": "400",
-        "typography_font_size": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
          "unit": "px",
-         "size": 36,
-         "sizes": []
+         "size": 6
         },
-        "typography_font_size_mobile": {
+        "padding": {
          "unit": "px",
-         "size": 28,
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "_title": "Kegiatan unggulan",
+        "background_background": "classic",
+        "background_color": "#C8E86D",
+        "width": {
+         "unit": "%",
+         "size": 31.8,
          "sizes": []
         },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.15,
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.5,
          "sizes": []
         },
-        "typography_letter_spacing": {
-         "unit": "em",
-         "size": -0.02,
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
          "sizes": []
         },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 30,
-         "sizes": []
-        },
-        "typography_word_spacing": {
-         "unit": "px",
-         "size": 0,
-         "sizes": []
-        }
+        "_flex_size": "none"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "d7f15445",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "4",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "500",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.01,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f17334",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Kegiatan unggulan</p>",
+          "text_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
       },
       {
-       "id": "d7f0d889",
-       "elType": "widget",
-       "widgetType": "text-editor",
+       "id": "d7f1eef0",
+       "elType": "container",
        "settings": {
-        "editor": "<p>Kualitas lingkungan binaan mendukung kesehatan, kenyamanan, keselamatan, efisiensi energi, dan pengurangan emisi karbon.</p><p><strong>Arah 2026–2031.</strong> Audit dan konservasi energi, peningkatan kualitas lingkungan binaan, pendampingan bangunan hijau dan bangunan nir emisi karbon, serta rekomendasi teknis dan kebijakan.</p>",
-        "text_color": "#161616",
-        "typography_typography": "custom",
-        "typography_font_family": "Barlow",
-        "typography_font_weight": "400",
-        "typography_font_size": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
          "unit": "px",
-         "size": 17,
+         "size": 6
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "_title": "Periode peta jalan P2M",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "width": {
+         "unit": "%",
+         "size": 31.8,
          "sizes": []
         },
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.6,
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.5,
          "sizes": []
         },
-        "typography_font_size_tablet": {
-         "unit": "px",
-         "size": 16,
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
          "sizes": []
         },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        }
+        "_flex_size": "none"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "d7f1b112",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "2026–2031",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "500",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.01,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f1d001",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Periode peta jalan P2M</p>",
+          "text_color": "#161616",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
+      },
+      {
+       "id": "d7f24bbd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
+         "unit": "px",
+         "size": 6
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "20",
+         "bottom": "20",
+         "left": "20",
+         "isLinked": true
+        },
+        "_title": "Tema program unggulan",
+        "background_background": "classic",
+        "background_color": "#073C64",
+        "width": {
+         "unit": "%",
+         "size": 31.8,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48.5,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "_flex_size": "none"
+       },
+       "elements": [
+        {
+         "id": "d7f20ddf",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "4/5",
+          "header_size": "h3",
+          "align": "left",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Plus Jakarta Sans",
+          "typography_font_weight": "500",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.01,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_word_spacing": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d7f22cce",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Tema program unggulan</p>",
+          "text_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_family": "Barlow",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": false
       }
      ],
      "isInner": false
     },
     {
-     "id": "d7f17334",
+     "id": "d7f2c779",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -374,7 +778,7 @@
      },
      "elements": [
       {
-       "id": "d7f15445",
+       "id": "d7f2a88a",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -419,7 +823,7 @@
        "elements": []
       },
       {
-       "id": "d7f13556",
+       "id": "d7f2899b",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -455,7 +859,7 @@
      "isInner": false
     },
     {
-     "id": "d7f1d001",
+     "id": "d7f32446",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -497,7 +901,7 @@
      },
      "elements": [
       {
-       "id": "d7f1b112",
+       "id": "d7f30557",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -542,7 +946,7 @@
        "elements": []
       },
       {
-       "id": "d7f19223",
+       "id": "d7f2e668",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -578,7 +982,7 @@
      "isInner": false
     },
     {
-     "id": "d7f20ddf",
+     "id": "d7f36224",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -620,7 +1024,7 @@
      },
      "elements": [
       {
-       "id": "d7f1eef0",
+       "id": "d7f34335",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
