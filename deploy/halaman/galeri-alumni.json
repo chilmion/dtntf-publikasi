@@ -1,0 +1,1678 @@
+{
+ "elements": [
+  {
+   "id": "d7f01eef",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "32",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Galeri Alumni"
+   },
+   "elements": [
+    {
+     "id": "d7f51336",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/alumni/\" style=\"color:#073C64;text-decoration:none\">Alumni</a> › Galeri Alumni</p>",
+      "text_color": "#161616",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d7f4f447",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "40",
+       "bottom": "40",
+       "left": "40",
+       "isLinked": true
+      },
+      "_title": "Banner",
+      "background_background": "classic",
+      "background_color": "#073C64",
+      "border_radius": {
+       "unit": "px",
+       "top": "14",
+       "right": "14",
+       "bottom": "14",
+       "left": "14",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "24",
+       "right": "24",
+       "bottom": "24",
+       "left": "24",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d7f4977a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Departemen Teknik Nuklir dan Teknik Fisika",
+        "header_size": "span",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0.8,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f4b669",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Galeri Alumni",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.025,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f4d558",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Foto-foto dari kisah dan kegiatan alumni DTNTF.</p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f57003",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Galeri"
+     },
+     "elements": [
+      {
+       "id": "d7f55114",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Galeri",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f53225",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_title": "Galeri alumni",
+        "flex_direction_mobile": "column",
+        "flex_wrap": "wrap",
+        "flex_justify_content": "flex-start",
+        "flex_align_items": "stretch"
+       },
+       "elements": [
+        {
+         "id": "d7f09aab",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Inspirasi Wisudawan Tercepat dan Terseni",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f05ccd",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Inspirasi Wisudawan Tercepat d",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/04/Picture2-768x615.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f03dde",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f07bbc",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2026/04/27/inspirasi-wisudawan/\" style=\"color:#161616\">Inspirasi Wisudawan Tercepat dan Tersenior Warnai Wisuda Pascasarjana Fakultas Teknik UGM Periode III TA 2025/2026</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f11667",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Alumni Freshgraduate Teknik Fisika UGM B",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f0d889",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Alumni Freshgraduate Teknik Fi",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/01/daffa-768x1024.jpeg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f0b99a",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f0f778",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2026/01/27/alumni-freshgraduate-teknik-fisika-ugm-berkarier-di-perusahaan-galangan-kapal-jepang-sebagai-outfitting-design-engineer/\" style=\"color:#161616\">Alumni Freshgraduate Teknik Fisika UGM Berkarier di Perusahaan Galangan Kapal Jepang sebagai Outfitting Design Engineer</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f19223",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Seperempat Abad Teknik Fisika 2000:  Men",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f15445",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Seperempat Abad Teknik Fisika ",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/09/dtntf4-768x512.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f13556",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f17334",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2025/09/16/seperempat-abad-teknik-fisika-2000-menyatukan-kembali-yang-terserak-untuk-mengabdi/\" style=\"color:#161616\">Seperempat Abad Teknik Fisika 2000:  Menyatukan Kembali yang Terserak untuk Mengabdi</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f20ddf",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Merajut Langkah dalam Energi Terbarukan ",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f1d001",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Merajut Langkah dalam Energi T",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/07/Picture1.png",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f1b112",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f1eef0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2025/07/21/wardhana/\" style=\"color:#161616\">Merajut Langkah dalam Energi Terbarukan dan Pembangunan Berkelanjutan: Kisah Perjalanan Alumni UGM</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f2899b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Rahayu Khasanah: Dari Teknik Fisika UGM ",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f24bbd",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Rahayu Khasanah: Dari Teknik F",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/07/10R_DSCF5203-1-Rahayu-Khasanah-768x961.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f22cce",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f26aac",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2025/07/15/rahayu-khasanah/\" style=\"color:#161616\">Rahayu Khasanah: Dari Teknik Fisika UGM Menjadi Dosen Teknik Industri, Membawa Semangat Ilmu yang Luas</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f30557",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Rifqi Imanto: Menjalani Passion di Tekni",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f2c779",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Rifqi Imanto: Menjalani Passio",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2025/07/rifqi_tin_smelter-Rifqi-Imanto-768x768.jpg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f2a88a",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f2e668",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2025/07/15/rifqi-imanto/\" style=\"color:#161616\">Rifqi Imanto: Menjalani Passion di Teknik Fisika UGM hingga Berkarier sebagai Engineer di Pamtek Engineering</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f38113",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Kisah Fresh Graduate Teknik Fisika yang ",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f34335",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Kisah Fresh Graduate Teknik Fi",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2023/08/WhatsApp-Image-2023-08-15-at-11.24.39-768x768.jpeg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f32446",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f36224",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2023/08/25/data-engineer/\" style=\"color:#161616\">Kisah Fresh Graduate Teknik Fisika yang Berkiprah sebagai Data Engineer di Startup Singapura</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f3fccf",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Kisah Fresh Graduate Teknik Fisika yang ",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f3bef1",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Kisah Fresh Graduate Teknik Fi",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2023/08/WhatsApp-Image-2023-08-14-at-20.05.28-768x511.jpeg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f3a002",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f3dde0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2023/08/14/quality-engineer/\" style=\"color:#161616\">Kisah Fresh Graduate Teknik Fisika yang Berkiprah sebagai Quality Engineer di PT. Indonesia Epson Industry</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        },
+        {
+         "id": "d7f4788b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          },
+          "padding": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "_title": "Memiliki Latar Belakang Bidang Kesehatan",
+          "background_background": "classic",
+          "background_color": "#FFFFFF",
+          "width": {
+           "unit": "%",
+           "size": 31.8,
+           "sizes": []
+          },
+          "width_tablet": {
+           "unit": "%",
+           "size": 48.5,
+           "sizes": []
+          },
+          "width_mobile": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "_flex_size": "none",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#E3E3E3",
+          "border_radius": {
+           "unit": "px",
+           "top": "14",
+           "right": "14",
+           "bottom": "14",
+           "left": "14",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "d7f43aad",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "8",
+             "row": "8",
+             "isLinked": true,
+             "unit": "px",
+             "size": 8
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "_title": "Foto Memiliki Latar Belakang Bidang",
+            "background_background": "classic",
+            "background_image": {
+             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2023/08/WhatsApp-Image-2023-08-07-at-15.46.01-768x432.jpeg",
+             "id": "",
+             "size": "",
+             "source": "library"
+            },
+            "background_position": "center center",
+            "background_size": "cover",
+            "background_repeat": "no-repeat",
+            "border_radius": {
+             "unit": "px",
+             "top": "10",
+             "right": "10",
+             "bottom": "10",
+             "left": "10",
+             "isLinked": true
+            }
+           },
+           "elements": [
+            {
+             "id": "d7f41bbe",
+             "elType": "widget",
+             "widgetType": "spacer",
+             "settings": {
+              "space": {
+               "unit": "px",
+               "size": 240,
+               "sizes": []
+              },
+              "space_mobile": {
+               "unit": "px",
+               "size": 190,
+               "sizes": []
+              }
+             },
+             "elements": []
+            }
+           ],
+           "isInner": false
+          },
+          {
+           "id": "d7f4599c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><a href=\"https://tf.ugm.ac.id/2023/08/14/sukses-magister-teknik-fisika/\" style=\"color:#161616\">Memiliki Latar Belakang Bidang Kesehatan, Sarika Buktikan Bisa Sukses Menempuh Studi di Magister Teknik Fisika UGM</a></p>",
+            "text_color": "#161616",
+            "typography_typography": "custom",
+            "typography_font_family": "Barlow",
+            "typography_font_weight": "400",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.5,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": false
+        }
+       ],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "custom_css": ""
+}

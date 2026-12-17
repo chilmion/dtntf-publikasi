@@ -460,5 +460,41 @@
   "v1": null,
   "slug_tf": "tema-literasi",
   "slug_v1": "tema-literasi"
+ },
+ "kategori-prestasi": {
+  "tf": 16950,
+  "v1": null,
+  "slug_tf": "kategori-prestasi",
+  "slug_v1": "kategori-prestasi"
+ },
+ "kabar-mahasiswa": {
+  "tf": 17937,
+  "v1": null,
+  "slug_tf": "kabar-mahasiswa",
+  "slug_v1": "kabar-mahasiswa"
+ },
+ "alumni": {
+  "tf": 17941,
+  "v1": null,
+  "slug_tf": "alumni",
+  "slug_v1": "alumni"
+ },
+ "kabar-alumni": {
+  "tf": 17938,
+  "v1": null,
+  "slug_tf": "kabar-alumni",
+  "slug_v1": "kabar-alumni"
+ },
+ "testimoni-alumni": {
+  "tf": 17939,
+  "v1": null,
+  "slug_tf": "testimoni-alumni",
+  "slug_v1": "testimoni-alumni"
+ },
+ "galeri-alumni": {
+  "tf": 17940,
+  "v1": null,
+  "slug_tf": "galeri-alumni",
+  "slug_v1": "galeri-alumni"
  }
 }

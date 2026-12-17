@@ -1,0 +1,500 @@
+{
+ "elements": [
+  {
+   "id": "d7f01eef",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "80",
+     "left": "20",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "32",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "_title": "Testimoni Alumni"
+   },
+   "elements": [
+    {
+     "id": "d7f0b99a",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href=\"/new/\" style=\"color:#073C64;text-decoration:none\">Beranda</a> › <a href=\"/alumni/\" style=\"color:#073C64;text-decoration:none\">Alumni</a> › Testimoni Alumni</p>",
+      "text_color": "#161616",
+      "typography_typography": "custom",
+      "typography_font_family": "Barlow",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d7f09aab",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "40",
+       "bottom": "40",
+       "left": "40",
+       "isLinked": true
+      },
+      "_title": "Banner",
+      "background_background": "classic",
+      "background_color": "#073C64",
+      "border_radius": {
+       "unit": "px",
+       "top": "14",
+       "right": "14",
+       "bottom": "14",
+       "left": "14",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "24",
+       "right": "24",
+       "bottom": "24",
+       "left": "24",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d7f03dde",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Departemen Teknik Nuklir dan Teknik Fisika",
+        "header_size": "span",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "typography_text_transform": "uppercase",
+        "typography_letter_spacing": {
+         "unit": "px",
+         "size": 0.8,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f05ccd",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Testimoni Alumni",
+        "header_size": "h1",
+        "align": "left",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.025,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 48,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f07bbc",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Cerita dan pengalaman alumni setelah lulus.</p>",
+        "text_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 17,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "d7f13556",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "22",
+       "row": "22",
+       "isLinked": true,
+       "unit": "px",
+       "size": 22
+      },
+      "background_background": "classic",
+      "background_color": "#FFFFFF",
+      "border_radius": {
+       "unit": "px",
+       "top": "12",
+       "right": "12",
+       "bottom": "12",
+       "left": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "36",
+       "right": "36",
+       "bottom": "36",
+       "left": "36",
+       "isLinked": true
+      },
+      "padding_mobile": {
+       "unit": "px",
+       "top": "20",
+       "right": "20",
+       "bottom": "20",
+       "left": "20",
+       "isLinked": true
+      },
+      "_title": "Testimoni Alumni"
+     },
+     "elements": [
+      {
+       "id": "d7f11667",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Testimoni Alumni",
+        "header_size": "h2",
+        "align": "left",
+        "title_color": "#161616",
+        "typography_typography": "custom",
+        "typography_font_family": "Plus Jakarta Sans",
+        "typography_font_weight": "400",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 36,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.15,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.02,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 30,
+         "sizes": []
+        },
+        "typography_word_spacing": {
+         "unit": "px",
+         "size": 0,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f0d889",
+       "elType": "widget",
+       "widgetType": "elementskit-blog-posts",
+       "settings": {
+        "ekit_blog_posts_layout_style": "elementskit-post-image-card",
+        "ekit_blog_posts_content": "",
+        "ekit_blog_posts_cats": [
+         "20"
+        ],
+        "ekit_blog_posts_meta_select": [
+         "date"
+        ],
+        "ekit_blog_posts_meta_date_icons": {
+         "value": "",
+         "library": ""
+        },
+        "ekit_blog_posts_btn_text": "Baca Selengkapnya",
+        "ekit_blog_posts_background_background": "classic",
+        "ekit_blog_posts_text_content_wraper_padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "ekit_blog_posts_feature_img_radius": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "ekit_blog_posts_feature_img_margin": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "ekit_blog_posts_feature_img_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "ekit_blog_posts_btn_text_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "ekit_blog_posts_btn_bg_color_background": "classic",
+        "__globals__": [],
+        "ekit_blog_posts_content_box_shadow_box_shadow_type": "yes",
+        "ekit_blog_posts_content_box_shadow_box_shadow": {
+         "horizontal": 0,
+         "vertical": 0,
+         "blur": 0,
+         "spread": 0,
+         "color": "rgba(0,0,0,0.5)"
+        },
+        "ekit_blog_posts_num": 9,
+        "ekit_blog_posts_title_typography_typography": "custom",
+        "ekit_blog_posts_title_typography_font_family": "Plus Jakarta Sans",
+        "ekit_blog_posts_title_typography_font_size": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_font_weight": "400",
+        "ekit_blog_posts_title_typography_text_transform": "none",
+        "ekit_blog_posts_title_typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_letter_spacing": {
+         "unit": "px",
+         "size": -1.3,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_font_size_tablet": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_line_height_tablet": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_font_size_mobile": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "ekit_blog_posts_title_typography_word_spacing": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        },
+        "ekit_blog_posts_background_color": "#1A2C43",
+        "ekit_blog_posts_btn_bg_color_color": "#02010100",
+        "ekit_blog_posts_btn_typography_typography": "custom",
+        "ekit_blog_posts_btn_typography_font_family": "Barlow",
+        "ekit_blog_posts_btn_typography_font_size": {
+         "unit": "px",
+         "size": 12,
+         "sizes": []
+        },
+        "ekit_blog_posts_btn_typography_font_weight": "600",
+        "ekit_blog_posts_btn_typography_text_transform": "uppercase",
+        "ekit_blog_posts_btn_typography_letter_spacing": {
+         "unit": "px",
+         "size": 0.8,
+         "sizes": []
+        },
+        "ekit_blog_posts_meta_typography_typography": "custom",
+        "ekit_blog_posts_meta_typography_font_family": "Barlow",
+        "ekit_blog_posts_meta_typography_font_size": {
+         "unit": "px",
+         "size": 13,
+         "sizes": []
+        },
+        "ekit_blog_posts_meta_typography_font_weight": "500",
+        "ekit_blog_posts_meta_typography_text_transform": "none",
+        "ekit_blog_posts_meta_typography_line_height": {
+         "unit": "em",
+         "size": 1.6,
+         "sizes": []
+        },
+        "ekit_blog_posts_meta_color_normal": "#FFFFFF",
+        "ekit_blog_posts_title_hover_color": "#C8E86D",
+        "ekit_blog_posts_btn_hover_color": "#C8E86D",
+        "custom_css": "selector .post-items{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px;margin:0!important}\nselector .post-item{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important;display:flex}\nselector .elementskit-post-image-card{display:flex;flex-direction:column;width:100%;height:100%;background:#fff!important;border:1px solid #E3E3E3;border-radius:16px;overflow:hidden;box-shadow:none!important}\nselector .elementskit-entry-header img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}\nselector .elementskit-post-body{flex:1;display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px!important;background:#fff!important}\nselector .post-meta-list{margin:0;padding:0}\nselector .meta-date-text{font-family:Barlow,sans-serif;font-size:14px;color:#161616!important}\nselector .entry-title{margin:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px!important;line-height:1.3!important;font-weight:500!important;letter-spacing:-.2px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\nselector .entry-title a{color:#161616!important}\nselector .btn-wraper{margin-top:auto;padding-top:6px}\nselector .elementskit-btn{font-family:Barlow,sans-serif;font-size:15px!important;font-weight:600;color:#073C64!important;padding:0!important;background:transparent!important;border:0!important}\n@media(max-width:1024px){selector .post-items{grid-template-columns:repeat(2,1fr)}}\n@media(max-width:767px){selector .post-items{grid-template-columns:1fr}}"
+       },
+       "elements": []
+      },
+      {
+       "id": "d7f0f778",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Lihat semua arsip",
+        "link": {
+         "url": "/category/alumni/profil-alumni/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "left",
+        "background_background": "classic",
+        "background_color": "#073C64",
+        "button_text_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "999",
+         "right": "999",
+         "bottom": "999",
+         "left": "999",
+         "isLinked": true
+        },
+        "typography_typography": "custom",
+        "typography_font_family": "Barlow",
+        "typography_font_weight": "600",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 14,
+         "sizes": []
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "10",
+         "right": "18",
+         "bottom": "10",
+         "left": "18",
+         "isLinked": false
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": 0.02,
+         "sizes": []
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "custom_css": ""
+}
