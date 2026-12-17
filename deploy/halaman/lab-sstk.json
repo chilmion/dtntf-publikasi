@@ -240,7 +240,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Merupakan wadah untuk melakukan praktikum, eksperimen penelitian, dan technopreneurship seputar sensor dan perangkat kendali jarak jauh untuk aplikasi instrumentasi industri dan mitigasi kebencanaan.</p>",
+        "editor": "<p>Laboratorium Sensor dan Sistem Telekontrol (SSTK) berfokus pada pengembangan teknologi sensor, sistem telekontrol, dan instrumentasi industri untuk berbagai aplikasi, termasuk mitigasi bencana, pemantauan lingkungan, sistem pengendalian jarak jauh, serta pengembangan energi berkelanjutan dan sistem cerdas.</p><p>Laboratorium ini juga menjadi wadah praktikum, eksperimen penelitian, dan technopreneurship seputar sensor dan perangkat kendali jarak jauh.</p>",
         "text_color": "#FFFFFF",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -688,7 +688,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
+        "editor": "<ul><li>Semester ganjil: Praktikum Elektronika Analog (TF), Elektronika Digital (TF), Elektronika Nuklir (TN), dan Jaringan Komunikasi (TF).</li><li>Semester genap: Praktikum Sistem Instrumentasi (TF), Sistem Pengukuran (TF dan TN), dan Elektronika Penelitian.</li></ul>",
         "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -811,7 +811,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
+        "editor": "<ul><li>2024: Rekayasa detektor radiasi nuklir berbasis silikon karbida (4H-SiC) untuk aplikasi keamanan nuklir.</li><li>2024: Prediksi dini lokasi gempa bumi berbasis fluktuasi konsentrasi gas radon dengan metode Monte Carlo.</li><li>2024: Penerapan soft sensor pada sistem manajemen performansi Indoor Environment Quality (IEQ) dan hemat energi untuk bangunan tropis.</li><li>2024: Rancang bangun sistem akuisisi dan komunikasi data peringatan dini bencana dengan teknologi hibrid radio frekuensi, LoRa (LoRaWAN), dan 4G.</li><li>2024: Pengembangan algoritme prediksi gempa bumi berbasis Total Electron Content untuk wilayah Lempeng Eurasia dan Indo-Australia.</li></ul>",
         "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
@@ -934,7 +934,7 @@
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>Keterangan kegiatan akan dilengkapi oleh laboratorium.</p>",
+        "editor": "<ul><li>2024: Pelatihan Sistem Peringatan Dini Kebencanaan (SPDK) dan SOP penyelamatan diri.</li><li>2023: Pelatihan pemasangan sistem peringatan dini banjir lahar dingin di Daerah Istimewa Yogyakarta.</li><li>2022: Pelatihan pemasangan sistem peringatan dini gempa bumi di Daerah Istimewa Yogyakarta.</li><li>2021: Pelatihan aplikasi pembuatan peta daerah batas aman bahaya tsunami di selatan Pulau Jawa-Bali.</li><li>2020: Stress Management Intervention untuk civitas akademika Fakultas Psikologi UGM.</li></ul>",
         "text_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Barlow",
