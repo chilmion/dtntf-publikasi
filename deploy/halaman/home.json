@@ -862,297 +862,6 @@
        },
        "elements": [
         {
-         "id": "52e6b438",
-         "elType": "container",
-         "settings": {
-          "content_width": "full",
-          "min_height": {
-           "unit": "px",
-           "size": 360,
-           "sizes": []
-          },
-          "flex_justify_content": "space-between",
-          "flex_align_items": "center",
-          "background_background": "classic",
-          "background_image": {
-           "id": 16467,
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/Gemini_Generated_Image_54r78t54r78t54r7-clean.webp",
-           "alt": "",
-           "source": "library",
-           "size": ""
-          },
-          "background_size": "cover",
-          "background_overlay_background": "gradient",
-          "background_overlay_color_b_stop": {
-           "unit": "%",
-           "size": 62,
-           "sizes": []
-          },
-          "background_overlay_gradient_angle": {
-           "unit": "deg",
-           "size": 203,
-           "sizes": []
-          },
-          "background_overlay_opacity": {
-           "unit": "px",
-           "size": 0.82,
-           "sizes": []
-          },
-          "border_radius": {
-           "unit": "px",
-           "top": "10",
-           "right": "10",
-           "bottom": "10",
-           "left": "10",
-           "isLinked": true
-          },
-          "margin": {
-           "unit": "px",
-           "top": "0",
-           "right": "0",
-           "bottom": "0",
-           "left": "0",
-           "isLinked": false
-          },
-          "padding": {
-           "unit": "px",
-           "top": "24",
-           "right": "16",
-           "bottom": "24",
-           "left": "16",
-           "isLinked": false
-          },
-          "_transform_translate_popover_hover": "transform",
-          "_transform_translateX_effect_hover": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_transform_translateY_effect_hover": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "__globals__": [],
-          "background_position": "center center",
-          "animation": "fadeInUp",
-          "min_height_tablet": {
-           "unit": "px",
-           "size": 220,
-           "sizes": []
-          },
-          "padding_mobile": {
-           "unit": "px",
-           "top": "24",
-           "right": "16",
-           "bottom": "32",
-           "left": "16",
-           "isLinked": false
-          },
-          "background_overlay_color_b": "#161616",
-          "background_overlay_color": "#161616",
-          "custom_css": "selector{position:relative;transition:transform .25s ease,box-shadow .25s ease;}\nselector:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,0,0,.28);}\nselector a::after{content:\"\";position:absolute;inset:0;z-index:3;}\nselector:focus-within{outline:3px solid #C8E86D;outline-offset:3px;}\nselector .elementor-icon-list-items{justify-content:center;}\n@media (prefers-reduced-motion:reduce){selector,selector:hover{transition:none;transform:none;}}\nselector .elementor-icon-list-items{flex-direction:column;align-items:center;gap:6px;}\nselector .elementor-icon-list-item{margin:0;}\nselector .elementor-icon-list-text{font-size:16px;font-weight:500;}"
-         },
-         "elements": [
-          {
-           "id": "f2a74de4",
-           "elType": "widget",
-           "settings": {
-            "title": "Program IUP <br>Teknik Nuklir",
-            "align": "center",
-            "typography_typography": "custom",
-            "typography_font_family": "Plus Jakarta Sans",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "500",
-            "typography_text_transform": "none",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_line_height_tablet": {
-             "unit": "em",
-             "size": 1.1,
-             "sizes": []
-            },
-            "typography_letter_spacing": {
-             "unit": "em",
-             "size": -0.01,
-             "sizes": []
-            },
-            "title_color": "#FFFFFF",
-            "__globals__": [],
-            "eael_vto_writing_gradient_color_repeater": [
-             {
-              "eael_vto_writing_gradient_color": "#7C62FF",
-              "eael_vto_writing_gradient_color_location": {
-               "unit": "%",
-               "size": 50
-              },
-              "_id": "a82c5af"
-             },
-             {
-              "eael_vto_writing_gradient_color": "#FF6464",
-              "eael_vto_writing_gradient_color_location": {
-               "unit": "%",
-               "size": 90
-              },
-              "_id": "67f3d08"
-             }
-            ],
-            "header_size": "h3",
-            "link": {
-             "url": "https://tf.ugm.ac.id/iup-teknik-nuklir/",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            }
-           },
-           "elements": [],
-           "widgetType": "heading",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t<h3 class=\"elementor-heading-title elementor-size-default elementor-inline-editing\" data-elementor-setting-key=\"title\"><a href=\"https://tf.ugm.ac.id/iup-teknik-nuklir/\">Program IUP <br>Teknik Nuklir</a></h3>\t\t\t\t</div>\n\t\t"
-          },
-          {
-           "id": "269e0d37",
-           "elType": "widget",
-           "settings": {
-            "image": {
-             "id": 16465,
-             "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1.png"
-            },
-            "image_size": "medium",
-            "width": {
-             "unit": "%",
-             "size": 24,
-             "sizes": []
-            },
-            "width_tablet": {
-             "unit": "%",
-             "size": 17,
-             "sizes": []
-            }
-           },
-           "elements": [],
-           "widgetType": "image",
-           "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"300\" height=\"300\" src=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-300x300.png\" class=\"attachment-medium size-medium wp-image-16465\" alt=\"\" srcset=\"https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-300x300.png 300w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-150x150.png 150w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-768x768.png 768w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1-510x510.png 510w, https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/049-newtons-cradle-1.png 815w\" sizes=\"(max-width: 300px) 100vw, 300px\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t"
-          },
-          {
-           "id": "6513270e",
-           "elType": "container",
-           "settings": {
-            "content_width": "full",
-            "margin": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "0",
-             "left": "0",
-             "isLinked": false
-            },
-            "_transform_translateY_effect": {
-             "unit": "px",
-             "size": 88,
-             "sizes": []
-            }
-           },
-           "elements": [
-            {
-             "id": "a6a3a450",
-             "elType": "widget",
-             "settings": {
-              "view": "inline",
-              "icon_list": [
-               {
-                "text": "Akreditasi Unggul LAM Teknik",
-                "selected_icon": {
-                 "value": "",
-                 "library": ""
-                },
-                "_id": "0c98a62"
-               },
-               {
-                "text": "144 SKS, Kurikulum 2026",
-                "selected_icon": {
-                 "value": "",
-                 "library": ""
-                },
-                "_id": "1461285"
-               },
-               {
-                "text": "1.619 lulusan sejak 1977",
-                "selected_icon": {
-                 "value": "",
-                 "library": ""
-                },
-                "_id": "bc745ac"
-               }
-              ],
-              "icon_align": "center",
-              "__globals__": [],
-              "text_color": "#FFFFFF",
-              "icon_typography_typography": "custom",
-              "icon_typography_font_family": "Barlow",
-              "icon_typography_font_size": {
-               "unit": "px",
-               "size": 15,
-               "sizes": []
-              },
-              "icon_typography_font_weight": "500",
-              "icon_typography_text_transform": "none",
-              "icon_typography_line_height": {
-               "unit": "em",
-               "size": 1.6,
-               "sizes": []
-              },
-              "icon_typography_font_size_tablet": {
-               "unit": "px",
-               "size": 15,
-               "sizes": []
-              },
-              "icon_typography_font_size_mobile": {
-               "unit": "px",
-               "size": 15,
-               "sizes": []
-              },
-              "icon_typography_letter_spacing": {
-               "unit": "em",
-               "size": 0,
-               "sizes": []
-              }
-             },
-             "elements": [],
-             "widgetType": "icon-list",
-             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Akreditasi Unggul LAM Teknik</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">144 SKS, Kurikulum 2026</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">1.619 lulusan sejak 1977</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
-            }
-           ],
-           "isInner": true
-          }
-         ],
-         "isInner": true
-        },
-        {
          "id": "3ea582a4",
          "elType": "container",
          "settings": {
@@ -1436,6 +1145,69 @@
              "elements": [],
              "widgetType": "icon-list",
              "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.0.text\">Akreditasi Unggul LAM Teknik</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.1.text\">144 SKS, Kurikulum 2026</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text elementor-inline-editing\" data-elementor-setting-key=\"icon_list.2.text\">1.619 lulusan sejak 1977</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t"
+            },
+            {
+             "id": "iupbtn01",
+             "elType": "widget",
+             "settings": {
+              "text": "Program IUP Teknik Nuklir",
+              "align": "center",
+              "border_radius": {
+               "unit": "px",
+               "top": "100",
+               "right": "100",
+               "bottom": "100",
+               "left": "100",
+               "isLinked": true
+              },
+              "text_padding": {
+               "unit": "px",
+               "top": "12",
+               "right": "28",
+               "bottom": "12",
+               "left": "28",
+               "isLinked": false
+              },
+              "__globals__": [],
+              "background_color": "#C8E86D",
+              "button_text_color": "#161616",
+              "button_background_hover_color": "#1A2C43",
+              "hover_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Barlow",
+              "typography_font_weight": "600",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_text_transform": "none",
+              "typography_letter_spacing": {
+               "unit": "em",
+               "size": 0.01,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 16,
+               "sizes": []
+              },
+              "_element_width_mobile": "inherit",
+              "link": {
+               "url": "https://tf.ugm.ac.id/iup-teknik-nuklir/",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              }
+             },
+             "elements": [],
+             "widgetType": "button",
+             "htmlCache": "\t\t<div class=\"elementor-widget-container\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-button-wrapper\">\n\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://tf.ugm.ac.id/sejarah-v2/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Mulai Perjalananmu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t"
             }
            ],
            "isInner": true
