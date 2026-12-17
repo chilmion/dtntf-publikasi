@@ -83,7 +83,7 @@
       },
       "_title": "Dua kolom",
       "flex_direction_mobile": "column",
-      "flex_wrap": "wrap",
+      "flex_wrap": "nowrap",
       "flex_justify_content": "flex-start",
       "flex_align_items": "stretch",
       "background_background": "classic",
@@ -103,7 +103,8 @@
        "bottom": "14",
        "left": "14",
        "isLinked": true
-      }
+      },
+      "flex_wrap_mobile": "wrap"
      },
      "elements": [
       {
@@ -130,7 +131,7 @@
         "_title": "Sekilas",
         "width": {
          "unit": "%",
-         "size": 55,
+         "size": 52,
          "sizes": []
         },
         "width_tablet": {
@@ -321,7 +322,7 @@
         "_title": "Gambar",
         "width": {
          "unit": "%",
-         "size": 45,
+         "size": 42,
          "sizes": []
         },
         "width_tablet": {
@@ -347,6 +348,11 @@
            "id": ""
           },
           "image_size": "large",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
           "_title": "Gambar tema",
           "border_radius": {
            "unit": "px",
