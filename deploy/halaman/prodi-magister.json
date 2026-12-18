@@ -104,7 +104,9 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "background_background": "classic",
+        "background_color": "#073C64"
        },
        "elements": [
         {
@@ -226,7 +228,9 @@
          "unit": "%",
          "size": 100,
          "sizes": []
-        }
+        },
+        "background_background": "classic",
+        "background_color": "#073C64"
        },
        "elements": [
         {

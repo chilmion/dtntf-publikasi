@@ -1,20 +1,14 @@
 {
- "home": {
-  "dasar": "2026-12-17T13:05:11"
- },
- "panduan": {
-  "dasar": "2026-12-16T10:45:50"
- },
  "prodi-iup": {
-  "dasar": "2026-12-16T10:46:21"
+  "dasar": "2026-12-17T14:32:27"
  },
- "kbk-enet": {
-  "dasar": "2026-12-16T10:46:33"
+ "prodi-tn": {
+  "dasar": "2026-12-17T10:49:59"
  },
- "profil-alexander-agung": {
-  "dasar": "2026-12-16T10:48:40"
+ "prodi-tf": {
+  "dasar": "2026-12-17T11:01:30"
  },
- "dosen-tetap": {
-  "dasar": "2026-12-16T10:45:25"
+ "prodi-magister": {
+  "dasar": "2026-12-17T11:01:23"
  }
 }
