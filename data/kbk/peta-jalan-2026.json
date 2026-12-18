@@ -1,0 +1,1015 @@
+{
+ "sumber": "Buku Peta Jalan P2M DTNTF 2026-2031 - Draft 5",
+ "departemen_penelitian": {
+  "intro": [
+   "Peta Jalan Penelitian DTNTF disusun dalam tiga tahap, yaitu penguatan bidang keilmuan (2026–2031), penguatan kolaborasi bidang keilmuan dalam KBK (2032–2037), serta perluasan hilirisasi dan komersialisasi hasil penelitian KBK (2038–2043) (Gambar 1.1). Ketiga tahap tersebut menunjukkan pergeseran orientasi penelitian, dari penguatan kompetensi keilmuan dosen menuju pengembangan inovasi kolaboratif dan perluasan pemanfaatan hasil penelitian.",
+   "Pembagian tahapan tersebut menunjukkan pergeseran fokus pengembangan penelitian, bukan pembatasan waktu pelaksanaan kegiatan. Penguatan bidang keilmuan, kolaborasi penelitian, dan hilirisasi saling berkaitan serta dapat berlangsung bersamaan. Kolaborasi dan hilirisasi yang telah berjalan tetap dilanjutkan dan dikembangkan pada periode 2026–2031, sedangkan penguatan bidang keilmuan tetap menjadi landasan pada tahap berikutnya. Pendekatan ini diharapkan dapat menjaga kesinambungan penelitian sekaligus meningkatkan kontribusi hasil penelitian DTNTF bagi ilmu pengetahuan, industri, dan masyarakat."
+  ],
+  "gambar": "peta-departemen.jpg",
+  "caption": "Gambar 1.1. Peta Jalan Penelitian DTNTF"
+ },
+ "kbk": {
+  "enet": {
+   "kode": "enet",
+   "sub_kbk": [
+    "Energi Nuklir",
+    "Energi Terbarukan"
+   ],
+   "jumlah_dosen": 12,
+   "peta_jalan": {
+    "intro": [
+     "Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK ENET 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen melalui sebelas riset unggulan. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap riset unggulan.",
+     "Penelitian pada Sub-KBK Energi Nuklir diarahkan pada pengembangan PLTN skala kecil melalui dua riset unggulan yang berkedudukan setara, yaitu Gama-MSR dan Gama-Float. Keduanya dituntaskan sampai desain konseptual, dilengkapi persyaratan tapak reaktor, dan disiapkan antarmukanya dengan pembangkit terbarukan. Aspek keselamatan, keamanan, dan safeguards (3S) dimuat secara eksplisit pada peta jalan kedua riset tersebut, bersama penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi mendukung keduanya."
+    ],
+    "gambar": "enet-utama.jpg",
+    "caption": "Gambar 2.2. Peta Jalan Penelitian KBK Energi Nuklir dan Energi Terbarukan 2026–2031"
+   },
+   "riset_unggulan": [
+    {
+     "no": 1,
+     "judul": "Gama-MSR",
+     "penanggung_jawab": [
+      {
+       "slug": "andang-widi-harto",
+       "nama": "Andang Widi Harto",
+       "url": "/andang-widi-harto/"
+      }
+     ],
+     "deskripsi": [
+      "Gama-MSR adalah konsep reaktor garam cair berdaya kecil yang dikembangkan KBK ENET dengan bahan bakar berbasis torium. Bahan bakar berwujud cair memungkinkan reaktor beroperasi pada tekanan rendah, sedangkan pemakaian torium sejalan dengan potensi torium di dalam negeri. Riset ini merupakan satu dari dua teknologi dalam pengembangan PLTN skala kecil (small-scale nuclear power plant), yang menjadi kegiatan utama Sub-KBK Energi Nuklir.",
+      "Kajian yang sudah berjalan mencakup analisis kisi reaktor garam cair, analisis burnup dan parameter neutronik Gama-MSR, penilaian keselamatan desain TMSR 500, serta paten Reaktor Nuklir Garam Cair Pasif. Sampai 2031 riset ini diarahkan untuk menuntaskan desain konseptual, merumuskan persyaratan tapak reaktor, dan menyiapkan antarmuka reaktor dengan pembangkit terbarukan. Aspek keselamatan (safety), keamanan (security), dan safeguards (3S) dimasukkan secara eksplisit sejak tahap desain, yaitu analisis keselamatan teras dan sistem pasif, keamanan fisik, dan safeguards by design, dengan dukungan kompetensi 3S dosen Sub-KBK Energi Nuklir. Analisis deterministik itu dilengkapi penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1, mulai dari kejadian pemicu khas reaktor garam cair, lalu pohon kejadian dan pohon kegagalan, sampai kuantifikasi risiko dengan ketidakpastian. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi juga mendukung riset ini. Tahapan pengembangannya disajikan pada Gambar 2.3."
+     ],
+     "peta_gambar": "enet-ru01-gama-msr.jpg",
+     "peta_caption": "Gambar 2.3. Peta Jalan Penelitian Gama-MSR",
+     "riset": [
+      "Pengembangan Reaktor Mikro MSR untuk propulsi dan aplikasi antariksa (Space Reactor), ERIC UGM, 2024",
+      "Pengembangan PLTN Terapung GAMA-MSR Multifungsi Berbasis Potensi Thorium Lokal, UGM, 2025",
+      "Pengembangan Pembangkit Listrik Mikro Reaktor Nuklir untuk Daerah 3T, DTNTF UGM, 2020",
+      "Pemodelan Neutronika dan Termal Hidraulika PLTN SMR SMART 100 MWe, LPDP–BRIN, 2021"
+     ],
+     "publikasi": [
+      {
+       "sitasi": "A. W. Harto, Kusnanto, M. A. A. F. Pasha, M. Y. A. Putra, D. A. A. N. Royyan, “Analysis neutronic performance of the GAMA microreactor heat pipe,” Nuclear Analysis, vol. 5, 100239, 2026.",
+       "doi": "10.1016/j.nucana.2026.100239"
+      },
+      {
+       "sitasi": "A. W. Harto, Kusnanto, A. Agung, M. Y. A. Putra, “Design of GAMA-SHP microreactor for outer space application: Neutronic study,” Nuclear Engineering and Design, vol. 441, 114167, 2025.",
+       "doi": "10.1016/j.nucengdes.2025.114167"
+      },
+      {
+       "sitasi": "A. W. Harto, A. Agung, M. Y. A. Putra, D. J. Kanaya, “Burnup and neutronic parameter analysis of GAMA Molten Salt Reactor (GAMA-MSR),” Annals of Nuclear Energy, vol. 207, 110703, 2024.",
+       "doi": "10.1016/j.anucene.2024.110703"
+      },
+      {
+       "sitasi": "A. W. Harto, A. Agung, Sihana, M. Y. A. Putra, R. A. Azizi, D. J. Kanaya, A. R. P. Gusti, R. A. P. Dwijayanto, “Neutronic characteristic analysis of the GAMA microreactor,” Heliyon, vol. 10, no. 9, e30707, 2024.",
+       "doi": "10.1016/j.heliyon.2024.e30707"
+      },
+      {
+       "sitasi": "L. H. Nahari, A. Sumarno, A. K. Dewi, H. H. Nababan, A. W. Harto, Sihana, A. Agung, “Preliminary analysis of the core design for Indonesia Micro Reactor (IMR-13),” Nuclear Engineering and Design, vol. 419, 112989, 2024.",
+       "doi": "10.1016/j.nucengdes.2024.112989"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "judul": "Gama-Float",
+     "penanggung_jawab": [
+      {
+       "slug": "alexander-agung",
+       "nama": "Alexander Agung",
+       "url": "/alexander-agung/"
+      }
+     ],
+     "deskripsi": [
+      "Gama-Float adalah konsep PLTN terapung berdaya kecil dengan reaktor air bertekanan, yang dikembangkan KBK ENET untuk memasok energi bagi kawasan terpencil dan kepulauan. Teras reaktornya dirancang dengan bahan bakar toleran kecelakaan (accident tolerant fuel, ATF), termasuk varian dengan penambahan torium. Teras ini dirancang tanpa boron terlarut, dan ciri tersebut menentukan persoalan shutdown margin, koefisien reaktivitas moderator, dan operasi mengikuti beban yang dikerjakan pada 2027–2031. Riset ini merupakan teknologi kedua dalam pengembangan PLTN skala kecil pada Sub-KBK Energi Nuklir dan berkedudukan setara dengan Gama-MSR.",
+      "Kajian yang sudah berjalan mencakup neutronik dan termohidrolika teras reaktor terapung, perilaku pendingin ketika lambung bergerak, analisis kecelakaan hilang aliran, optimasi racun dapat bakar, serta kuantifikasi propagasi ketidakpastian dari perangkat bahan bakar ke parameter keselamatan teras. Sampai 2031 riset ini diarahkan untuk menuntaskan desain konseptual, merumuskan persyaratan tapak reaktor, dan menyiapkan antarmuka reaktor dengan pembangkit terbarukan. Rencana 2027–2031 disusun dengan satu tema per tahun. Aspek keselamatan (safety), keamanan (security), dan safeguards (3S) dimasukkan secara eksplisit sejak tahap desain, yaitu analisis keselamatan untuk kecelakaan dan gerak lambung, keamanan fisik di perairan, serta safeguards untuk bahan bakar ATF, dengan dukungan kompetensi 3S dosen Sub-KBK Energi Nuklir. Analisis deterministik itu dilengkapi penilaian keselamatan probabilistik (probabilistic safety assessment, PSA) Level 1, mulai dari kejadian pemicu termasuk yang khas reaktor terapung, lalu pohon kejadian dan pohon kegagalan, sampai kuantifikasi risiko dengan ketidakpastian. Kompetensi komputasi multifisika, kuantifikasi ketidakpastian, dan optimasi juga mendukung riset ini. Tahapan pengembangannya disajikan pada Gambar 2.4."
+     ],
+     "peta_gambar": "enet-ru02-gama-float.jpg",
+     "peta_caption": "Gambar 2.4. Peta Jalan Penelitian Gama-Float",
+     "riset": [
+      "Pengembangan Reaktor Nuklir Terapung sebagai Wahana Pemenuhan Energi di Kawasan Terpencil (Gama-Float), PDUPT Kemendikbudristek, 2022–2024",
+      "Pengembangan Desain Konseptual Teras Reaktor Nuklir Terapung Berbasis Accident Tolerant Fuel untuk Daerah Terpencil, Penelitian Fundamental, 2025",
+      "Studi Multifisika Accident Tolerant Fuel dengan Penambahan Thorium, Penelitian Fundamental, 2024",
+      "Pengembangan Reactor Vessel MMPP Merah Putih, Pusat Kajian LKFT UGM dan PT PAL, 2026",
+      "Studi PLTN Berdaya Rendah untuk Indonesia, PT PLN (Persero), 2022"
+     ],
+     "publikasi": [
+      {
+       "sitasi": "I. P. K. Kuumbara, A. Agung, Sihana, “Subchannel analysis on KLT-40S in determining MDNBR during loss-of-flow accident using SUBCHANFLOW,” AIP Conf. Proc. 3120, 020014, 2025.",
+       "doi": "10.1063/5.0229864"
+      },
+      {
+       "sitasi": "D. A. Prasetyo, A. Agung, Sihana, “Optimizing the placement and content of burnable poison in Gama-Float reactor’s fuel assembly,” Asia-Pacific Journal of Science and Technology, vol. 29, no. 6, 2024.",
+       "doi": "10.14456/apst.2024.98"
+      },
+      {
+       "sitasi": "A. A. Mahfudz, A. Agung, A. W. Harto, “Investigation on Neutronic Parameters of the KLT-40S Reactor Core with U3Si2-FeCrAl using SCALE code,” Journal of Engineering and Technological Sciences, vol. 55, no. 1, pp. 22–30, 2023.",
+       "doi": "10.5614/j.eng.technol.sci.2023.55.1.3"
+      },
+      {
+       "sitasi": "D. F. Fajri, A. Agung, A. W. Harto, “The Study of Floating Nuclear Power Plant Reactor Core Neutronic Parameters Using Scale 6.1 Code,” International Journal on Advanced Science Engineering and Information Technology, vol. 10, no. 5, pp. 1774–1783, 2020.",
+       "doi": "10.18517/ijaseit.10.5.6609"
+      },
+      {
+       "sitasi": "A. Kristanto, A. Agung, K. Suryopratomo, “Thermal-hydraulics Operation Parameters Modeling and Analysis of KLT-40S Reactor at Steady-State and Transient Condition using RELAP5-3D,” IJASEIT, vol. 10, no. 3, pp. 937–944, 2020.",
+       "doi": "10.18517/ijaseit.10.3.7622"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "judul": "Energi Surya",
+     "penanggung_jawab": [
+      {
+       "slug": "ari-bimo-prakoso",
+       "nama": "Ari Bimo Prakoso",
+       "url": "/ari-bimo-prakoso/"
+      }
+     ],
+     "deskripsi": [
+      "Energi surya tersedia hampir di seluruh wilayah Indonesia dan merupakan teknologi terbarukan dengan rekam jejak publikasi terbanyak di KBK ENET. Kajiannya membentang dari rekayasa sel surya silikon heterojunction dan hibrid Si/organik sampai sistem pembangkit, yaitu PLTS atap terhubung jaringan, PLTS terapung, dan pemompaan air tenaga surya.",
+      "Sampai 2031 riset ini diarahkan pada kinerja dan keandalan sistem surya di kondisi lapangan serta pada data sumber daya surya di calon tapak. Seperti tujuh riset unggulan terbarukan lainnya, riset ini menghasilkan profil teknologi berformat sama, yang memuat kesiapan, kinerja, kebutuhan sumber daya dan tapak, serta biaya, sebagai masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.5."
+     ],
+     "peta_gambar": "enet-ru03-energi-surya.jpg",
+     "peta_caption": "Gambar 2.5. Peta Jalan Penelitian Energi Surya"
+    },
+    {
+     "no": 4,
+     "judul": "Energi Air",
+     "penanggung_jawab": [
+      {
+       "slug": "rachmawan-budiarto",
+       "nama": "Rachmawan Budiarto",
+       "url": "/rachmawan-budiarto/"
+      }
+     ],
+     "deskripsi": [
+      "Energi air mencakup pembangkit listrik tenaga air dari skala besar sampai mikrohidro. Bagi sistem hibrida, tenaga air penting karena keluarannya dapat diatur dan dapat dipadukan dengan penyimpanan energi. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.",
+      "Kajian yang sudah ada meliputi dampak perubahan iklim dan tata guna lahan terhadap ketersediaan air bagi PLTA di Indonesia serta pemulihan energi dari air buangan menara pendingin untuk mikrohidro. KBK juga menyusun modul pelatihan pumped storage hydropower bagi Kementerian ESDM. Sampai 2031 riset ini diarahkan pada pemetaan potensi tenaga air di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.6."
+     ],
+     "peta_gambar": "enet-ru04-energi-air.jpg",
+     "peta_caption": "Gambar 2.6. Peta Jalan Penelitian Energi Air"
+    },
+    {
+     "no": 5,
+     "judul": "Energi Angin",
+     "penanggung_jawab": [
+      {
+       "slug": "kutut-suryopratomo",
+       "nama": "Kutut Suryopratomo",
+       "url": "/kutut-suryopratomo/"
+      }
+     ],
+     "deskripsi": [
+      "Kecepatan angin di banyak wilayah Indonesia tergolong rendah sampai sedang dan sangat bergantung pada lokasi, sehingga kecocokan energi angin harus dinilai tapak demi tapak. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.",
+      "Kajian yang sudah ada meliputi pengaruh bentuk saluran masuk dan flens terhadap kinerja difuser turbin angin, sistem pemantauan energi surya dan angin, serta pemakaian angin bersama surya untuk memasok sistem produksi hidrogen. Sampai 2031 riset ini diarahkan pada pengukuran dan pemetaan sumber daya angin di calon tapak serta pada turbin yang sesuai untuk kecepatan angin rendah. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.7."
+     ],
+     "peta_gambar": "enet-ru05-energi-angin.jpg",
+     "peta_caption": "Gambar 2.7. Peta Jalan Penelitian Energi Angin"
+    },
+    {
+     "no": 6,
+     "judul": "Biomassa",
+     "penanggung_jawab": [
+      {
+       "slug": "nunung-prabaningrum",
+       "nama": "Nunung Prabaningrum",
+       "url": "/nunung-prabaningrum/"
+      }
+     ],
+     "deskripsi": [
+      "Biomassa adalah sumber terbarukan yang keluarannya dapat diatur, sehingga dapat mengimbangi pasokan surya dan angin yang berubah-ubah. Teknologi ini memiliki purwarupa dan kekayaan intelektual terbanyak di KBK ENET, antara lain mikro boiler biomassa untuk UMKM tahu, pembangkit listrik tenaga biomassa 10 kWe untuk wilayah 3T, multigrain dryer, dan peralatan penyulingan minyak atsiri.",
+      "Riset ini juga mencakup bahan bakar nabati dari biji non-pangan melalui esterifikasi in situ, pemurnian biogas, dan kajian co-firing. Sampai 2031 riset ini diarahkan pada peningkatan efisiensi dan pengendalian emisi peralatan termal, uji jangka panjang di mitra, serta penilaian ketersediaan bahan baku di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.8."
+     ],
+     "peta_gambar": "enet-ru06-biomassa.jpg",
+     "peta_caption": "Gambar 2.8. Peta Jalan Penelitian Biomassa",
+     "riset": [
+      "Studi Parametrik Proses Simultan Ekstraksi dan (Trans)Esterifikasi dari Biji Kemiri Sunan, 2026",
+      "Riset Hilirisasi Teknologi Mikro Boiler Biomassa untuk UMKM Tahu, Matching Fund DIKTI dan PT Syahir Engineering Utama, 2021",
+      "Pengembangan PLTBm 10 kWe untuk elektrifikasi wilayah 3T, Matching Fund DIKTI dan PT PLN (Persero), 2022",
+      "Pengembangan multigrain dryer berbahan bakar biomassa: tungku, air pre-heater, dan optimasi CFD, 2024–2026",
+      "Pengembangan Purwarupa Mesin Uap Piston untuk Pembangkit Hibrida Solar Termal dan Biomassa Mikro, UGM, 2023"
+     ],
+     "publikasi": [
+      {
+       "sitasi": "F. A. Jalil, K. Asif, N. Prabaningrum, Kusnanto, “Biodiesel Preparation by Optimization of Rubber Seed In Situ Esterification,” Journal of Renewable Energy and Environment, vol. 13, no. 2, pp. 1–11, 2026.",
+       "doi": "10.30501/jree.2026.499402.2232"
+      },
+      {
+       "sitasi": "F. Kasim, A. W. Harto, R. F. Barley, L. A. Kahfi, M. Y. A. Putra, F. A. Jalil, “Design and Optimization of Shell and Tube Heat Exchanger (STHE) in Continuous Flow Multigrain Dryer Fueled by Biomass Using CFD,” Journal of Advanced Research in Numerical Heat Transfer, 2025.",
+       "doi": "10.37934/arnht.34.1.5374"
+      },
+      {
+       "sitasi": "N. A. Mufidah, A. D. Cahyani, N. Prabaningrum, Kusnanto, “Acid Value Reduction of Calophyllum inophyllum Oil by Oilseeds In situ Esterification Using Sulfuric Acid Catalyzed Methanol and Isopropyl Alcohol Mixture,” IOP Conf. Ser.: Earth and Environmental Science, vol. 927, 012010, 2021.",
+       "doi": "10.1088/1755-1315/927/1/012010"
+      },
+      {
+       "sitasi": "A. Pertiwiningrum, M. A. Wuri, W. L. Pamb, L. M. Yusiati, A. W. Harto, N. A. Fitriyanto, “The Utilization of Biogas Sludge Biochar to Lead Zero Waste System in Biogas Implementation: The Effect of Volume on Carbon Dioxide and Methane Content,” International Journal of GEOMATE, vol. 20, no. 79, 2021.",
+       "doi": "10.21660/2021.79.gx388"
+      },
+      {
+       "sitasi": "N. Prabaningrum, Mondjo, G. Dwiputra, P. D. Anwar, A. N. Meilani, A. Istiqomah, “Optimization of In Situ Esterification of Reutealis trisperma Seeds,” AIP Conf. Proc. 2223, 020007, 2020.",
+       "doi": "10.1063/5.0004385"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "judul": "Panas Bumi",
+     "penanggung_jawab": [
+      {
+       "slug": "sihana",
+       "nama": "Sihana",
+       "url": "/sihana/"
+      }
+     ],
+     "deskripsi": [
+      "Panas bumi menyediakan pasokan yang stabil sepanjang waktu, tetapi hanya tersedia di lokasi tertentu. Karena itu kecocokannya dengan sistem hibrida sangat ditentukan oleh tapak yang dipilih.",
+      "Kajian KBK ENET pada teknologi ini meliputi analisis termodinamika dan keekonomian pembangkit uap kering dan siklus Rankine organik, pengerakan silika pada pipa injeksi, serta pemakaian pembelajaran mesin untuk memprakirakan kinerja pembangkit. Sampai 2031 riset ini diarahkan pada pemanfaatan panas bumi entalpi rendah sampai menengah dan pada penilaian potensinya di calon tapak. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.9."
+     ],
+     "peta_gambar": "enet-ru07-panas-bumi.jpg",
+     "peta_caption": "Gambar 2.9. Peta Jalan Penelitian Panas Bumi"
+    },
+    {
+     "no": 8,
+     "judul": "Energi Laut",
+     "penanggung_jawab": [
+      {
+       "slug": "rachmawan-budiarto",
+       "nama": "Rachmawan Budiarto",
+       "url": "/rachmawan-budiarto/"
+      }
+     ],
+     "deskripsi": [
+      "Energi laut, yang mencakup gelombang, arus, pasang surut, dan panas laut, relevan bagi negara kepulauan, tetapi kematangan teknologinya masih di bawah surya dan angin. Rekam jejak KBK ENET pada teknologi ini masih terbatas, sehingga riset ini berstatus rintisan.",
+      "Kajian yang sudah ada berpusat pada kolom air berosilasi (oscillating water column, OWC), yaitu potensi energi gelombang di Pantai Baron, Gunungkidul, serta analisis komputasi pengaruh geometri dan redaman power take-off terhadap kinerjanya. Sampai 2031 riset ini diarahkan pada pemetaan sumber daya laut di calon tapak dan penilaian kesiapan teknologinya. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.10."
+     ],
+     "peta_gambar": "enet-ru08-energi-laut.jpg",
+     "peta_caption": "Gambar 2.10. Peta Jalan Penelitian Energi Laut"
+    },
+    {
+     "no": 9,
+     "judul": "Penyimpanan Energi",
+     "penanggung_jawab": [
+      {
+       "slug": "rachmawan-budiarto",
+       "nama": "Rachmawan Budiarto",
+       "url": "/rachmawan-budiarto/"
+      }
+     ],
+     "deskripsi": [
+      "Penyimpanan energi menjembatani pasokan yang berubah-ubah dengan beban, dan menjadi penghubung antara pembangkit terbarukan dan reaktor dalam sistem hibrida. Lingkupnya meliputi baterai, penyimpanan hidro terpompa, dan penyimpanan termal.",
+      "Kajian yang sudah ada meliputi optimasi kapasitas sistem PV-BESS dengan memperhitungkan degradasi baterai dan paten metode perhitungan pemanfaatan kawah bekas tambang untuk pumped hydroelectric storage. Sampai 2031 riset ini diarahkan pada penentuan jenis dan kapasitas penyimpanan untuk sistem hibrida, termasuk penyimpanan termal yang dapat memanfaatkan panas reaktor. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.11."
+     ],
+     "peta_gambar": "enet-ru09-penyimpanan-energi.jpg",
+     "peta_caption": "Gambar 2.11. Peta Jalan Penelitian Penyimpanan Energi"
+    },
+    {
+     "no": 10,
+     "judul": "Hidrogen",
+     "penanggung_jawab": [
+      {
+       "slug": "ari-bimo-prakoso",
+       "nama": "Ari Bimo Prakoso",
+       "url": "/ari-bimo-prakoso/"
+      }
+     ],
+     "deskripsi": [
+      "Hidrogen dapat menyimpan energi dalam jangka panjang dan menjadi salah satu produk kogenerasi sistem hibrida, karena dapat dihasilkan baik dari listrik terbarukan maupun dari listrik dan panas reaktor.",
+      "Kajian yang sudah berjalan meliputi reaktor fotovoltaik-elektrokimia (PVEC) untuk produksi hidrogen sekaligus pengolahan air, sistem produksi hidrogen bertenaga hibrid surya–angin, elektrolit alternatif dari limbah biomassa dan tekstil, serta efisiensi produksi hidrogen dengan listrik PLTN. Sampai 2031 riset ini diarahkan pada purwarupa terpadu skala laboratorium dan kajian produksi hidrogen dengan energi nuklir. Hasilnya dirangkum dalam profil teknologi yang menjadi masukan bagi kajian tapak dan teknologi. Tahapan pengembangannya disajikan pada Gambar 2.12."
+     ],
+     "peta_gambar": "enet-ru10-hidrogen.jpg",
+     "peta_caption": "Gambar 2.12. Peta Jalan Penelitian Hidrogen"
+    },
+    {
+     "no": 11,
+     "judul": "Kajian Tapak dan Teknologi (Site and Technology Assessment)",
+     "penanggung_jawab": [
+      {
+       "slug": "ahmad-agus-setiawan",
+       "nama": "Ahmad Agus Setiawan",
+       "url": "/ahmad-agus-setiawan/"
+      }
+     ],
+     "deskripsi": [
+      "Riset unggulan ini merupakan kerja bersama kedua Sub-KBK dan menjadi penentu arah peta jalan sesudah 2031. Tujuannya menetapkan satu tapak beserta paduan teknologi yang cocok untuk penerapan sistem energi hibrida nuklir–terbarukan. Kuncinya terletak pada urutan: tapak harus lebih dahulu memenuhi persyaratan nuklir, kemudian teknologi terbarukan disesuaikan dengan tapak yang dipilih.",
+      "Kajian dimulai dengan merumuskan kriteria tapak dan menyusun daftar calon wilayah. Calon wilayah itu kemudian ditapis berdasarkan persyaratan tapak dari riset Gama-MSR dan Gama-Float, dipetakan kebutuhan energi dan sumber daya terbarukannya, lalu dicocokkan dengan profil kedelapan teknologi terbarukan. Riset ini didukung sedikitnya 100 skripsi dalam lima tahun, dengan topik yang disusun sebagai matriks calon tapak dan aspek kajian agar hasilnya saling melengkapi. Modal awalnya adalah kajian microgrid untuk pulau terpencil, pemodelan energi wilayah, simulator pembangkit hibrid terbarukan–nuklir, dan kajian pemilihan teknologi SMR bersama PT PLN (Persero). Kajian ini membundel dan menghubungkan kegiatan sepuluh riset unggulan lain: masukan dari tiap riset diolah menjadi kriteria tapak, daftar calon wilayah, calon tapak, dan paduan teknologi, lalu hasil tiap tahun dikembalikan sebagai acuan kerja riset lain. Tahapan pengembangannya disajikan pada Gambar 2.13."
+     ],
+     "peta_gambar": "enet-ru11-kajian-tapak.jpg",
+     "peta_caption": "Gambar 2.13. Peta Jalan Penelitian Kajian Tapak dan Teknologi"
+    }
+   ]
+  },
+  "proses-nuklir": {
+   "kode": "proses-nuklir",
+   "sub_kbk": [
+    "Proses Nuklir",
+    "Rekayasa Sistem Nuklir Medis"
+   ],
+   "jumlah_dosen": 10,
+   "peta_jalan": {
+    "intro": [
+     "Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Proses Nuklir 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen serta pengembangan teknologi proses nuklir dan sistem nuklir medis. Penyusunannya didasarkan pada sintesis rekam jejak penelitian, kegiatan penelitian yang sedang berjalan, rencana pengembangan teknologi, serta target capaian setiap bidang keilmuan, dengan tahapan penguatan fondasi, pengembangan teknologi, integrasi sistem, validasi dan demonstrasi, hingga kesiapan hilirisasi dan penerapan awal.",
+     "Penelitian pada Sub-KBK Proses Nuklir diarahkan pada penguatan teknologi proses material nuklir, meliputi pemisahan, pemurnian, sintesis, serta pengolahan bahan bakar dan limbah radioaktif. Pada tahap awal, penelitian difokuskan pada penguatan proses fisika dan kimia nuklir. Pengembangan selanjutnya mencakup ekstraksi valuable logam dan unsur radioaktif dari limbah industri, kajian awal ekstraksi valuable logam dan unsur radioaktif dari mineral ikutan radioaktif, kajian sintesis dan karakterisasi MOF, ekstraksi molibdenum dari off-gas, pengolahan limbah radioaktif, serta pengembangan proses bahan bakar nuklir yang mempertimbangkan aspek keselamatan, keamanan, dan safeguards. Arah penelitian ini ditujukan untuk mendukung penguasaan teknologi proses nuklir dan penerapan awal hasil penelitian bersama mitra."
+    ],
+    "gambar": "proses-nuklir-utama.jpg",
+    "caption": "Gambar 2.14. Peta Jalan Penelitian KBK Proses Nuklir 2026–2031"
+   },
+   "riset_unggulan": [
+    {
+     "no": 1,
+     "judul": "Pengembangan teknologi pemisahan dan pemurnian mineral ikutan radioaktif",
+     "penanggung_jawab": [
+      {
+       "slug": "widya-rosita",
+       "nama": "Widya Rosita",
+       "url": "/widya-rosita/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian ini diarahkan pada pengembangan teknologi pemisahan dan pemurnian, khususnya ekstraksi LTJ dan valuable logam dari hasil samping pengolahan mineral ikutan radioaktif dan limbah industri. Pada periode 2026–2027, penelitian difokuskan pada karakterisasi bahan baku, evaluasi dan optimasi proses ekstraksi serta pemurnian LTJ dan valuable logam, dan pengembangan awal material berbasis circular economy.",
+      "Pada periode 2028–2029, penelitian diarahkan pada pemanfaatan limbah industri dan mineral ikutan radioaktif sebagai sumber potensial LTJ dan valuable logam, serta integrasi proses ekstraksi, pemurnian, dan sintesis material dengan mempertimbangkan efisiensi, keselamatan, dan keberlanjutan. Selanjutnya, pada tahun 2030–2031, penelitian difokuskan pada pengembangan purwarupa, validasi proses, dan penerapan awal teknologi produksi LTJ dan valuable logam serta material maju (advanced materials) bersama mitra industri. Pengembangan ini diharapkan dapat meningkatkan nilai tambah sumber daya mineral dan mendukung penerapan prinsip ekonomi sirkular."
+     ],
+     "peta_gambar": "proses-nuklir-ru01-mineral-ikutan.jpg",
+     "peta_caption": "Gambar 2.15. Peta Jalan Penelitian Pengembangan Teknologi Pemisahan dan Pemurnian Mineral Ikutan Radioaktif",
+     "riset": [
+      "Pengembangan Potensi Pemanfaatan Mineral Radioaktif dan Mineral Ikutan Radioaktif untuk Pembangkit Listrik Tenaga Nuklir guna Kepentingan Smelter, MIND ID dan Pusat Studi Energi UGM, 2024"
+     ],
+     "publikasi": [
+      {
+       "sitasi": "Rosita, W., Perdana, I.; Bendiyasa, I.M.; Anggara, F.; Petrus, H.T.B.M.; Prasetya, A.; Rodliyah, I. “Sequential alkaline-organic acid leaching process to enhance the recovery of rare earth elements from Indonesian coal fly ash”. Journal of Rare Earths, Volume 42(7), pp1366-1374 (2024). DOI: https://doi.org/10.1016/j.jre.2023.09.001",
+       "doi": "10.1016/j.jre.2023.09.001"
+      },
+      {
+       "sitasi": "Dea Anisa Ayu Besari, Ferian Anggara, Widya Rosita, Himawan TBM Petrus, “Characterization and Mode of Occurrence of Rare Earth Elements and Yttrium in Fly and Bottom ash from Coal-fired Power Plants in Java, Indonesia”, International Journal of Coal Science & Technology, 9 (1), pp.  1-16, 2022. http://dx.doi.org/10.1007/s40789-022-00476-2",
+       "doi": "10.1007/s40789-022-00476-2"
+      },
+      {
+       "sitasi": "Estelita Togatorop, Tomo Suzuki-Muresan, Andang Widi Harto, “A Review on the Solubility of Crystalline Zirconium Dioxide and Thorium Dioxide”, AIP Conference Proceedings, 2501 (1), pp. 030002, 2022. https://doi.org/10.1063/5.0093941",
+       "doi": "10.1063/5.0093941"
+      },
+      {
+       "sitasi": "Widya Rosita, I. Made Bendiyasa, Indra Perdana and Ferian Anggara, “Recovery of rare earth elements and Yttrium from Indonesia coal fly ash using sulphuric acid leaching”, AIP Conference Proceedings, Vol. 2223, 050004 (2020), https://doi.org/10.1063/5.0000836.",
+       "doi": "10.1063/5.0000836"
+      },
+      {
+       "sitasi": "Widya Rosita, I Made Bendiyasa, Indra Perdana, Ferian Anggara, “Sequential particle-size and magnetic separation for enrichment of rare-earth elements and yttrium in Indonesia coal fly ash”, Journal of Environmental Chemical Engineering, Vol. 8, issue 1, February 2020, Article number 103575. DOI: 10.1016/j.jece.2019.103575",
+       "doi": "10.1016/j.jece.2019.103575"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "judul": "Pengolahan limbah radioaktif dan material alternatif untuk proteksi radiasi",
+     "penanggung_jawab": [
+      {
+       "slug": "widya-rosita",
+       "nama": "Widya Rosita",
+       "url": "/widya-rosita/"
+      },
+      {
+       "slug": "susetyo-hario-putero",
+       "nama": "Susetyo Hario Putero",
+       "url": "/susetyo-hario-putero/"
+      },
+      {
+       "slug": "ester-wijayanti",
+       "nama": "Ester Wijayanti",
+       "url": "/ester-wijayanti/"
+      },
+      {
+       "slug": "fitrotun-aliyah",
+       "nama": "Fitrotun Aliyah",
+       "url": "/fitrotun-aliyah/"
+      },
+      {
+       "slug": "anung-muharini",
+       "nama": "Anung Muharini",
+       "url": "/anung-muharini/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian pengolahan limbah radioaktif dan pengembangan material alternatif untuk proteksi radiasi diarahkan pada pemanfaatan limbah industri, khususnya fly ash, steel slag, dan geopolimer, sebagai bahan perisai radiasi, serta pengembangan teknologi ekstraksi logam bernilai ekonomi dan unsur radioaktif dari mineral ikutan radioaktif. Pada periode 2026–2027, penelitian difokuskan pada karakterisasi bahan baku, kajian awal proses ekstraksi dan pemisahan unsur radioaktif, serta pengembangan komposisi awal beton dan geopolimer untuk aplikasi proteksi radiasi.",
+      "Pada periode 2028–2029, penelitian diarahkan pada pengujian kemampuan atenuasi radiasi dan sifat mekanik material alternatif, serta evaluasi dan optimasi proses ekstraksi logam bernilai ekonomi dan unsur radioaktif. Kegiatan penelitian juga mencakup optimasi komposisi beton berbasis fly ash, steel slag, dan geopolimer, serta evaluasi efisiensi proses, pengelolaan residu, dan aspek keselamatan untuk mendukung pengembangan teknologi yang berkelanjutan.",
+      "Pada periode 2030–2031, penelitian difokuskan pada validasi kinerja material perisai radiasi melalui simulasi dan pengujian eksperimental, pengembangan purwarupa, serta integrasi proses ekstraksi dan pengolahan limbah radioaktif. Tahap akhir diarahkan pada demonstrasi dan penerapan awal material alternatif untuk proteksi radiasi di fasilitas medis maupun nuklir, serta penguatan kerja sama dengan mitra industri dan institusi terkait. Capaian yang ditargetkan meliputi purwarupa material perisai radiasi tervalidasi, proses ekstraksi yang teroptimasi, serta publikasi ilmiah dan potensi hak kekayaan intelektual."
+     ],
+     "peta_gambar": "proses-nuklir-ru02-limbah-proteksi.jpg",
+     "peta_caption": "Gambar 2.16. Peta Jalan Penelitian Pengolahan Limbah Radioaktif dan Material Alternatif untuk Proteksi Radiasi"
+    },
+    {
+     "no": 3,
+     "judul": "Material MOF (Metal–Organic Framework) untuk adsorpsi limbah radioaktif",
+     "penanggung_jawab": [
+      {
+       "slug": "ester-wijayanti",
+       "nama": "Ester Wijayanti",
+       "url": "/ester-wijayanti/"
+      },
+      {
+       "slug": "susetyo-hario-putero",
+       "nama": "Susetyo Hario Putero",
+       "url": "/susetyo-hario-putero/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian material Metal–Organic Framework (MOF) untuk adsorpsi limbah radioaktif diarahkan pada pengembangan material adsorben yang memiliki kapasitas dan selektivitas tinggi dalam mengikat radionuklida dari limbah radioaktif. Pada periode 2022–2026, penelitian difokuskan pada kajian sintesis dan karakterisasi berbagai jenis MOF, meliputi pengembangan metode sintesis, optimasi parameter sintesis, serta karakterisasi struktur, morfologi, luas permukaan, dan sifat fisikokimia material. Tahap ini ditujukan untuk memperoleh kandidat MOF yang potensial untuk aplikasi pengolahan limbah radioaktif.",
+      "Pada periode 2026–2029, penelitian diarahkan pada pengujian kemampuan adsorpsi material MOF melalui tahapan cold test menggunakan larutan simulasi nonradioaktif dan hot test menggunakan radioisotop atau limbah radioaktif aktual. Pengujian mencakup evaluasi kapasitas dan selektivitas adsorpsi, optimasi kondisi operasi, kinetika adsorpsi, serta stabilitas dan ketahanan material terhadap radiasi. Hasil pengujian digunakan untuk menentukan formulasi dan kondisi operasi yang optimum sebagai dasar pengembangan teknologi adsorpsi limbah radioaktif.",
+      "Pada periode 2029–2031, penelitian difokuskan pada hilirisasi awal material MOF melalui pengembangan purwarupa adsorben, peningkatan skala proses, serta validasi kinerja pada kondisi yang relevan dengan pengolahan limbah radioaktif. Kegiatan ini mencakup kajian kelayakan teknis, aspek keselamatan, keekonomian, serta peluang penerapan bersama mitra. Capaian yang ditargetkan pada tahun 2031 adalah tersedianya purwarupa material MOF yang tervalidasi dan memiliki potensi untuk diterapkan dalam sistem pengolahan limbah radioaktif, disertai publikasi ilmiah dan pengembangan hak kekayaan intelektual. Tahapan pengembangannya disajikan pada Gambar 2.17."
+     ],
+     "peta_gambar": "proses-nuklir-ru03-material-mof.jpg",
+     "peta_caption": "Gambar 2.17. Peta Jalan Penelitian Material MOF untuk Adsorpsi Limbah Radioaktif"
+    },
+    {
+     "no": 4,
+     "judul": "Teknologi produksi radioisotop medis menggunakan reaktor AHR",
+     "penanggung_jawab": [
+      {
+       "slug": "andang-widi-harto",
+       "nama": "Andang Widi Harto",
+       "url": "/andang-widi-harto/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian unggulan teknologi produksi radioisotop medis menggunakan reaktor Aqueous Homogeneous Reactor (AHR) diarahkan pada pengembangan sistem produksi radioisotop dan radiofarmaka yang selamat, aman, dan mendukung kemandirian teknologi nuklir medis. Pada periode 2026–2028, penelitian difokuskan pada pengembangan desain sistem neutronik dan keselamatan reaktor AHR, perancangan sistem ekstraksi molibdenum (Mo) dan pengelolaan off-gas, serta pembuatan purwarupa nonradioaktif (cold prototype). Tahap ini juga mencakup simulasi sistem reaktor AHR untuk mengevaluasi karakteristik operasi dan potensi produksi radioisotop sebagai dasar pengembangan sistem yang terintegrasi.",
+      "Pada periode 2029–2031, penelitian diarahkan pada pengujian sistem ekstraksi menggunakan material nonradioaktif (cold test), pengembangan purwarupa reaktor berdaya nol (zero-power prototype), serta pengujian sistem secara terintegrasi menuju operasi daya penuh (full-power operation) untuk produksi radioisotop dan radiofarmaka. Pengembangan dilakukan secara bertahap dengan mempertimbangkan aspek keselamatan, keamanan, persyaratan regulasi, dan kesiapan teknologi. Capaian yang ditargetkan pada tahun 2031 adalah terwujudnya sistem produksi radioisotop medis berbasis reaktor AHR yang telah melalui tahapan pengujian dan validasi, serta memiliki kesiapan untuk dikembangkan menuju penerapan dan produksi radioisotop medis. Tahapan pengembangannya disajikan pada Gambar 2.18."
+     ],
+     "peta_gambar": "proses-nuklir-ru04-radioisotop-ahr.jpg",
+     "peta_caption": "Gambar 2.18. Peta Jalan Penelitian Teknologi Produksi Radioisotop Medis Menggunakan Reaktor AHR",
+     "riset": [
+      "Criticality Analysis of Subcritical Aqueous Homogeneous Assembly for Mo-99 production, PT INUKI, 2015–2016",
+      "Neutronic Analysis of Aqueous Homogeneous Reactor for Mo-99 Production, PT Ensterna Indonesia, 2017"
+     ],
+     "publikasi": [
+      {
+       "sitasi": "Andang Widi Harto, Kusnanto, Alexander Agung, Diva Jati Kanaya, M. Yayan Adi Putra, Dynamic modeling and simulation of the GAMA-AHR, Nuclear Engineering and Design, Volume 438, July 2025, 114085, https://doi.org/10.1016/j.nucengdes.2025.114085",
+       "doi": "10.1016/j.nucengdes.2025.114085"
+      },
+      {
+       "sitasi": "Andang Widi Harto, Alexander Agung, M. Yayan Adi Putra, Rayhan Alghiffari Azizi, R. Andika Putra Dwijayanto, 2024, Neutronic characteristics of the GAMA aqueous homogeneous reactor (GAMA-AHR, Nuclear Engineering and Design, 424. 113311, https://doi.org/10.1016/j.nucengdes.2024.113311",
+       "doi": "10.1016/j.nucengdes.2024.113311"
+      },
+      {
+       "sitasi": "Andang Widi Harto, Agus Budhie Wijatnaa, Nunung Prabaningrum, Alexander Agung, Kusnanto, M. Yayan Adi Putra, Nuha Amiratul Afifah, Qosam Imaduddin, Estimation of the 99Mo production capacity and radioactive waste of the GAMA-AHR conceptual design, Annals of Nuclear Energy, Vol. 239, 112603, 2026, https://doi.org/10.1016/j.anucene.2026.112603",
+       "doi": "10.1016/j.anucene.2026.112603"
+      },
+      {
+       "sitasi": "Kusnanto , Andang Widi Harto, Nuha Amiratul Afifah, M. Yayan Adi Putra, Gaseous radioactive wastes treatment system of GAMA-AHR, Applied Radiation and Isotopes, Vol. 234, 112644, 2026, https://doi.org/10.1016/j.apradiso.2026.112644",
+       "doi": "10.1016/j.apradiso.2026.112644"
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "judul": "Mikrodosimetri untuk Terapi Partikel",
+     "penanggung_jawab": [
+      {
+       "slug": "m-arif-efendi",
+       "nama": "M. Arif Efendi",
+       "url": "/m-arif-efendi/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian unggulan Mikrodosimetri untuk Terapi Partikel diarahkan pada pengembangan teknologi pengukuran distribusi energi radiasi pada skala mikroskopis untuk mendukung peningkatan akurasi dosimetri dan efektivitas terapi partikel, khususnya terapi proton dan ion berat. Pada tahun 2026, penelitian difokuskan pada pengembangan model dan simulasi mikrodosimeter menggunakan metode Monte Carlo untuk mengevaluasi karakteristik respons detektor terhadap berbagai jenis radiasi. Selanjutnya, pada tahun 2027, dilakukan pengujian eksperimental mikrodosimeter di fasilitas Heavy Ion Medical Accelerator in Chiba (HIMAC), QST Jepang, untuk memperoleh data pengukuran dan memvalidasi hasil simulasi. Pada tahun 2028, penelitian diarahkan pada penyiapan laboratorium spektroskopi di Departemen Teknik Nuklir dan Teknik Fisika UGM, termasuk pengembangan infrastruktur pengukuran dan analisis mikrodosimetri.",
+      "Pada periode 2029–2030, penelitian difokuskan pada implementasi mikrodosimeter di UGM, integrasi perangkat pengukuran, serta pengujian dan evaluasi kinerja sistem mikrodosimetri. Pengembangan selanjutnya diarahkan pada penguatan kapasitas penelitian dan layanan Quality Assurance (QA) serta commissioning dalam bidang Relative Biological Effectiveness (RBE) untuk aplikasi terapi proton dan partikel berat. Capaian yang ditargetkan pada tahun 2030 adalah tersedianya sistem mikrodosimetri yang telah diuji dan dapat menjadi landasan pengembangan pusat penelitian dan layanan QA serta commissioning berbasis RBE untuk mendukung pengembangan fasilitas terapi partikel di Indonesia dan kawasan Asia Tenggara. Tahapan pengembangannya disajikan pada Gambar 2.19."
+     ],
+     "peta_gambar": "proses-nuklir-ru05-mikrodosimetri.jpg",
+     "peta_caption": "Gambar 2.19. Peta Jalan Penelitian Mikrodosimetri untuk Terapi Partikel"
+    },
+    {
+     "no": 6,
+     "judul": "Dosimetri dan Proteksi Radiasi di Radiodiagnostik, Radioterapi, dan Kedokteran Nuklir",
+     "penanggung_jawab": [
+      {
+       "slug": "fitrotun-aliyah",
+       "nama": "Fitrotun Aliyah",
+       "url": "/fitrotun-aliyah/"
+      },
+      {
+       "slug": "sita-gandes-pinasti",
+       "nama": "Sita Gandes Pinasti",
+       "url": "/sita-gandes-pinasti/"
+      }
+     ],
+     "deskripsi": [
+      "Penelitian unggulan Dosimetri dan Proteksi Radiasi di Radiodiagnostik, Radioterapi, dan Kedokteran Nuklir dikembangkan melalui dua fokus penelitian utama, yaitu dosimetri dan proteksi radiasi. Pada periode 2026–2028, penelitian dosimetri diarahkan pada pengembangan dan optimasi metode perhitungan dosis internal maupun eksternal menggunakan pendekatan analitis dan simulasi berbasis Monte Carlo serta Open3D Dose. Sementara itu, penelitian proteksi radiasi difokuskan pada simulasi dan optimasi desain perisai radiasi (shielding) untuk fasilitas radiodiagnostik, radioterapi, dan kedokteran nuklir menggunakan berbagai material alternatif, seperti beton berbasis fly ash, steel slag, geopolimer, serta konfigurasi multilayer shielding. Tahap ini diakhiri dengan validasi hasil simulasi melalui data klinis, pengukuran lapangan, dan pengujian eksperimental material.",
+      "Pada periode 2029–2031, penelitian dosimetri diarahkan pada pengembangan metodologi lanjutan, khususnya pemodelan biokinetik, dosimetri organ, serta evaluasi distribusi dosis pada radioterapi konvensional dan terapi partikel. Secara paralel, penelitian proteksi radiasi difokuskan pada pengembangan dan optimasi desain shielding untuk teknologi radioterapi lanjutan, termasuk proton therapy, carbon-ion therapy, dan Boron Neutron Capture Therapy (BNCT), dengan mempertimbangkan karakteristik radiasi sekunder dan efektivitas sistem multilayer shielding. Pengembangan selanjutnya mencakup integrasi metode, uji penerapan bersama fasilitas mitra, serta penyusunan panduan teknis dan perangkat lunak bantu dosimetri maupun optimasi desain proteksi radiasi. Capaian yang ditargetkan pada tahun 2031 adalah tersedianya metode dosimetri dan rekomendasi desain perisai radiasi yang tervalidasi untuk mendukung keselamatan dan pengembangan fasilitas pelayanan kesehatan. Tahapan pengembangannya disajikan pada Gambar 2.20."
+     ],
+     "peta_gambar": "proses-nuklir-ru06-dosimetri-proteksi.jpg",
+     "peta_caption": "Gambar 2.20. Peta Jalan Penelitian Dosimetri dan Proteksi Radiasi di Radiodiagnostik, Radioterapi, dan Kedokteran Nuklir"
+    }
+   ]
+  },
+  "multifisika": {
+   "kode": "multifisika",
+   "sub_kbk": [
+    "Material Maju",
+    "Fisika Bangunan"
+   ],
+   "jumlah_dosen": 7,
+   "peta_jalan": {
+    "intro": [
+     "Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Multifisika 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap bidang keilmuan. Secara umum, penelitian KBK Multifisika bergerak dari kajian teoretis, simulasi, dan karakterisasi material, ke pengujian skala laboratorium dan fabrikasi, lalu ke pengembangan dan pengujian lapangan, hingga integrasi pada bangunan dan kebutuhan industri.",
+     "Penelitian pada Sub-KBK Material Maju diarahkan pada penguatan rekayasa dan karakterisasi material fungsional. Cakupannya meliputi fabrikasi dan karakterisasi metamaterial pada rentang gelombang mikro hingga terahertz beserta pengembangan teknik fabrikasi berbasis 3D printing, konversi dioda Schottky menjadi detektor radiasi hingga pengujian lapangan dan pemantauan kestabilan keluarannya, pengembangan kayu transparan termokromik untuk pendinginan pasif yang terintegrasi dengan sistem manajemen bangunan, sintesis material energi dan material optik, serta karakterisasi mekanik dan akustik material pelepah buluh bambu untuk konservasi dan industri instrumen musik."
+    ],
+    "gambar": "multifisika-utama.jpg",
+    "caption": "Gambar 2.31. Peta Jalan Penelitian KBK Multifisika 2026–2031"
+   },
+   "riset_unggulan": [
+    {
+     "no": 1,
+     "judul": "Bangunan dan Kawasan Nir Emisi Karbon",
+     "penanggung_jawab": [],
+     "deskripsi": [
+      "Sektor bangunan menyumbang konsumsi energi dan emisi gas rumah kaca yang besar, sehingga transisi menuju bangunan nir emisi karbon memerlukan pendekatan yang memadukan desain pasif, konservasi energi, dan pemanfaatan energi terbarukan. Penelitian ini dikembangkan melalui grup riset di lingkungan Fakultas Teknik, Integrated Smart and Green Building (Insgreeb), dan pusat kajian kolaborasi lintas fakultas, Center of Development of Smart and Green Building (CeDSGreeB), dengan rekam jejak pada pengembangan bangunan nir emisi karbon (ViriyaENB Grant) serta konservasi energi pada bangunan dan kawasan.",
+      "Pengembangannya diarahkan pada perhitungan kebutuhan energi dan siklus material bangunan, pemanfaatan dinding dan atap untuk mengurangi beban pendinginan dan menambang energi terbarukan, integrasi sistem interkoneksi dan stand-alone dengan penyimpanan dan energi hibrida pada bangunan dan kawasan, serta pengolahan dan pemanfaatan sampah pada kawasan hijau. Pada akhir periode, penelitian diarahkan pada integrasi bangunan dan kawasan nir emisi karbon serta uji komersialisasi perangkat bersama industri properti. Tahapan pengembangannya disajikan pada Gambar 2.32."
+     ],
+     "peta_gambar": "multifisika-ru01-bangunan-nir-emisi.jpg",
+     "peta_caption": "Gambar 2.32. Peta Jalan Penelitian Bangunan dan Kawasan Nir Emisi Karbon"
+    },
+    {
+     "no": 2,
+     "judul": "Rekayasa Akustika untuk Berbagai Terapan",
+     "penanggung_jawab": [],
+     "deskripsi": [
+      "Lingkungan akustik memengaruhi kenyamanan dan kesehatan manusia serta keberlangsungan ekosistem buatan. Penelitian ini mengembangkan platform bioakustik dan soundscape yang berawal dari pemantauan ekosistem buatan, antara lain pada perkebunan kelapa sawit (Katalis BIMA dan Riset BPPKS), dan kini dikembangkan bersama mitra startup PT Covwatch Karya Nusantara (PT. CKN) dengan produk recording device untuk outdoor measurement, Bioacoustic. Penerapan hingga saat ini dilakukan pada hutan buatan Wanagama serta mendukung konservasi hutan produksi di Kalimantan di bawah tata kelola Inhutani.",
+      "Pengembangannya diarahkan pada karakterisasi soundscape lingkungan urban di Indonesia, teknik uji kualitas akustik ruang dan lingkungan berbasis soundscape, serta penerapan bioakustik dan soundscape untuk lingkungan buatan melalui Konsorsium \"Nyanyian Alam\". Luaran yang ditargetkan meliputi metode uji, platform pemantauan, dan produk yang siap diterapkan bersama mitra.",
+      "Pada rumpun yang sama dikembangkan bilik wicara untuk self-check pasien TB dalam tahapan hilirisasi purwarupa dengan beberapa skema pendanaan DIKTI, serta Fit2Work untuk pemantauan kebugaran pekerja berbasis data wicara, yang dihilirisasi bersama Telkom melalui skema Kedaireka. Tahapan pengembangannya disajikan pada Gambar 2.33."
+     ],
+     "peta_gambar": "multifisika-ru02-rekayasa-akustika.jpg",
+     "peta_caption": "Gambar 2.33. Peta Jalan Penelitian Rekayasa Akustika untuk Berbagai Terapan"
+    },
+    {
+     "no": 3,
+     "judul": "Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan",
+     "penanggung_jawab": [],
+     "deskripsi": [
+      "Beban pendinginan merupakan porsi terbesar konsumsi energi bangunan di daerah tropis. Penelitian ini mengembangkan kayu transparan termokromik sebagai komponen pendinginan pasif yang mampu mengatur transmisi cahaya dan panas sesuai dengan suhu lingkungan, dengan rekam jejak pada karakterisasi termal dan akustik kayu transparan sebagai komponen bangunan.",
+      "Pengembangannya diarahkan pada pengujian pada bangunan uji disertai analisis life-cycle cost, fabrikasi bingkai dan komponen pendukung fasad, integrasi dengan sistem manajemen bangunan, hingga pengembangan sistem kayu transparan termokromik sebagai komponen bangunan pintar. Riset ini menjadi titik temu kedua Sub-KBK karena memadukan rekayasa material optik dengan kinerja termal dan energi bangunan. Tahapan pengembangannya disajikan pada Gambar 2.34."
+     ],
+     "peta_gambar": "multifisika-ru03-kayu-transparan.jpg",
+     "peta_caption": "Gambar 2.34. Peta Jalan Penelitian Kayu Transparan Termokromik untuk Pendinginan Pasif Bangunan"
+    },
+    {
+     "no": 4,
+     "judul": "Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia",
+     "penanggung_jawab": [],
+     "deskripsi": [
+      "Banyak instrumen musik dan benda budaya tradisional Indonesia terancam punah karena makin sedikitnya pemain, perajin, dan pengetahuan tentang cara kerjanya. Penelitian ini mengkaji instrumen musik dan benda budaya sebagai sistem fisis melalui pengukuran dan pemodelan getaran serta gelombang, dengan fokus utama pada bundengan dari Wonosobo, yang dibuat dari anyaman bambu berlapis pelepah buluh bambu (slumpring) dan mampu meniru bunyi gamelan. Kajian sebelumnya menunjukkan bahwa kualitas bunyi bundengan sangat ditentukan oleh sifat higromorfik slumpring, sehingga bundengan berbunyi lebih baik ketika dibasahi.",
+      "Pengembangannya diarahkan pada karakterisasi mekanik dan akustik slumpring, kajian getaran senar dan anyaman kowangan, pemanfaatan teknologi 3D printing, serta pengembangan material instrumen musik untuk konservasi dan kebutuhan industri. Riset ini menghubungkan keilmuan material dengan pelestarian budaya melalui kolaborasi lintas disiplin antara rekayasa dan kajian seni. Tahapan pengembangannya disajikan pada Gambar 2.35."
+     ],
+     "peta_gambar": "multifisika-ru04-fisika-konservasi.jpg",
+     "peta_caption": "Gambar 2.35. Peta Jalan Penelitian Fisika Konservasi Instrumen Musik dan Benda Budaya Indonesia"
+    }
+   ]
+  },
+  "instrumentasi": {
+   "kode": "instrumentasi",
+   "sub_kbk": [
+    "Sistem Instrumentasi",
+    "Otomasi Proses",
+    "Sistem Cerdas dan Tertanam"
+   ],
+   "jumlah_dosen": 10,
+   "peta_jalan": {
+    "intro": [
+     "Mengacu pada matriks derivasi tersebut, Peta Jalan Penelitian KBK Instrumentasi 2026–2031 disusun dengan fokus utama pada penguatan bidang keilmuan dosen. Penyusunannya didasarkan pada sintesis rekam jejak, penelitian yang sedang berjalan, rencana pengembangan, serta target capaian setiap bidang keilmuan.",
+     "Penelitian pada Sub-KBK Sistem Cerdas dan Tertanam diarahkan pada penguatan teknologi dasar instrumentasi, khususnya sensor, sistem tertanam, komunikasi nirkabel, dan kecerdasan artifisial, serta integrasi teknologi tersebut dalam sistem cerdas pada berbagai bidang aplikasi."
+    ],
+    "gambar": "instrumentasi-utama.jpg",
+    "caption": "Gambar 2.21. Peta Jalan Penelitian KBK Instrumentasi 2026–2031"
+   },
+   "riset_unggulan": [
+    {
+     "no": 1,
+     "judul": "Instrumentasi Lingkungan",
+     "penanggung_jawab": [
+      {
+       "slug": "faridah",
+       "nama": "Faridah",
+       "url": "/faridah/"
+      }
+     ],
+     "deskripsi": [
+      "Berbagai permasalahan lingkungan, seperti pencemaran udara dan air, pengelolaan sampah, ketidakpastian cuaca, banjir, dan paparan radiasi, memerlukan dukungan teknologi instrumentasi untuk pemantauan, deteksi dini, dan pengambilan keputusan. Karena itu, instrumentasi yang andal, terjangkau, dan mudah dioperasikan menjadi penting. Sejak 2018, berbagai prototipe instrumentasi lingkungan telah dikembangkan, antara lain sistem pemantauan cuaca, kualitas udara dan air, pengelolaan sampah, emisi gas, kebencanaan, dan kondisi lingkungan binaan, serta deteksi kebocoran jaringan perpipaan.",
+      "Peta jalan penelitian (Gambar 2.22) diawali pada periode 2018–2025 dengan pengembangan berbagai prototipe instrumentasi lingkungan. Periode 2026–2027 difokuskan pada penyempurnaan prototipe, peningkatan keandalan perangkat, dan pengembangan teknologi siap terap sesuai kebutuhan masyarakat dan industri. Periode 2028–2029 diarahkan pada integrasi sistem, implementasi teknologi, validasi kinerja pada lingkungan operasional, serta evaluasi manfaat dan dampak penerapan. Periode 2030–2031 berfokus pada standardisasi produk, efisiensi biaya produksi, dan pengembangan model bisnis, serta perluasan hilirisasi dan komersialisasi melalui kemitraan dengan masyarakat, pemerintah, dan industri."
+     ],
+     "peta_gambar": "instrumentasi-ru01-lingkungan.jpg",
+     "peta_caption": "Gambar 2.22. Peta Jalan Penelitian Instrumentasi Lingkungan"
+    },
+    {
+     "no": 2,
+     "judul": "Building Energy Management System (BEMS) Berbasis Soft Sensor dan AI",
+     "penanggung_jawab": [
+      {
+       "slug": "faridah",
+       "nama": "Faridah",
+       "url": "/faridah/"
+      }
+     ],
+     "deskripsi": [
+      "Bangunan merupakan salah satu penyumbang emisi gas rumah kaca yang signifikan, terutama akibat konsumsi energi untuk memenuhi kenyamanan termal dan visual penghuni. Upaya menuju Zero Energy Building memerlukan Building Energy Management System (BEMS) yang mampu memantau, memprediksi, dan mengoptimalkan konsumsi energi secara real-time. Namun, penerapan BEMS masih menghadapi tantangan berupa banyaknya sensor yang dibutuhkan, tingginya biaya instalasi, dan terbatasnya kemampuan prediktif.",
+      "Untuk menjawab tantangan tersebut, penelitian ini mengembangkan BEMS berbasis soft sensor dan Artificial Intelligence (AI) dengan mengintegrasikan tiga aspek utama, yaitu kondisi lingkungan dalam ruang, kenyamanan penghuni, dan konsumsi energi. Inovasi yang dikembangkan meliputi soft sensor untuk mengurangi kebutuhan sensor fisik, sensor kenyamanan berbasis sinyal fisiologis untuk pemantauan kenyamanan secara real-time, AI untuk pemodelan prediktif dan optimalisasi energi, serta Virtual Reality (VR) untuk visualisasi dan pemantauan bangunan secara interaktif. Tahapan pengembangannya disajikan pada Gambar 2.23.",
+      "Peta jalan penelitian BEMS diawali pada periode 2018–2022 dengan pengembangan perangkat dan metode pengukuran, optimalisasi penempatan sensor, dan komunikasi data untuk BEMS tropis. Periode 2023–2025 berfokus pada pengembangan soft sensor termal dan visual, AI, smart switch, smart controller, dan sensor kenyamanan berbasis sinyal fisiologis. Periode 2026–2027 diarahkan pada pengembangan BEMS berbasis soft sensor–AI, sistem manajemen energi cerdas, BEMS berbasis VR, dan hilirisasi teknologi. Periode 2028–2029 berfokus pada optimalisasi BEMS yang adaptif terhadap okupansi dan fleksibilitas fungsi ruang, serta integrasi sistem manajemen energi bangunan menuju Zero Energy Building (ZEB). Periode 2030–2031 diarahkan pada validasi dan standardisasi BEMS, peningkatan keandalan, interoperabilitas, dan skalabilitas, serta penguatan hilirisasi melalui perluasan penerapan, penyempurnaan produk, dan kemitraan industri."
+     ],
+     "peta_gambar": "instrumentasi-ru02-bems.jpg",
+     "peta_caption": "Gambar 2.23. Peta Jalan Penelitian BEMS Berbasis Soft Sensor dan AI",
+     "tim": [
+      {
+       "slug": "faridah",
+       "nama": "Faridah",
+       "gelar": "Prof., Ir., S.T., M.Sc., Dr.",
+       "url": "/faridah/"
+      },
+      {
+       "slug": "thomas-oka-pratama",
+       "nama": "Thomas Oka Pratama",
+       "gelar": "S.T., M.Eng., Dr.",
+       "url": "/thomas-oka-pratama/"
+      },
+      {
+       "slug": "yakub-fahim-luckyarno",
+       "nama": "Yakub Fahim Luckyarno",
+       "gelar": "S.T., M.Eng., Ph.D.",
+       "url": "/yakub-fahim-luckyarno/"
+      },
+      {
+       "slug": "sentagi-sesotya-utami",
+       "nama": "Sentagi Sesotya Utami",
+       "gelar": "S.T., M.Sc., Ph.D.",
+       "url": "/sentagi-sesotya-utami/"
+      },
+      {
+       "slug": "m-kholid-ridwan",
+       "nama": "M. Kholid Ridwan",
+       "gelar": "S.T., M.Sc., Dr.",
+       "url": "/m-kholid-ridwan/"
+      },
+      {
+       "slug": "rachmawan-budiarto",
+       "nama": "Rachmawan Budiarto",
+       "gelar": "S.T., M.T., Dr.",
+       "url": "/rachmawan-budiarto/"
+      },
+      {
+       "slug": "dwi-joko-suroso",
+       "nama": "Dwi Joko Suroso",
+       "gelar": "Ir., S.T., M.Eng., Dr. Eng.",
+       "url": "/dwi-joko-suroso/"
+      }
+     ],
+     "pendanaan": [
+      {
+       "periode": "2025 – 2027",
+       "judul": "Pengembangan Sistem Manajemen Energi Bangunan Near Zero-Energy Berbasis Teknologi Digital Twin-Virtual Reality dan Artificial Intelligence",
+       "sumber": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      },
+      {
+       "periode": "2025",
+       "judul": "Pengembangan Prototipe Kontrol Cerdas Pencahayaan Ruang berbasis Teknologi Soft Sensor untuk Sistem Managemen Energi Bangunan",
+       "sumber": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      },
+      {
+       "periode": "2024",
+       "judul": "Prototipe Sistem Monitoring dan Kontrol Multi-Parameter untuk Bangunan Hijau Berbasis Teknologi Cerdas",
+       "sumber": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      },
+      {
+       "periode": "2023 – 2024",
+       "judul": "Penerapan Teknologi Soft Sensor Pada Sistem Manajemen Performansi Indoor Environment Quality (IEQ) dan Hemat Energi Untuk Bangunan Tropis",
+       "sumber": "Kementerian Riset Teknologi Dan Pendidikan Tinggi"
+      },
+      {
+       "periode": "2021 – 2022",
+       "judul": "Sistem Pendukung Tata Kelola Lingkungan Sehat dalam Bangunan Hemat Energi di Iklim Tropis",
+       "sumber": "Kementerian Riset Teknologi Dan Pendidikan Tinggi"
+      },
+      {
+       "periode": "2018 – 2020",
+       "judul": "Pola Persebaran Kuantitatif Kenyamanan Huni Bangunan di Indonesia sebagai Respon Kondisi Geografis Wilayah",
+       "sumber": "Kementerian Riset Teknologi Dan Pendidikan Tinggi"
+      }
+     ],
+     "paten": [
+      {
+       "tahun": "2026",
+       "judul": "Sistem Evaluasi Kenyamanan Termal Lingkungan Ruang Huni Berbasis Kontrol Hierarkis dan Sinkronisasi Data",
+       "jenis": "Paten",
+       "nomor": "P00202003280"
+      },
+      {
+       "tahun": "2026",
+       "judul": "Sistem Monitor Bangunan Sehat Berbasis Kualitas Udara Dalam Ruangan, Kadar Karbon Dioksida, Volume Dan Arah Aliran Udara",
+       "jenis": "Paten",
+       "nomor": "IDP000101727"
+      },
+      {
+       "tahun": "2026",
+       "judul": "Antenna Omnidirectional Frekuensi Uhv 915-923 Mhz Gain Tinggi Sebagai Gerbang Komunikasi Data Darurat Kebencanaan Non-Provider Seluler",
+       "jenis": "Paten Sederhana",
+       "nomor": "IDS000012039"
+      },
+      {
+       "tahun": "2026",
+       "judul": "Antenna Directional Frekuensi Uhv 920 Mhz Gain Tinggi Sebagai Gerbang Komunikasi Data Darurat Kebencanaan Daerah Remote",
+       "jenis": "Paten Sederhana",
+       "nomor": "IDS000013234"
+      },
+      {
+       "tahun": "2026",
+       "judul": "Timbangan Sampah Digital IoT dengan Algoritma Cerdas untuk Pelacakan dan Pemilahan Limbah",
+       "jenis": "Paten Sederhana",
+       "nomor": "IDS000013246"
+      },
+      {
+       "tahun": "2025",
+       "judul": "Sistem Uji Kualitas Serat Alami Berbasis Uji Tarik dengan Rangkaian Strain Gauge",
+       "jenis": "Paten",
+       "nomor": "IDP000097695"
+      },
+      {
+       "tahun": "2023",
+       "judul": "Sistem Pemantau dan Pemetaan Intensitas Sumber Cahaya Natural untuk Tata Cahaya di Dalam Ruangan",
+       "jenis": "Paten Sederhana",
+       "nomor": "IDS000007336"
+      }
+     ],
+     "publikasi": [
+      {
+       "sitasi": "Faridah, F., Wijaya, D., Hadi, A. N., Pratama, T. O., Irhab, M. F., Ridwan, M. K., & Putra, S. S. Data-driven indoor thermal comfort monitoring system based on soft sensors in the tropics. Science and Technology for the Built Environment, 32(10), 1417–1435, 2026.",
+       "doi": "10.1080/23744731.2026.2707451"
+      },
+      {
+       "sitasi": "Faridah, F., Wijaya, D.D., Hadi, A.N., Alexander, M.I., Pratama, T.O., Luckyarno, Y.F., Budiarto, R., Sunarno, S., Azvi, M.K., & Prakasa, D.F. Adaptive daylight-linked lighting control system: Integrating spatial daylight factor and real-time sensing. Building Services Engineering Research & Technology, 47, 795 – 819, 2026. DOI:10.1177/01436244261463526",
+       "doi": "10.1177/01436244261463526"
+      },
+      {
+       "sitasi": "Sari H.K., Faridah, Wibirama S., Sunarno, Suroso D.J. PPG-ECG Validation of a 25 Hz Board-Level Photoplethysmography Sensor for Future Thermal Comfort Experiments Under Resting Low-Motion Conditions, Journal Europeen des Systemes Automatises, 59 (6), pp. 1811 - 1821, 2026.DOI: 10.18280/jesa.590625",
+       "doi": "10.18280/jesa.590625"
+      },
+      {
+       "sitasi": "Setiawan, F., Faridah, Budiarto, R., Pratama, T.O., Wijaya, R., Prakoso, A.B. (2026). Enhancing Zero-Energy Building Performance Through IoT-Based Renewable Energy Monitoring: A Quantitative Analysis. In: Mendonça, P., Wang, Y. (eds) Innovation in Green Building and Infrastructure. ICoGB 2024. Sustainable Civil Infrastructures. Springer, Cham.",
+       "doi": "10.1007/978-3-032-14648-9_36"
+      },
+      {
+       "sitasi": "Sobirin, I. et al. (2026). Design and Construction of Measurement Device for Ventilation Rate and Airflow Direction in Living Space. In: Mendonça, P., Wang, Y. (eds) Innovation in Green Building and Infrastructure. ICoGB 2024. Sustainable Civil Infrastructures. Springer, Cham.",
+       "doi": "10.1007/978-3-032-14648-9_35"
+      },
+      {
+       "sitasi": "Faridah, Utami S.S., Wijaya D.D.A., Yanti R.J., Putra W.S., Adrian B.. \"An indoor airflow distribution predictor using machine learning for a real-time healthy Building monitoring system in the tropics\", Building Services Engineering Research and Technology, 45(3), pp. 293 – 315, 2024. DOI: 10.1177/01436244241231354.",
+       "doi": "10.1177/01436244241231354"
+      },
+      {
+       "sitasi": "Faridah, Utami S.S., Yanti R.J., Sunarno, Nurjani E., Wijaya R.. \"Optimal thermal sensors placement based on indoor thermal environment characterization by using CFD model\", Journal of Applied Engineering Science, 19(3), pp. 628 – 641, 2021. DOI: 10.5937/jaes0-28985.",
+       "doi": "10.5937/jaes0-28985"
+      },
+      {
+       "sitasi": "Faridah, Waruwu M.M., Wijayanto T., Budiarto R., Pratama R.C., Prayogi S.E., Nadiya N.M., Yanti R.J.. \"Feasibility study to detect occupant thermal sensation using a low-cost thermal camera for indoor environments in Indonesia\", Building Services Engineering Research and Technology, 42(4), pp. 389 – 404, 2021. DOI: 10.1177/0143624421994015.",
+       "doi": "10.1177/0143624421994015"
+      },
+      {
+       "sitasi": "Pratama R., Faridah, Achmad B., Avoressi D.D., Waruwu M.M., Luckyarno Y.F.. \"Personal thermal comfort prediction based on EEG signal\", Journal of Engineering Science and Technology, 16(6), pp. 4582 – 4599, 2021.",
+       "doi": ""
+      },
+      {
+       "sitasi": "Faridah, Sunarno, Utami S.S., Nurjani E., Hanif M.I., Waruwu M.M., Wijaya R.. \"Optimisation of the data point configurations in a Building environmental monitoring system\", International Journal of Communication Networks and Distributed Systems, 27(3), pp. 259 – 281, 2021. DOI: 10.1504/IJCNDS.2021.118121.",
+       "doi": "10.1504/IJCNDS.2021.118121"
+      },
+      {
+       "sitasi": "Yanti R.J., Faridah, Mustika I.W., Ariananda D.D., Utami S.S.. \"Analysis of Gaussian process to predict thermal sensor placement for controlling energy consumption on the educational Building\", AIP Conference Proceedings, 2020. DOI: 10.1063/5.0000923.",
+       "doi": "10.1063/5.0000923"
+      },
+      {
+       "sitasi": "Kurniawan I., Faridah, Utami S.S.. \"Characterizing of climate chamber thermal environment using the CFD simulation method using IES VE\", AIP Conference Proceedings, 2020. DOI: 10.1063/5.0000924.",
+       "doi": "10.1063/5.0000924"
+      },
+      {
+       "sitasi": "Hidayat I., Faridah, Utami S.S.. \"Activity Based Smart Lighting Control for Energy Efficient Building by Neural Network Model\", E3S Web of Conferences, 2018. DOI: 10.1051/e3sconf/20184301017.",
+       "doi": "10.1051/e3sconf/20184301017"
+      },
+      {
+       "sitasi": "Utami S.S.., Faridah, Azizi N.A., Kencanawati E., Tanjung M.A., Achmad B.. \"Energy Monitoring System for Existing Buildings in Indonesia\", E3S Web of Conferences, 2018. DOI: 10.1051/e3sconf/20184201003.",
+       "doi": "10.1051/e3sconf/20184201003"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "judul": "Sistem Peringatan Dini Gempa Bumi Berbasis Gas Radon dan Muka Air Tanah",
+     "penanggung_jawab": [
+      {
+       "slug": "thomas-oka-pratama",
+       "nama": "Thomas Oka Pratama",
+       "url": "/thomas-oka-pratama/"
+      }
+     ],
+     "deskripsi": [
+      "Indonesia berada pada pertemuan tiga lempeng tektonik utama, yaitu Eurasia, Indo-Australia, dan Pasifik, sehingga gempa bumi merusak terjadi berulang di banyak wilayah. Sistem peringatan dini gempa bumi (Earthquake Early Warning System, EEWS) seismik konvensional bekerja setelah gempa terjadi sehingga waktu peringatan hanya beberapa detik hingga puluhan detik. Pendekatan prekursor berbasis pemantauan fluktuasi gas radon (Rn-222) dan perubahan muka air tanah (groundwater level, GWL) menawarkan jendela peringatan jauh lebih awal.",
+      "Sejak 2014, KBK Instrumentasi telah mengembangkan sistem telemonitoring GWL dan radon berbasis Internet of Things (IoT) yang kini terpasang di 20 lokasi di Indonesia. Hasil penelitian menunjukkan anomali radon muncul rata-rata 2–3 hari sebelum gempa M > 4,5 dengan galat prediksi magnitudo sekitar 0,3. Pada studi kasus gempa Mw 7,7 Flores (2026), stasiun Kupang menghasilkan presisi 97%, sensitivitas 74%, dan rerata lead time 2,62 hari.",
+      "Pengembangan 2026–2031 diarahkan pada penguatan stasiun telemonitoring multi-parameter (sensor radon, GWL, dan meteorologi dengan jalur komunikasi cadangan), perluasan jaringan di zona sesar aktif dan megathrust, pengembangan algoritma terpadu multi-stasiun berbasis machine learning untuk prediksi waktu, magnitudo, dan episentrum, serta integrasi dasbor dan SOP ke BPBD dan BNPB menuju hilirisasi jaringan nasional (rencana 76 titik BNPB)."
+     ],
+     "peta_gambar": "instrumentasi-ru03-eews-gempa.jpg",
+     "peta_caption": "Gambar 2.24. Peta Jalan Penelitian Sistem Peringatan Dini Gempa Bumi Berbasis Gas Radon dan Muka Air Tanah",
+     "publikasi": [
+      {
+       "sitasi": "Monte Carlo Aggregating Method for Radon Precursor-Based Earthquake Parameter Prediction in Java, Indonesia",
+       "doi": ""
+      },
+      {
+       "sitasi": "Grindulu fault cloud radon data for earthquake magnitude prediction using machine learning",
+       "doi": ""
+      },
+      {
+       "sitasi": "Application of continuous radon gas concentration telemonitoring for predictive seismic hazard assessment in Manado, Indonesia",
+       "doi": ""
+      },
+      {
+       "sitasi": "Earthquake magnitude prediction in Indonesia using a supervised method based on cloud radon data",
+       "doi": ""
+      },
+      {
+       "sitasi": "Earthquake magnitude prediction based on radon cloud data near Grindulu fault, Indonesia using the statistical method",
+       "doi": ""
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "judul": "Sistem Sensor Berbasis Teknologi Nirkabel",
+     "penanggung_jawab": [
+      {
+       "slug": "dwi-joko-suroso",
+       "nama": "Dwi Joko Suroso",
+       "url": "/dwi-joko-suroso/"
+      }
+     ],
+     "deskripsi": [
+      "Teknologi penginderaan modern semakin menitikberatkan pada sensor yang tidak merusak, tidak bersentuhan (non-kontak), serta tahan lama dan stabil. Salah satu cabangnya adalah penginderaan berbasis teknologi nirkabel (wireless sensing). Dalam KBK Instrumentasi, Wi-Fi sensing menjadi salah satu topik penelitian yang berkembang dan diarahkan pada penerapan dalam sistem bangunan cerdas. Penelitian saat ini dan beberapa tahun ke depan berfokus pada Wi-Fi sensing untuk deteksi, lokalisasi, dan pengenalan aktivitas penghuni di dalam gedung. Tahapan pengembangannya disajikan pada Gambar 2.25.",
+      "Riset diawali pada 2023 dengan pengembangan wireless sensing, khususnya Wi-Fi sensing, basis data fingerprint kecil dengan deep generative model, dan penyempurnaan algoritma min-max untuk lokalisasi multitarget. Pada 2024–2025 penelitian beralih ke device-free localization berbasis ensemble, kemudian ke multi-sensing, deep learning, dan optimasi, dengan luaran berupa publikasi bereputasi. Periode 2026–2027 diarahkan pada deep fusion network untuk pemantauan lansia di rumah serta multi-sensing dan bio-inspired algorithm. Pada 2028–2029 penelitian bergerak ke integrated sensing and communication dan implementasi lokalisasi langsung (live localization) pada smart building, dengan studi kasus di DTNTF UGM. Periode 2030–2031 difokuskan pada validasi lintas gedung dan lingkungan multilantai, peningkatan ketahanan terhadap interferensi, serta hilirisasi berupa paket sistem lokalisasi, perluasan kemitraan internasional dan industri, dan pedoman penerapan serta HKI."
+     ],
+     "peta_gambar": "instrumentasi-ru04-sensor-nirkabel.jpg",
+     "peta_caption": "Gambar 2.25. Peta Jalan Penelitian Sistem Sensor Berbasis Teknologi Nirkabel"
+    },
+    {
+     "no": 5,
+     "judul": "Sistem Manajemen Baterai",
+     "penanggung_jawab": [
+      {
+       "slug": "agus-arif",
+       "nama": "Agus Arif",
+       "url": "/agus-arif/"
+      }
+     ],
+     "deskripsi": [
+      "Perkembangan kendaraan listrik dan sistem penyimpanan energi memerlukan sistem manajemen baterai (Battery Management System, BMS) yang mampu menjamin keandalan, keselamatan, dan kinerja baterai selama pengoperasian. Penelitian ini diarahkan pada pengembangan metode karakterisasi, pemodelan, dan estimasi kondisi baterai, khususnya State of Charge (SoC) dan State of Health (SoH), serta integrasinya dengan sistem pemantauan baterai. Pengembangan penelitian telah dirintis sejak 2023 melalui penguatan kompetensi dosen dan penelitian mahasiswa pada jenjang sarjana dan magister, dengan memanfaatkan data eksperimental sel dan paket baterai serta dataset baterai NASA. Penelitian ini ditargetkan menghasilkan purwarupa BMS yang andal dan mendukung penerapan teknologi kendaraan listrik, sekaligus membangun kelompok riset BMS yang berkelanjutan.",
+      "Peta jalan penelitian sebagaimana disajikan pada Gambar 2.26 diawali pada periode 2023–2025 dengan perintisan bidang keilmuan dan pengembangan fondasi penelitian BMS. Periode 2026–2027 difokuskan pada karakterisasi sel baterai, pemodelan berbasis fisika dan rangkaian ekuivalen, pengembangan algoritma estimasi kondisi baterai, serta perangkat pengujian dan pengukuran. Periode 2028–2029 diarahkan pada integrasi sistem estimasi kondisi baterai, pemantauan suhu, dan akuisisi data, pengembangan purwarupa BMS, serta validasi dan demonstrasi pada paket baterai di lingkungan yang relevan. Periode 2030–2031 berfokus pada peningkatan keandalan dan keselamatan sistem, standardisasi dan penyempurnaan purwarupa, penerapan awal pada platform kendaraan listrik skala laboratorium, serta penguatan kemitraan dan kesiapan komersialisasi."
+     ],
+     "peta_gambar": "instrumentasi-ru05-baterai.jpg",
+     "peta_caption": "Gambar 2.26. Peta Jalan Penelitian Sistem Manajemen Baterai"
+    },
+    {
+     "no": 6,
+     "judul": "Pengembangan Sistem Otomasi Proses",
+     "penanggung_jawab": [
+      {
+       "slug": "awang-n-i-wardana",
+       "nama": "Awang N. I. Wardana",
+       "url": "/awang-n-i-wardana/"
+      }
+     ],
+     "deskripsi": [
+      "Konvergensi antara Information Technology (IT) dan Operational Technology (OT) pada era Industri 4.0 memperluas permukaan serangan siber pada Sistem Otomasi Proses. Pengujian keamanan siber secara langsung pada fasilitas industri riil sangat berisiko memicu bahaya keselamatan proses, kerusakan peralatan, serta penghentian darurat (emergency shutdown). Untuk mengatasinya, dikembangkan kerangka kerja strategis terpadu berbasis tiga pilar utama: pengembangan platform pengujian Hardware-in-the-Loop (HIL) yang menghubungkan simulasi proses dengan kontroler fisik secara deterministik, kuantifikasi dampak serangan siber terhadap erosi batas aman operasi, serta pemodelan machine learning yang process-aware untuk mendeteksi anomali variabel proses fisik secara real-time.",
+      "Peta jalan penelitian (Gambar 2.27) terbagi dalam empat tahap dari 2022 hingga 2031. Tahap pertama (2022–2025) membangun fondasi testbed dan emulasi sistem, yaitu arsitektur HIL, emulasi kontroler OT dan proses fisik terdistribusi, serta baseline latensi komunikasi OT. Tahap kedua (2026–2027) mengevaluasi dampak serangan siber terhadap dinamika proses fisik dan mengkuantifikasi risiko siber, termasuk integritas sinyal sensor/aktuator, margin keselamatan operasi, serta ketahanan jaringan dan buffer kontroler. Tahap ketiga (2028–2029) mengembangkan fitur dan algoritma deteksi anomali secara real-time yang berujung pada model AI process-aware terintegrasi dengan dasbor pemantauan. Tahap keempat (2030–2031) mengembangkan mekanisme mitigasi otomatis, memvalidasinya pada Digital Twin industri, lalu menghilirkannya melalui standardisasi produk keamanan OT, lisensi teknologi, dan adopsi pada infrastruktur kritis."
+     ],
+     "peta_gambar": "instrumentasi-ru06-otomasi-proses.jpg",
+     "peta_caption": "Gambar 2.27. Peta Jalan Penelitian Pengembangan Sistem Otomasi Proses"
+    },
+    {
+     "no": 7,
+     "judul": "Sistem Cerdas untuk Predictive Maintenance Instrumentasi dan Komponen Industri",
+     "penanggung_jawab": [
+      {
+       "slug": "nazrul-effendy",
+       "nama": "Nazrul Effendy",
+       "url": "/nazrul-effendy/"
+      }
+     ],
+     "deskripsi": [
+      "Instrumentasi dan komponen pendukung di industri, misalnya pada pembangkit listrik serta pengolahan minyak dan gas, perlu dirawat agar instalasi industri dapat beroperasi dengan baik. Salah satu riset yang sedang dikembangkan adalah perancangan sistem cerdas untuk mendukung predictive maintenance dan deteksi anomali pada sensor, instrumen, dan komponen pendukung industri tersebut. Tahapan pengembangannya disajikan pada Gambar 2.28.",
+      "Riset diawali pada 2024–2025 dengan akuisisi data sensor boiler, turbin, dan pipa industri, pengembangan soft sensor untuk memprediksi kadar oksigen dan emisi, serta deteksi anomali awal berbasis machine learning untuk klasifikasi cacat dan kondisi bearing. Pada 2026 dilakukan optimasi model cerdas melalui integrasi algoritma WGA-LSTM-Attention dan XGBoost, dengan pembangkit listrik dan manufaktur sebagai target aplikasi. Pada 2027 penelitian beralih ke pengujian inspeksi industri berbasis NDT radiasi gamma, disusul diagnostik katup kontrol pada 2028 melalui deteksi stiction berbasis standar IEC 61489. Pada 2029 kendali PI-Fuzzy diintegrasikan untuk meningkatkan keandalan PLTU dan memperluas otonomi pada ekosistem plant-wide. Dua tahun terakhir difokuskan pada hilirisasi, yaitu pengajuan paten dan sertifikasi perangkat cerdas industri pada 2030, lalu standardisasi alur kualifikasi fungsi pemeliharaan prediktif pada 2031."
+     ],
+     "peta_gambar": "instrumentasi-ru07-predictive-maintenance.jpg",
+     "peta_caption": "Gambar 2.28. Peta Jalan Penelitian Sistem Cerdas untuk Predictive Maintenance Instrumentasi dan Komponen Industri"
+    },
+    {
+     "no": 8,
+     "judul": "Sistem Cerdas sebagai Alat Bantu Diagnosis Penyakit",
+     "penanggung_jawab": [
+      {
+       "slug": "nazrul-effendy",
+       "nama": "Nazrul Effendy",
+       "url": "/nazrul-effendy/"
+      }
+     ],
+     "deskripsi": [
+      "Penyakit dapat muncul pada setiap tahap kehidupan, mulai dari masa kandungan, anak-anak, remaja, dewasa, hingga lansia. Pertambahan jumlah penduduk, keterbatasan tenaga paramedis, dan tersebarnya penduduk di berbagai negara, terutama negara kepulauan seperti Indonesia, menjadikan pelayanan diagnosis penyakit sebagai tantangan tersendiri. Grup riset ini dibentuk untuk mendukung pengembangan sistem kecerdasan artifisial sebagai alat bantu diagnosis penyakit. Penelitian yang telah dilakukan mencakup sistem cerdas untuk diagnosis tumor otak, penyakit paru-paru, kanker payudara, dan penyakit mata, hasil kerja sama tim ahli Fakultas Teknik UGM dengan para ahli dari Fakultas Kedokteran, Kesehatan Masyarakat, dan Keperawatan (FK-KMK) UGM. Tahapan pengembangannya disajikan pada Gambar 2.29.",
+      "Pada 2024–2025 penelitian berfokus pada klasifikasi medis spesifik, yaitu tumor otak pada citra MRI (ResNet101V2 dan VGG-16), skrining sel leukemia ALL (Mask R-CNN), dan deteksi COVID-19 pada citra CT-scan dada (DenseNet-121). Pada 2026–2027 penelitian beralih ke optimasi klasifikasi glaukoma serta pemodelan tumor lanjutan dan analisis biomarker suara untuk pemantauan kesehatan. Pada 2028–2029 model dipadatkan agar dapat dijalankan pada perangkat mikro (edge AI), kemudian digabungkan dalam diagnosis multipenyakit dengan pemantauan kesehatan real-time. Pada 2030–2031 sistem diwujudkan dalam aplikasi mobile asisten klinis yang diuji kebergunaannya bersama tenaga kesehatan, divalidasi secara klinis, dan disiapkan untuk hilirisasi dan standardisasi."
+     ],
+     "peta_gambar": "instrumentasi-ru08-diagnosis-penyakit.jpg",
+     "peta_caption": "Gambar 2.29. Peta Jalan Penelitian Sistem Cerdas sebagai Alat Bantu Diagnosis Penyakit"
+    },
+    {
+     "no": 9,
+     "judul": "Psikofisika Persepsi Visual dan Beban Kognitif di Lingkungan Imersif",
+     "penanggung_jawab": [
+      {
+       "slug": "yakub-fahim-luckyarno",
+       "nama": "Yakub Fahim Luckyarno",
+       "url": "/yakub-fahim-luckyarno/"
+      }
+     ],
+     "deskripsi": [
+      "Pemanfaatan teknologi realitas virtual (Virtual Reality, VR) untuk pelatihan, visualisasi data, dan pemantauan sistem, termasuk BEMS berbasis VR, memerlukan perancangan tampilan yang efisien secara komputasi tanpa mengurangi kualitas persepsi visual dan tanpa meningkatkan beban kognitif pengguna. Penelitian ini mengkaji hubungan dua arah antara persepsi visual dan beban kognitif melalui pendekatan psikofisika, yaitu pengaruh beban kognitif terhadap toleransi degradasi tampilan perifer dan jendela visual efektif, serta pengaruh karakteristik tampilan terhadap beban kognitif pengguna. Pengukuran dilakukan menggunakan stimulus terkalibrasi secara fotometrik, metode pengukuran ambang persepsi visual, dan pengukuran respons fisiologis melalui pupilometri. Penelitian ini memadukan kompetensi sistem imersif dan eye-tracking pada Sub-KBK Sistem Cerdas dan Tertanam dengan keilmuan akustika dan psikoakustika dari KBK Multifisika, serta bekerja sama dengan riset unggulan BEMS Berbasis Soft Sensor dan AI sebagai lingkungan validasi. Penelitian ini ditargetkan menghasilkan model psikofisik dua arah dalam besaran fisis yang terukur serta pedoman perancangan tampilan imersif.",
+      "Peta jalan penelitian (Gambar 2.30) diawali pada periode 2018–2022 dengan pengembangan teknologi VR untuk studi soundscape, media pelatihan, dan komputasi berbasis edge. Periode 2023–2025 berfokus pada pengembangan foveated rendering adaptif, prediksi arah pandang dan gerak kepala, serta pemodelan tiga dimensi gedung DTNTF dalam VR. Periode 2026–2027 diarahkan pada integrasi pendekatan visual dan audial, evaluasi foveated rendering pada BEMS berbasis VR, serta pengembangan fondasi pengukuran psikofisik. Periode 2028–2029 berfokus pada pemodelan pengaruh beban kognitif terhadap toleransi degradasi tampilan perifer dan jendela visual efektif, serta validasi silang menggunakan sinyal fisiologis. Periode 2030–2031 diarahkan pada pemodelan pengaruh karakteristik tampilan terhadap beban kognitif, pengembangan model psikofisik dua arah yang terpadu, validasi pada tugas nyata dalam BEMS berbasis VR, serta penyusunan pedoman desain tampilan imersif."
+     ],
+     "peta_gambar": "instrumentasi-ru09-psikofisika-vr.jpg",
+     "peta_caption": "Gambar 2.30. Peta Jalan Penelitian Psikofisika Persepsi Visual dan Beban Kognitif di Lingkungan Imersif",
+     "publikasi": [
+      {
+       "sitasi": "Simultaneous Overfill and Foveated Rendering in VR Streaming: Metric Modeling and Joint Optimization Using Deep Reinforcement Learning",
+       "doi": ""
+      },
+      {
+       "sitasi": "Adaptive Foveated Rendering and Offloading in an Edge-Assisted Virtual Reality System",
+       "doi": ""
+      },
+      {
+       "sitasi": "Velocity- and Error-Aware Switching of Motion Prediction Models for Cloud Virtual Reality",
+       "doi": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "pkm": {
+  "intro_departemen": "Peta Jalan PkM DTNTF disusun dengan menempatkan kebutuhan dan permasalahan masyarakat sebagai dasar pengembangan kegiatan. Pelaksanaan PkM didukung oleh kompetensi keilmuan dosen dan/atau hasil penelitian yang relevan, baik melalui edukasi, pelatihan, pendampingan, konsultasi teknis, maupun penerapan teknologi. Pengembangan PkM diarahkan melalui tiga tahap, yaitu penguatan PkM berbasis kebutuhan masyarakat (2026–2031), penguatan kolaborasi dan keberlanjutan PkM (2032–2037), serta perluasan jangkauan dan dampak PkM (2038–2043) (Gambar 1.2).",
+  "gambar_departemen": "pkm-departemen.jpg",
+  "caption_departemen": "Gambar 1.2. Peta Jalan Pengabdian kepada Masyarakat DTNTF",
+  "arah_2026_2031": [
+   "Pengabdian kepada masyarakat (PkM) merupakan bagian integral dari Tridharma Perguruan Tinggi dan menjadi salah satu bentuk kontribusi Departemen Teknik Nuklir dan Teknik Fisika (DTNTF) dalam mewujudkan visi dan misinya. Melalui PkM, Departemen memanfaatkan ilmu pengetahuan, teknologi, dan kompetensi sivitas akademika untuk kepentingan bangsa dan kemanusiaan. PkM juga mendukung misi Departemen untuk menyelenggarakan penelitian dan pengabdian kepada masyarakat yang unggul, inovatif, dan strategis serta mengembangkan sinergi dengan berbagai lembaga di dalam dan di luar negeri.",
+   "DTNTF telah melaksanakan berbagai kegiatan PkM dengan memanfaatkan kompetensi keilmuan dosen maupun hasil penelitian. Kegiatan tersebut mencakup edukasi teknologi nuklir, pelatihan keselamatan dan keamanan nuklir, mitigasi dan kesiapsiagaan bencana, pemanfaatan energi terbarukan, konservasi energi, pengembangan bangunan hijau, penerapan teknologi tepat guna, serta peningkatan kapasitas sumber daya manusia. Rekam jejak ini menunjukkan luasnya potensi kontribusi Departemen dalam menjawab kebutuhan masyarakat.",
+   "Mengacu pada Peta Jalan Pengabdian kepada Masyarakat Departemen (Gambar 1.2), PkM pada periode 2026–2031 difokuskan pada penguatan PkM berbasis kebutuhan masyarakat. Hasil identifikasi kebutuhan dan permasalahan masyarakat menjadi dasar penentuan bentuk kegiatan, yang dilaksanakan dengan memanfaatkan kompetensi keilmuan dosen dan/atau hasil penelitian yang relevan. Dengan pendekatan tersebut, PkM tidak hanya menjadi bentuk hilirisasi hasil penelitian, tetapi juga wujud penerapan kepakaran dosen untuk memberikan solusi atas permasalahan masyarakat."
+  ],
+  "gambar_program": "pkm-program-unggulan.jpg",
+  "caption_program": "Gambar 3.1. Peta Jalan Program Unggulan PkM DTNTF 2026–2031",
+  "tema_unggulan": [
+   {
+    "no": 1,
+    "judul": "Pemanfaatan Teknologi Nuklir dan Keselamatan Radiasi",
+    "deskripsi": [
+     "Pemanfaatan teknologi nuklir di bidang energi, kesehatan, dan industri memerlukan pemahaman yang memadai mengenai manfaat teknologi, keselamatan dan keamanan nuklir, serta proteksi radiasi. Pemahaman dan kapasitas masyarakat maupun tenaga profesional perlu ditingkatkan agar teknologi nuklir dimanfaatkan secara aman dan bertanggung jawab.",
+     "DTNTF telah melaksanakan berbagai kegiatan PkM di bidang ini, antara lain sosialisasi teknologi nuklir bagi siswa dan guru, pelatihan keselamatan dan keamanan nuklir, pemetaan paparan radiasi di fasilitas pelayanan kesehatan, penyusunan buku saku dan modul edukasi, serta layanan konsultasi dan bimbingan teknis. PkM di bidang keselamatan radiasi juga mencakup evaluasi keselamatan radiasi di sekitar ruang Roentgen UGD RSU Islam Klaten serta pelatihan dan pendampingan penggunaan perisai pesawat sinar-X portabel di Lapas Cebongan, Kabupaten Sleman. Kegiatan tersebut menunjukkan relevansi kompetensi keilmuan dosen dalam menjawab kebutuhan keselamatan radiasi pada berbagai sektor pelayanan masyarakat.",
+     "Pada periode 2026–2031, program ini diarahkan pada penguatan edukasi, pelatihan, evaluasi keselamatan radiasi, dan layanan kepakaran; pengembangan materi dan media diseminasi teknologi nuklir; serta bimbingan teknis dan pendampingan pemanfaatan teknologi nuklir dan radiasi. Program ini diharapkan dapat meningkatkan literasi masyarakat dan kompetensi tenaga profesional, serta mendukung penerapan teknologi nuklir yang memenuhi tuntutan keselamatan dan keamanan."
+    ]
+   },
+   {
+    "no": 2,
+    "judul": "Mitigasi dan Kesiapsiagaan Bencana",
+    "deskripsi": [
+     "Tingginya kerawanan bencana di Indonesia, sesuai dengan kondisi geografisnya, menuntut peningkatan kapasitas masyarakat dalam memahami risiko, mempersiapkan diri, dan merespons bencana. Teknologi pengukuran, pemantauan, komunikasi, dan pengolahan informasi dapat mendukung peningkatan kesiapsiagaan tersebut.",
+     "Rekam jejak PkM DTNTF di bidang kebencanaan mencakup pelatihan sistem komunikasi radio kebencanaan, pelatihan interpretasi data sistem peringatan dini, pemetaan daerah aman terhadap bahaya tsunami, serta pemasangan sistem peringatan dini gempa bumi dan banjir lahar dingin. Kesinambungan kegiatan juga ditunjukkan oleh pelatihan pembuatan sistem peringatan dini banjir lahar hujan berbasis sensor curah hujan di lereng Gunung Merapi serta pelatihan pemetaan partisipatif batas aman tsunami untuk meningkatkan ketangguhan masyarakat pesisir. Berbagai kegiatan tersebut memperlihatkan pentingnya keterlibatan masyarakat dalam pemanfaatan teknologi dan pengelolaan risiko bencana.",
+     "Program ini diarahkan pada penguatan kapasitas masyarakat dan lembaga terkait dalam memahami risiko bencana dan memanfaatkan teknologi kebencanaan, penerapan sistem pemantauan dan peringatan dini sesuai dengan karakteristik risiko setempat, pemetaan risiko secara partisipatif, serta pendampingan pengoperasian dan pemeliharaan sistem. Program ini diharapkan dapat meningkatkan kesiapsiagaan dan ketangguhan masyarakat dalam menghadapi bencana."
+    ]
+   },
+   {
+    "no": 3,
+    "judul": "Kemandirian Energi dan Teknologi Tepat Guna",
+    "deskripsi": [
+     "Ketersediaan energi yang terjangkau dan berkelanjutan serta akses terhadap teknologi yang sesuai dengan kebutuhan merupakan faktor penting bagi produktivitas dan kesejahteraan masyarakat. Pemanfaatan sumber daya energi lokal dan teknologi tepat guna berpotensi mendukung kegiatan ekonomi, khususnya di sektor pertanian, usaha mikro, kecil, dan menengah (UMKM), serta ekonomi berbasis potensi lokal.",
+     "DTNTF telah melaksanakan PkM berupa penerapan sistem irigasi pertanian berbasis energi surya, pemanfaatan energi alternatif untuk mendukung pertanian dan pariwisata, penerapan sistem penerangan jalan berbasis sensor, serta pelatihan dan penerapan teknologi penyulingan minyak atsiri. DTNTF juga memberikan pelatihan pemanfaatan teknologi tepat guna untuk mewujudkan ketangguhan ekonomi masyarakat melalui peningkatan nilai tambah hasil pertanian di Kecamatan Patuk, Kabupaten Gunungkidul. Kegiatan tersebut menunjukkan bahwa teknologi tepat guna tidak hanya diarahkan pada pemenuhan kebutuhan energi, tetapi juga pada peningkatan produktivitas dan ketangguhan ekonomi masyarakat.",
+     "Hasil penelitian di bidang energi terbarukan, bioenergi, instrumentasi, otomasi, dan rekayasa proses membuka peluang pengembangan program lebih lanjut. Pada periode 2026–2031, program ini diarahkan pada identifikasi kebutuhan energi dan teknologi masyarakat, pemanfaatan sumber daya lokal, peningkatan nilai tambah produk, penerapan teknologi yang sesuai dengan kondisi masyarakat, serta pendampingan pengoperasian dan pemeliharaannya.",
+     "Program ini diharapkan dapat meningkatkan produktivitas, efisiensi pemanfaatan sumber daya, nilai tambah produk lokal, serta kemandirian energi dan ketangguhan ekonomi masyarakat."
+    ]
+   },
+   {
+    "no": 4,
+    "judul": "Lingkungan Binaan Sehat dan Berkelanjutan",
+    "deskripsi": [
+     "Peningkatan kualitas lingkungan binaan penting untuk mendukung kesehatan, kenyamanan, keselamatan, efisiensi energi, dan keberlanjutan lingkungan. Tuntutan konservasi energi dan pengurangan emisi karbon juga mendorong perlunya peningkatan kapasitas masyarakat, pemerintah, dan industri dalam merencanakan, mengoperasikan, serta mengelola bangunan dan kawasan secara berkelanjutan.",
+     "DTNTF telah melaksanakan berbagai kegiatan PkM di bidang ini, antara lain edukasi bangunan hijau, perilaku hemat energi, dan lingkungan sehat; pendampingan pengembangan Green Campus dan Sustainability Campus; serta penyusunan rekomendasi kebijakan terkait bangunan nir emisi karbon. Selain itu, pelatihan audit energi pada bangunan komersial di Yogyakarta dilaksanakan untuk mendukung terwujudnya bangunan komersial hijau. Pelatihan tersebut menunjukkan pemanfaatan kompetensi keilmuan dosen untuk meningkatkan kapasitas pengelola bangunan dalam mengidentifikasi potensi konservasi energi dan menerapkan prinsip bangunan hijau.",
+     "Program ini diarahkan pada peningkatan pemahaman dan kapasitas pemangku kepentingan, audit dan konservasi energi, penerapan metode dan teknologi untuk meningkatkan kualitas lingkungan binaan, pendampingan pengembangan bangunan hijau dan bangunan nir emisi karbon, serta penyusunan rekomendasi teknis dan kebijakan. Kompetensi di bidang fisika bangunan, sistem energi, instrumentasi, dan material dimanfaatkan sesuai dengan kebutuhan setiap kegiatan. Program ini diharapkan dapat mendukung terwujudnya lingkungan binaan yang sehat, nyaman, aman, hemat energi, rendah emisi karbon, dan berkelanjutan."
+    ]
+   },
+   {
+    "no": 5,
+    "judul": "Peningkatan Literasi Sains dan Teknologi",
+    "deskripsi": [
+     "Pesatnya perkembangan ilmu pengetahuan dan teknologi menuntut peningkatan literasi dan keterampilan masyarakat, khususnya di lingkungan pendidikan. Pemahaman terhadap prinsip sains dan penerapannya dalam teknologi perlu diperkuat untuk meningkatkan kualitas pendidikan dan kesiapan generasi muda menghadapi perkembangan teknologi.",
+     "Rekam jejak PkM DTNTF di bidang ini mencakup penyusunan buku praktikum fisika yang menggunakan alat dan bahan sehari-hari, pengembangan media edukasi teknologi, serta pelatihan dasar Internet of Things (IoT) bagi siswa SMA/MA.",
+     "Pada periode 2026–2031, program ini diarahkan pada penyusunan dan pengembangan materi serta media pembelajaran, pelatihan bagi siswa dan guru, serta penerapan perangkat pembelajaran berbasis sains dan teknologi. Materi dan metode pembelajaran disesuaikan dengan kebutuhan, tingkat pendidikan, dan perkembangan teknologi. Program ini diharapkan dapat meningkatkan pemahaman, keterampilan, dan minat masyarakat terhadap sains dan teknologi, sekaligus memperkuat kapasitas lembaga pendidikan dalam menyelenggarakan pembelajaran yang relevan.",
+     "Kelima tema tersebut merupakan prioritas pengembangan PkM Departemen dan tidak dimaksudkan untuk membatasi dosen. Kegiatan di luar tema unggulan tetap dapat dikembangkan sepanjang relevan dengan kebutuhan masyarakat dan sesuai dengan kompetensi keilmuan dosen."
+    ]
+   }
+  ]
+ }
+}

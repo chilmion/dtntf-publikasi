@@ -1,7 +1,7 @@
 @hero judul=Mengenal Program Magister Teknik Fisika UGM
 @hero kicker=Program Magister (S2) · Departemen Teknik Nuklir dan Teknik Fisika
 @hero gambar=tf-hero.svg
-@kartu lime|Akreditasi|–|Data menyusul dari jurusan
+@kartu lime|Akreditasi|Unggul|LAM Teknik, berlaku 21 Agustus 2023–20 Desember 2027
 @kartu putih|Beban studi|–|SKS, data menyusul
 @kartu navy|Peminatan|–|Data menyusul dari jurusan
 @kartu abu|Lulusan|–|Data menyusul dari jurusan

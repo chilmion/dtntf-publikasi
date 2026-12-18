@@ -87,8 +87,8 @@
 /* daftar luaran */
 .dtntf-kt .kt-pub{padding:14px 0;border-bottom:1px solid var(--kt-line)}
 .dtntf-kt .kt-pub:last-child{border-bottom:0}
-.dtntf-kt .kt-pub-judul{font:500 16px/1.4 var(--kt-f-teks);color:var(--kt-ink);margin:0 0 6px}
-.dtntf-kt .kt-pub-judul a{text-decoration:none}.dtntf-kt .kt-pub-judul a:hover{color:var(--kt-navy);text-decoration:underline}
+.dtntf-kt .kt-pub-judul{font:500 16px/1.4 var(--kt-f-teks);color:var(--kt-ink);margin:0 0 6px;overflow-wrap:anywhere;word-break:break-word}
+.dtntf-kt .kt-pub-judul a{text-decoration:none;overflow-wrap:anywhere;word-break:break-word}.dtntf-kt .kt-pub-judul a:hover{color:var(--kt-navy);text-decoration:underline}
 .dtntf-kt .kt-meta{font-size:14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 
 @media (max-width:1024px){
