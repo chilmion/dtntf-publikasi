@@ -5688,7 +5688,7 @@
     "_title": "MOOC",
     "background_background": "classic",
     "__globals__": [],
-    "background_color": "#073C64"
+    "background_color": "#C8E86D"
    },
    "elements": [
     {
@@ -5759,7 +5759,7 @@
           "_id": "5319f76"
          }
         ],
-        "title_color": "#FFFFFF",
+        "title_color": "#161616",
         "typography_typography": "custom",
         "typography_font_family": "Plus Jakarta Sans",
         "typography_font_weight": "400",
@@ -5983,8 +5983,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -6028,7 +6028,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -6227,8 +6227,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -6272,7 +6272,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -6471,8 +6471,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -6516,7 +6516,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -6715,8 +6715,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -6760,7 +6760,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -6959,8 +6959,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -7004,7 +7004,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -7203,8 +7203,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -7248,7 +7248,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -7447,8 +7447,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -7492,7 +7492,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -7691,8 +7691,8 @@
              "size": 0.5,
              "sizes": []
             },
-            "text_color": "#C8E86D",
-            "text_color_hover": "#161616",
+            "text_color": "#073C64",
+            "text_color_hover": "#073C64",
             "icon_typography_typography": "custom",
             "icon_typography_font_family": "Barlow",
             "icon_typography_font_weight": "400",
@@ -7736,7 +7736,7 @@
             "header_size": "h3",
             "align": "left",
             "__globals__": [],
-            "title_color": "#FFFFFF",
+            "title_color": "#161616",
             "eael_vto_writing_gradient_color_repeater": [
              {
               "eael_vto_writing_gradient_color": "#7C62FF",
@@ -7832,9 +7832,9 @@
        "isLinked": false
       },
       "__globals__": [],
-      "background_color": "#C8E86D",
-      "button_text_color": "#161616",
-      "button_background_hover_color": "#1A2C43",
+      "background_color": "#073C64",
+      "button_text_color": "#FFFFFF",
+      "button_background_hover_color": "#161616",
       "hover_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_family": "Barlow",
