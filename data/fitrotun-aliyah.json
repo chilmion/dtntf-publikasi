@@ -527,12 +527,16 @@
  ],
  "cv": {
   "identitas": {
-   "nama_lengkap": "Fitrotun Aliyah, S.T., M.Eng.",
+   "nama_lengkap": "Fitrotun Aliyah, S.T., M.Eng., Ph.D.",
    "institusi": "Departemen Teknik Nuklir dan Teknik Fisika, Fakultas Teknik, Universitas Gadjah Mada",
    "telepon_institusi": "(+62) (274) 580882",
    "bidang_kepakaran": "Rekayasa Nuklir (Teknologi Proteksi Radiasi Fisika Medis)"
   },
   "pendidikan": [
+   {
+    "tahun": "2024",
+    "keterangan": "Doktor (Ph.D.), School of Physics, Universiti Sains Malaysia (USM), Malaysia"
+   },
    {
     "tahun": "2014",
     "keterangan": "Magister Teknik Kimia, Universitas Gadjah Mada"
@@ -571,7 +575,7 @@
   ],
   "organisasi": [
    {
-    "tahun": "2022 - sekarang",
+    "tahun": "2019 - sekarang",
     "keterangan": "Ketua Bidang Sosialisasi dan Edukasi Energi Bersih, Woman in Nuclear (WiN) Indonesia"
    },
    {
@@ -590,6 +594,71 @@
    }
   ],
   "kerjasama": [
+   {
+    "riset": "2026 - 2027",
+    "tahun": "Strengthening Synergy Among Academia, Practitioners, and Industry in the Implementation of Zero-Emission Buildings in Indonesia",
+    "keterangan": "Viriya ENB"
+   },
+   {
+    "riset": "2025 - 2026",
+    "tahun": "Capacity strengthening of the Centre for Development of Smart and Green Building",
+    "keterangan": "Viriya ENB"
+   },
+   {
+    "riset": "2024 - 2025",
+    "tahun": "Centre for Development of Smart and Green Building",
+    "keterangan": "Viriya ENB"
+   },
+   {
+    "riset": "2025 - 2026",
+    "tahun": "Evaluation of steel slag concrete for nuclear medicine facilities as sustainable radiation shielding",
+    "keterangan": "UGM"
+   },
+   {
+    "riset": "2022 - 2024",
+    "tahun": "Development of green radiation shielding using steel slag from steel industry",
+    "keterangan": "BRIN"
+   },
+   {
+    "riset": "2026",
+    "tahun": "Mapping of radiation exposure in medical facilities of Klaten Islamic Hospital (pengabdian)",
+    "keterangan": "Departemen Teknik Nuklir dan Teknik Fisika"
+   },
+   {
+    "riset": "2022",
+    "tahun": "Mapping of radiation exposure in medical facilities of Klaten Islamic Hospital (pengabdian)",
+    "keterangan": "Departemen Teknik Nuklir dan Teknik Fisika"
+   },
+   {
+    "riset": "2021",
+    "tahun": "Mapping of radiation exposure in medical facilities of Gadjah Mada Hospital (pengabdian)",
+    "keterangan": "Departemen Teknik Nuklir dan Teknik Fisika"
+   },
+   {
+    "riset": "2020",
+    "tahun": "Assessment of shielding design for a new LINAC Elekta Versa HD installation",
+    "keterangan": "RSUP Dr. Sardjito"
+   },
+   {
+    "riset": "2019 - 2020",
+    "tahun": "Filament 3D printer biodegradable from mixture of polylactic acid and microbial cellulose irradiated",
+    "keterangan": "Kemenristekdikti"
+   },
+   {
+    "riset": "2017 - 2021",
+    "tahun": "Finance and Grant Manager, Centre for Development of Sustainable Region (CDSR) UGM, Sustainable Higher Education Research Alliances (SHERA)",
+    "keterangan": "USAID (USD 3.000.000)"
+   },
+   {
+    "riset": "2017 - 2018",
+    "tahun": "Radioisotope application for hydroisotope analysis of spring and around wells in Mambal, Bali, and Pandaan, Pasuruan (researcher)",
+    "keterangan": "AQUA Danone Indonesia"
+   },
+   {
+    "riset": "2013",
+    "tahun": "Sintering Analysis on Uranium Dioxide (UO2) Kernel for High Temperature Reactor Fuel Preparation (laboratory experiment and modelling)",
+    "keterangan": "BATAN"
+   },
    {
     "riset": "Penyusunan Pedoman Praktis Layanan Radiologi, Radioterapi, dan Kedokteran Nuklir Selama Pandemi COVID-19",
     "tahun": "2020",

@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18",
+ "diperbarui": "2026-12-21",
  "jumlah_dosen": 38,
  "daftar_lengkap": true,
  "statistik": {
@@ -34,8 +34,8 @@
   ]
  },
  "total": {
-  "semua": 1659,
-  "publikasi_ilmiah": 1146,
+  "semua": 1455,
+  "publikasi_ilmiah": 942,
   "sitasi": 3019,
   "paten": 69,
   "ppm": 291,
@@ -56,7 +56,7 @@
   },
   {
    "nama": "Jurnal Nasional",
-   "jumlah": 554
+   "jumlah": 350
   },
   {
    "nama": "Buku",
@@ -110,13 +110,13 @@
   {
    "tahun": 2026,
    "berkas": "2026",
-   "jumlah": 77,
+   "jumlah": 64,
    "sitasi": 16,
    "per_kategori": {
     "Jurnal Internasional": 25,
     "Prosiding Internasional": 3,
     "Book Chapter / Book Series": 3,
-    "Jurnal Nasional": 19,
+    "Jurnal Nasional": 6,
     "Paten & HKI": 1,
     "Penelitian": 2,
     "Pengabdian kepada Masyarakat": 24
@@ -125,12 +125,12 @@
   {
    "tahun": 2025,
    "berkas": "2025",
-   "jumlah": 171,
+   "jumlah": 109,
    "sitasi": 30,
    "per_kategori": {
     "Jurnal Internasional": 29,
     "Prosiding Internasional": 12,
-    "Jurnal Nasional": 92,
+    "Jurnal Nasional": 30,
     "Penelitian": 8,
     "Pengabdian kepada Masyarakat": 30
    }
@@ -138,13 +138,13 @@
   {
    "tahun": 2024,
    "berkas": "2024",
-   "jumlah": 214,
+   "jumlah": 160,
    "sitasi": 185,
    "per_kategori": {
     "Jurnal Internasional": 39,
     "Prosiding Internasional": 29,
     "Book Chapter / Book Series": 1,
-    "Jurnal Nasional": 91,
+    "Jurnal Nasional": 37,
     "Buku": 4,
     "Paten & HKI": 4,
     "Penelitian": 14,
@@ -154,12 +154,12 @@
   {
    "tahun": 2023,
    "berkas": "2023",
-   "jumlah": 180,
+   "jumlah": 151,
    "sitasi": 215,
    "per_kategori": {
     "Jurnal Internasional": 17,
     "Prosiding Internasional": 20,
-    "Jurnal Nasional": 46,
+    "Jurnal Nasional": 17,
     "Buku": 7,
     "Paten & HKI": 12,
     "Penelitian": 40,
@@ -169,13 +169,13 @@
   {
    "tahun": 2022,
    "berkas": "2022",
-   "jumlah": 118,
+   "jumlah": 105,
    "sitasi": 181,
    "per_kategori": {
     "Jurnal Internasional": 13,
     "Prosiding Internasional": 16,
     "Book Chapter / Book Series": 2,
-    "Jurnal Nasional": 27,
+    "Jurnal Nasional": 14,
     "Buku": 2,
     "Paten & HKI": 8,
     "Penelitian": 21,
@@ -185,12 +185,12 @@
   {
    "tahun": 2021,
    "berkas": "2021",
-   "jumlah": 136,
+   "jumlah": 129,
    "sitasi": 265,
    "per_kategori": {
     "Jurnal Internasional": 16,
     "Prosiding Internasional": 28,
-    "Jurnal Nasional": 46,
+    "Jurnal Nasional": 39,
     "Buku": 9,
     "Paten & HKI": 9,
     "Penelitian": 14,
@@ -200,13 +200,13 @@
   {
    "tahun": 2020,
    "berkas": "2020",
-   "jumlah": 154,
+   "jumlah": 149,
    "sitasi": 383,
    "per_kategori": {
     "Jurnal Internasional": 18,
     "Prosiding Internasional": 45,
     "Book Chapter / Book Series": 2,
-    "Jurnal Nasional": 40,
+    "Jurnal Nasional": 35,
     "Buku": 1,
     "Paten & HKI": 15,
     "Penelitian": 21,
@@ -216,13 +216,13 @@
   {
    "tahun": 2019,
    "berkas": "2019",
-   "jumlah": 119,
+   "jumlah": 117,
    "sitasi": 263,
    "per_kategori": {
     "Jurnal Internasional": 18,
     "Prosiding Internasional": 28,
     "Book Chapter / Book Series": 1,
-    "Jurnal Nasional": 24,
+    "Jurnal Nasional": 22,
     "Buku": 3,
     "Paten & HKI": 4,
     "Penelitian": 13,
@@ -232,12 +232,12 @@
   {
    "tahun": 2018,
    "berkas": "2018",
-   "jumlah": 118,
+   "jumlah": 114,
    "sitasi": 367,
    "per_kategori": {
     "Jurnal Internasional": 12,
     "Prosiding Internasional": 44,
-    "Jurnal Nasional": 34,
+    "Jurnal Nasional": 30,
     "Paten & HKI": 4,
     "Penelitian": 5,
     "Pengabdian kepada Masyarakat": 19
@@ -246,12 +246,12 @@
   {
    "tahun": 2017,
    "berkas": "2017",
-   "jumlah": 90,
+   "jumlah": 88,
    "sitasi": 278,
    "per_kategori": {
     "Jurnal Internasional": 14,
     "Prosiding Internasional": 23,
-    "Jurnal Nasional": 23,
+    "Jurnal Nasional": 21,
     "Buku": 4,
     "Paten & HKI": 2,
     "Penelitian": 2,
@@ -261,12 +261,12 @@
   {
    "tahun": 2016,
    "berkas": "2016",
-   "jumlah": 54,
+   "jumlah": 53,
    "sitasi": 108,
    "per_kategori": {
     "Jurnal Internasional": 10,
     "Prosiding Internasional": 9,
-    "Jurnal Nasional": 16,
+    "Jurnal Nasional": 15,
     "Paten & HKI": 1,
     "Penelitian": 7,
     "Pengabdian kepada Masyarakat": 11
@@ -275,13 +275,13 @@
   {
    "tahun": 2015,
    "berkas": "2015",
-   "jumlah": 39,
+   "jumlah": 38,
    "sitasi": 115,
    "per_kategori": {
     "Jurnal Internasional": 8,
     "Prosiding Internasional": 4,
     "Book Chapter / Book Series": 1,
-    "Jurnal Nasional": 11,
+    "Jurnal Nasional": 10,
     "Buku": 2,
     "Paten & HKI": 2,
     "Penelitian": 1,
@@ -291,13 +291,13 @@
   {
    "tahun": 2014,
    "berkas": "2014",
-   "jumlah": 29,
+   "jumlah": 28,
    "sitasi": 80,
    "per_kategori": {
     "Jurnal Internasional": 2,
     "Prosiding Internasional": 6,
     "Book Chapter / Book Series": 2,
-    "Jurnal Nasional": 13,
+    "Jurnal Nasional": 12,
     "Penelitian": 1,
     "Pengabdian kepada Masyarakat": 5
    }
@@ -305,13 +305,13 @@
   {
    "tahun": 2013,
    "berkas": "2013",
-   "jumlah": 36,
+   "jumlah": 34,
    "sitasi": 78,
    "per_kategori": {
     "Jurnal Internasional": 1,
     "Prosiding Internasional": 6,
     "Book Chapter / Book Series": 1,
-    "Jurnal Nasional": 18,
+    "Jurnal Nasional": 16,
     "Buku": 1,
     "Penelitian": 4,
     "Pengabdian kepada Masyarakat": 5
@@ -320,12 +320,12 @@
   {
    "tahun": 2012,
    "berkas": "2012",
-   "jumlah": 27,
+   "jumlah": 25,
    "sitasi": 35,
    "per_kategori": {
     "Jurnal Internasional": 2,
     "Prosiding Internasional": 3,
-    "Jurnal Nasional": 16,
+    "Jurnal Nasional": 14,
     "Paten & HKI": 2,
     "Pengabdian kepada Masyarakat": 4
    }
@@ -333,13 +333,13 @@
   {
    "tahun": 2011,
    "berkas": "2011",
-   "jumlah": 24,
+   "jumlah": 23,
    "sitasi": 92,
    "per_kategori": {
     "Jurnal Internasional": 3,
     "Prosiding Internasional": 7,
     "Book Chapter / Book Series": 1,
-    "Jurnal Nasional": 5,
+    "Jurnal Nasional": 4,
     "Buku": 1,
     "Paten & HKI": 3,
     "Pengabdian kepada Masyarakat": 4
@@ -348,12 +348,12 @@
   {
    "tahun": 2010,
    "berkas": "2010",
-   "jumlah": 14,
+   "jumlah": 13,
    "sitasi": 13,
    "per_kategori": {
     "Jurnal Internasional": 1,
     "Prosiding Internasional": 3,
-    "Jurnal Nasional": 5,
+    "Jurnal Nasional": 4,
     "Buku": 1,
     "Pengabdian kepada Masyarakat": 4
    }
@@ -361,12 +361,12 @@
   {
    "tahun": 2009,
    "berkas": "2009",
-   "jumlah": 12,
+   "jumlah": 11,
    "sitasi": 188,
    "per_kategori": {
     "Jurnal Internasional": 5,
     "Prosiding Internasional": 2,
-    "Jurnal Nasional": 5
+    "Jurnal Nasional": 4
    }
   },
   {
@@ -403,34 +403,31 @@
   {
    "tahun": 2005,
    "berkas": "2005",
-   "jumlah": 5,
+   "jumlah": 4,
    "sitasi": 23,
    "per_kategori": {
     "Jurnal Internasional": 1,
     "Prosiding Internasional": 2,
-    "Jurnal Nasional": 1,
     "Buku": 1
    }
   },
   {
    "tahun": 2004,
    "berkas": "2004",
-   "jumlah": 5,
+   "jumlah": 4,
    "sitasi": 20,
    "per_kategori": {
-    "Prosiding Internasional": 4,
-    "Jurnal Nasional": 1
+    "Prosiding Internasional": 4
    }
   },
   {
    "tahun": 2003,
    "berkas": "2003",
-   "jumlah": 5,
+   "jumlah": 4,
    "sitasi": 12,
    "per_kategori": {
     "Jurnal Internasional": 2,
     "Prosiding Internasional": 1,
-    "Jurnal Nasional": 1,
     "Paten & HKI": 1
    }
   },
@@ -1070,7 +1067,7 @@
    "sinta_id": "6010146",
    "ada_data": true,
    "skor_sinta": 3790,
-   "publikasi": 323,
+   "publikasi": 111,
    "artikel_scopus": 38,
    "sitasi_scopus": 418,
    "hindex_scopus": 11,
@@ -1252,7 +1249,7 @@
    "jabatan": null,
    "prodi": "S2 - Magister Teknik Fisika",
    "email": "gofparikesit@ugm.ac.id",
-   "foto_url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dosen-gea-oswah-fatah-parikesit-seragam.jpg",
+   "foto_url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dosen-gea-oswah-fatah-parikesit-2026-12b.jpg",
    "sinta_id": "44178",
    "ada_data": true,
    "skor_sinta": 1268,
