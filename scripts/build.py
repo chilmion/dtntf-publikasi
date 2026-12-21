@@ -433,6 +433,8 @@ def hitung_hindex(sitasi):
 
 def rakit(row, profil, artikel):
     sinta_id = row["sinta_id"].strip()
+    import saring
+    artikel = saring.saring_artikel(row["slug"].strip(), artikel)  # Garuda dicocokkan lewat nama -> disaring untuk dosen bernama tunggal
     m = profil.get("metrik", {})
     sc, gs = m.get("scopus", {}), m.get("scholar", {})
 

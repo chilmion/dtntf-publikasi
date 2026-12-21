@@ -28,6 +28,7 @@ DATA = ROOT / "data"
 MANUAL = ROOT / "manual"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import agregat  # noqa: E402
+import saring  # noqa: E402
 
 KOLOM = ["dosen", "jenis", "judul", "tahun", "penerbit_jurnal", "tautan",
          "kuartil", "akreditasi", "jenis_paten", "dana", "isbn", "sitasi"]
@@ -216,6 +217,7 @@ def main():
         if f.name == "index.json":
             continue
         d = json.loads(f.read_text(encoding="utf-8"))
+        disaring = saring.terapkan(d)
         asli = [a for a in d.get("publikasi") or [] if not a.get("manual")]
         ada = {agregat.normal(a.get("judul")) for a in asli}
         baru = []
@@ -225,7 +227,7 @@ def main():
                 print(f"  = {d['slug']}: '{e['judul'][:50]}' sudah ada dari SINTA, dilewati")
             else:
                 baru.append(dict(e)); ditambah += 1
-        if len(baru) or len(asli) != len(d.get("publikasi") or []):
+        if disaring or len(baru) or len(asli) != len(d.get("publikasi") or []):
             d["publikasi"] = asli + baru
             f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
