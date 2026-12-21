@@ -148,7 +148,7 @@
          "widgetType": "image",
          "settings": {
           "image": {
-           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/11/dosen-gea-oswah-fatah-parikesit-seragam.jpg",
+           "url": "https://tf.ugm.ac.id/wp-content/uploads/sites/7/2026/12/dosen-gea-oswah-fatah-parikesit-2026-12.jpg",
            "id": "",
            "alt": "Gea Oswah Fatah Parikesit"
           },
@@ -1538,7 +1538,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -1718,7 +1719,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -1898,7 +1900,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -2313,7 +2316,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {

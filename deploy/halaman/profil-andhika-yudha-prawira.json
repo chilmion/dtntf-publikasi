@@ -1416,7 +1416,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -1596,7 +1597,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -2011,7 +2013,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
@@ -2191,7 +2194,8 @@
                  "isLinked": true
                 },
                 "_flex_size": "grow",
-                "_title": "Keterangan"
+                "_title": "Keterangan",
+                "custom_css": "selector{flex:1 1 0 !important;min-width:0 !important;}"
                },
                "elements": [
                 {
